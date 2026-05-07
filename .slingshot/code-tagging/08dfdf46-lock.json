@@ -1,0 +1,100 @@
+{
+  "nhance\\src\\lib\\utils.ts": {
+    "filename": "utils.ts",
+    "path": "nhance\\src\\lib\\utils.ts",
+    "version": "1.2",
+    "contextFile": "08dfdf46-context.json",
+    "chunks": {
+      "304d93": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720732,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "28e7e6eb",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "94e82c": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777741451,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "a1f6b684"
+        },
+        "hash": "5661a163",
+        "messageId": "system_ee957b10-4639-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "94e82c",
+        "hash": "f38ac653",
+        "encoded": "import%20%7B%20type%20ClassValue,%20clsx%20%7D%20from%20'clsx';",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "94e82c",
+        "hash": "e08f2e7a",
+        "encoded": "import%20%7B%20twMerge%20%7D%20from%20'tailwind-merge';",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "94e82c",
+        "hash": "3192d785",
+        "encoded": "export%20function%20cn(...inputs:%20ClassValue%5B%5D)%20%7B",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "94e82c",
+        "hash": "05c19946",
+        "encoded": "return%20twMerge(clsx(inputs));",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "94e82c",
+        "hash": "c189436e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "304d93",
+        "hash": "5cdf9d80",
+        "encoded": "import%20%7B%20twMerge%20%7D%20from%20%22tailwind-merge%22",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "304d93",
+        "hash": "7b4b03a4",
+        "encoded": "export%20function%20cn(...inputs:%20ClassValue%5B%5D)%20%7B",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "304d93",
+        "hash": "e369b952",
+        "encoded": "return%20twMerge(clsx(inputs))",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "304d93",
+        "hash": "c2f1edd6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

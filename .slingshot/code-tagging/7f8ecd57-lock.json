@@ -1,0 +1,59 @@
+{
+  "nhance\\src\\vite-env.d.ts": {
+    "filename": "vite-env.d.ts",
+    "path": "nhance\\src\\vite-env.d.ts",
+    "version": "1.2",
+    "contextFile": "7f8ecd57-context.json",
+    "chunks": {
+      "f19e53": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720748,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "86366dda",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "f19e53",
+        "hash": "3aee889e",
+        "encoded": "///%20%3Creference%20types=%22vite/client%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "f19e53",
+        "hash": "381ec1a0",
+        "encoded": "declare%20module%20'*.css'%20%7B",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "f19e53",
+        "hash": "9eb45e90",
+        "encoded": "const%20content:%20string;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "f19e53",
+        "hash": "4dc768f3",
+        "encoded": "export%20default%20content;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "f19e53",
+        "hash": "c189436e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

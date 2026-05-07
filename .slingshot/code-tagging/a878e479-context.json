@@ -1,0 +1,15 @@
+{
+  "filename": "WCAG-Theme-Documentation.md",
+  "path": "nhance\\docs\\WCAG-Theme-Documentation.md",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "58c6105a": {
+      "value": "improve color readability and contrast in the nHänce theme system, ensuring all themes meet WCAG AA standards while maintaining the British-inspired aesthetic, ensuring all themes meet WCAG AA standards while maintaining the British-inspired aesthetic"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

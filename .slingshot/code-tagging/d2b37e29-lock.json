@@ -1,0 +1,1685 @@
+{
+  "nhance\\src\\components\\__tests__\\ThemePicker.test.tsx": {
+    "filename": "ThemePicker.test.tsx",
+    "path": "nhance\\src\\components\\__tests__\\ThemePicker.test.tsx",
+    "version": "1.2",
+    "contextFile": "d2b37e29-context.json",
+    "chunks": {
+      "3e4cd6": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777741454,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "a1f6b684"
+        },
+        "hash": "78729bb6",
+        "messageId": "system_ee957b10-4639-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "3e4cd6",
+        "hash": "98ac06df",
+        "encoded": "import%20React%20from%20'react';",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "3e4cd6",
+        "hash": "4f2a951b",
+        "encoded": "import%20%7B%20render,%20screen,%20fireEvent,%20waitFor%20%7D%20from%20'@testing-library/react';",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "3e4cd6",
+        "hash": "c9114392",
+        "encoded": "import%20userEvent%20from%20'@testing-library/user-event';",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "3e4cd6",
+        "hash": "ba232397",
+        "encoded": "import%20%7B%20ThemePicker%20%7D%20from%20'../ThemePicker';",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "3e4cd6",
+        "hash": "9455c66e",
+        "encoded": "import%20%7B%20ThemeProvider%20%7D%20from%20'../../contexts/ThemeContext';",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "3e4cd6",
+        "hash": "ce180e0c",
+        "encoded": "//%20Mock%20localStorage",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "3e4cd6",
+        "hash": "48732494",
+        "encoded": "const%20localStorageMock%20=%20(()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "3e4cd6",
+        "hash": "66c69a56",
+        "encoded": "let%20store:%20Record%3Cstring,%20string%3E%20=%20%7B%7D;",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "3e4cd6",
+        "hash": "f357e681",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "3e4cd6",
+        "hash": "0a045aa5",
+        "encoded": "getItem:%20(key:%20string)%20=%3E%20store%5Bkey%5D%20%7C%7C%20null,",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "3e4cd6",
+        "hash": "b7060b1f",
+        "encoded": "setItem:%20(key:%20string,%20value:%20string)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "3e4cd6",
+        "hash": "fa83ddf0",
+        "encoded": "store%5Bkey%5D%20=%20value.toString();",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "3e4cd6",
+        "hash": "c162cffc",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "3e4cd6",
+        "hash": "50de0d38",
+        "encoded": "clear:%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "3e4cd6",
+        "hash": "056cc42e",
+        "encoded": "store%20=%20%7B%7D;",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "3e4cd6",
+        "hash": "e0024018",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "3e4cd6",
+        "hash": "d1b5c1dd",
+        "encoded": "removeItem:%20(key:%20string)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "3e4cd6",
+        "hash": "49ca28e0",
+        "encoded": "delete%20store%5Bkey%5D;",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "3e4cd6",
+        "hash": "0b42153b",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "3e4cd6",
+        "hash": "d5064c2c",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "3e4cd6",
+        "hash": "98df8f4a",
+        "encoded": "%7D)();",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "3e4cd6",
+        "hash": "ec3e3f05",
+        "encoded": "Object.defineProperty(window,%20'localStorage',%20%7B",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "3e4cd6",
+        "hash": "736e1946",
+        "encoded": "value:%20localStorageMock,",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "3e4cd6",
+        "hash": "6b97514d",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "3e4cd6",
+        "hash": "ea3b54de",
+        "encoded": "//%20Helper%20function%20to%20render%20with%20ThemeProvider",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "3e4cd6",
+        "hash": "f0c2b85c",
+        "encoded": "const%20renderWithTheme%20=%20(component:%20React.ReactElement)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "3e4cd6",
+        "hash": "bf5835b6",
+        "encoded": "return%20render(",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "3e4cd6",
+        "hash": "406e7700",
+        "encoded": "%3CThemeProvider%3E",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "3e4cd6",
+        "hash": "4be0c59b",
+        "encoded": "%7Bcomponent%7D",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "3e4cd6",
+        "hash": "cf6d4fe1",
+        "encoded": "%3C/ThemeProvider%3E",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "3e4cd6",
+        "hash": "c7c51549",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "3e4cd6",
+        "hash": "b2fa52a5",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "3e4cd6",
+        "hash": "d3879096",
+        "encoded": "describe('ThemePicker%20Component',%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "3e4cd6",
+        "hash": "b1b5f0e0",
+        "encoded": "beforeEach(()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "3e4cd6",
+        "hash": "bc6d33be",
+        "encoded": "//%20Clear%20localStorage%20before%20each%20test",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "3e4cd6",
+        "hash": "86c0af70",
+        "encoded": "localStorageMock.clear();",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "3e4cd6",
+        "hash": "df16d1b3",
+        "encoded": "//%20Reset%20body%20classes",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "3e4cd6",
+        "hash": "1dd0e468",
+        "encoded": "document.body.className%20=%20'';",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "3e4cd6",
+        "hash": "6f909b24",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "3e4cd6",
+        "hash": "369f69c5",
+        "encoded": "test('renders%20theme%20picker%20button%20with%20moon%20icon',%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "3e4cd6",
+        "hash": "677ea09e",
+        "encoded": "renderWithTheme(%3CThemePicker%20/%3E);",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "3e4cd6",
+        "hash": "5cf7d3b0",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "3e4cd6",
+        "hash": "760de6fc",
+        "encoded": "expect(button).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "3e4cd6",
+        "hash": "ef5726ff",
+        "encoded": "//%20Check%20for%20moon%20icon%20(SVG)",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "3e4cd6",
+        "hash": "c1cd4047",
+        "encoded": "const%20moonIcon%20=%20button.querySelector('svg');",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "3e4cd6",
+        "hash": "194246d6",
+        "encoded": "expect(moonIcon).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "3e4cd6",
+        "hash": "3287ea85",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "3e4cd6",
+        "hash": "331d2330",
+        "encoded": "test('opens%20dropdown%20when%20button%20is%20clicked',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "3e4cd6",
+        "hash": "63714f3a",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "3e4cd6",
+        "hash": "35e2895f",
+        "encoded": "renderWithTheme(%3CThemePicker%20/%3E);",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "3e4cd6",
+        "hash": "f8a96b87",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "3e4cd6",
+        "hash": "66d208eb",
+        "encoded": "//%20Initially%20dropdown%20should%20not%20be%20visible",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "3e4cd6",
+        "hash": "3394f6d1",
+        "encoded": "expect(screen.queryByText('Choose%20Theme')).not.toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "3e4cd6",
+        "hash": "b016671f",
+        "encoded": "//%20Click%20button%20to%20open%20dropdown",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "3e4cd6",
+        "hash": "95286c60",
+        "encoded": "await%20user.click(button);",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "3e4cd6",
+        "hash": "c2391c2a",
+        "encoded": "//%20Dropdown%20should%20now%20be%20visible",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "3e4cd6",
+        "hash": "98da87b1",
+        "encoded": "expect(screen.getByText('Choose%20Theme')).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "3e4cd6",
+        "hash": "abd57649",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "3e4cd6",
+        "hash": "52addc41",
+        "encoded": "test('displays%20all%20available%20themes%20in%20dropdown',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "3e4cd6",
+        "hash": "9febbec4",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "3e4cd6",
+        "hash": "ceb54678",
+        "encoded": "renderWithTheme(%3CThemePicker%20/%3E);",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "3e4cd6",
+        "hash": "0ab24e6b",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "3e4cd6",
+        "hash": "5c13bf6a",
+        "encoded": "await%20user.click(button);",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "3e4cd6",
+        "hash": "f75b6632",
+        "encoded": "//%20Check%20for%20all%20theme%20options",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "3e4cd6",
+        "hash": "980ca807",
+        "encoded": "expect(screen.getByText('Default')).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "3e4cd6",
+        "hash": "8f1b95db",
+        "encoded": "expect(screen.getByText('Royal%20Windsor')).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "3e4cd6",
+        "hash": "02948efa",
+        "encoded": "expect(screen.getByText('London%20Fog')).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "3e4cd6",
+        "hash": "2bf06bf8",
+        "encoded": "expect(screen.getByText('Scottish%20Highlands')).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "3e4cd6",
+        "hash": "660484b8",
+        "encoded": "expect(screen.getByText('English%20Garden')).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "3e4cd6",
+        "hash": "60a2dd50",
+        "encoded": "expect(screen.getByText('Welsh%20Countryside')).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "3e4cd6",
+        "hash": "6e8213bb",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "3e4cd6",
+        "hash": "5801e7f1",
+        "encoded": "test('selects%20theme%20and%20applies%20correct%20class%20to%20body',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "3e4cd6",
+        "hash": "7e5aebed",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "3e4cd6",
+        "hash": "cce61509",
+        "encoded": "renderWithTheme(%3CThemePicker%20/%3E);",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "3e4cd6",
+        "hash": "06c2eab1",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "3e4cd6",
+        "hash": "4b9732bf",
+        "encoded": "await%20user.click(button);",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "3e4cd6",
+        "hash": "dc12d92f",
+        "encoded": "//%20Select%20Royal%20Windsor%20theme",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "3e4cd6",
+        "hash": "11c4ed26",
+        "encoded": "const%20royalTheme%20=%20screen.getByRole('button',%20%7B%20name:%20/select%20royal%20windsor%20theme/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "3e4cd6",
+        "hash": "fc5bff74",
+        "encoded": "await%20user.click(royalTheme);",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "3e4cd6",
+        "hash": "ea6d5fc4",
+        "encoded": "//%20Check%20if%20theme%20class%20is%20applied%20to%20body",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "3e4cd6",
+        "hash": "b61c1d63",
+        "encoded": "expect(document.body.classList.contains('theme-royal')).toBe(true);",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "3e4cd6",
+        "hash": "437fd3ca",
+        "encoded": "//%20Check%20if%20theme%20is%20saved%20to%20localStorage",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "3e4cd6",
+        "hash": "ffa4f3ab",
+        "encoded": "expect(localStorage.getItem('nhance.theme')).toBe('royal');",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "3e4cd6",
+        "hash": "6df62075",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "3e4cd6",
+        "hash": "563e45cc",
+        "encoded": "test('removes%20theme%20class%20when%20switching%20to%20default',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "3e4cd6",
+        "hash": "c3da04d4",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "3e4cd6",
+        "hash": "57eb286c",
+        "encoded": "//%20Set%20initial%20theme",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "3e4cd6",
+        "hash": "ed6e3a2b",
+        "encoded": "document.body.classList.add('theme-royal');",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "3e4cd6",
+        "hash": "d2a3519b",
+        "encoded": "localStorage.setItem('nhance.theme',%20'royal');",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "3e4cd6",
+        "hash": "9b0a1240",
+        "encoded": "renderWithTheme(%3CThemePicker%20/%3E);",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "3e4cd6",
+        "hash": "4d602dc5",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "3e4cd6",
+        "hash": "c084ea49",
+        "encoded": "await%20user.click(button);",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "3e4cd6",
+        "hash": "668f651b",
+        "encoded": "//%20Select%20Default%20theme",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "3e4cd6",
+        "hash": "458b2783",
+        "encoded": "const%20defaultTheme%20=%20screen.getByRole('button',%20%7B%20name:%20/select%20default%20theme/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "3e4cd6",
+        "hash": "decaed68",
+        "encoded": "await%20user.click(defaultTheme);",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "3e4cd6",
+        "hash": "8289d876",
+        "encoded": "//%20Check%20if%20theme%20class%20is%20removed%20from%20body",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "3e4cd6",
+        "hash": "6860cc7f",
+        "encoded": "expect(document.body.classList.contains('theme-royal')).toBe(false);",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "3e4cd6",
+        "hash": "79eb681c",
+        "encoded": "//%20Check%20if%20default%20is%20saved%20to%20localStorage",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "3e4cd6",
+        "hash": "940a384d",
+        "encoded": "expect(localStorage.getItem('nhance.theme')).toBe('default');",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "3e4cd6",
+        "hash": "f9bbf6da",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "3e4cd6",
+        "hash": "12283c19",
+        "encoded": "test('shows%20currently%20active%20theme%20indicator',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "3e4cd6",
+        "hash": "67e27189",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "3e4cd6",
+        "hash": "a03e0a79",
+        "encoded": "//%20Set%20initial%20theme",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "3e4cd6",
+        "hash": "b6164aa6",
+        "encoded": "localStorage.setItem('nhance.theme',%20'garden');",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "3e4cd6",
+        "hash": "0ce92529",
+        "encoded": "renderWithTheme(%3CThemePicker%20/%3E);",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "3e4cd6",
+        "hash": "18fe6347",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "3e4cd6",
+        "hash": "3be814b1",
+        "encoded": "await%20user.click(button);",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "3e4cd6",
+        "hash": "62da58c8",
+        "encoded": "//%20Find%20the%20active%20theme%20indicator",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "3e4cd6",
+        "hash": "b81be57f",
+        "encoded": "const%20activeIndicators%20=%20screen.getAllByText('Currently%20active');",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "3e4cd6",
+        "hash": "0877fde7",
+        "encoded": "expect(activeIndicators).toHaveLength(1);",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "3e4cd6",
+        "hash": "92be59ac",
+        "encoded": "//%20Check%20if%20it's%20associated%20with%20the%20correct%20theme",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "3e4cd6",
+        "hash": "adc29a47",
+        "encoded": "const%20gardenThemeButton%20=%20screen.getByRole('button',%20%7B%20name:%20/select%20english%20garden%20theme/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "3e4cd6",
+        "hash": "76947b06",
+        "encoded": "expect(gardenThemeButton).toContainElement(activeIndicators%5B0%5D);",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "3e4cd6",
+        "hash": "bd5f57a4",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "3e4cd6",
+        "hash": "195420a3",
+        "encoded": "test('closes%20dropdown%20when%20clicking%20outside',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "3e4cd6",
+        "hash": "c2cc5529",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "3e4cd6",
+        "hash": "5df15903",
+        "encoded": "renderWithTheme(",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "3e4cd6",
+        "hash": "23d8be2a",
+        "encoded": "%3Cdiv%3E",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "3e4cd6",
+        "hash": "815884e5",
+        "encoded": "%3CThemePicker%20/%3E",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "3e4cd6",
+        "hash": "eae239e2",
+        "encoded": "%3Cdiv%20data-testid=%22outside-element%22%3EOutside%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "3e4cd6",
+        "hash": "c09fb726",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "3e4cd6",
+        "hash": "6f473337",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "3e4cd6",
+        "hash": "e2771280",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "3e4cd6",
+        "hash": "c6677cc5",
+        "encoded": "await%20user.click(button);",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "3e4cd6",
+        "hash": "bd8effd2",
+        "encoded": "//%20Dropdown%20should%20be%20open",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "3e4cd6",
+        "hash": "f31f7a67",
+        "encoded": "expect(screen.getByText('Choose%20Theme')).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "3e4cd6",
+        "hash": "7f70ff56",
+        "encoded": "//%20Click%20outside",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "3e4cd6",
+        "hash": "0ec8cca8",
+        "encoded": "const%20outsideElement%20=%20screen.getByTestId('outside-element');",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "3e4cd6",
+        "hash": "4ecf864b",
+        "encoded": "await%20user.click(outsideElement);",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "3e4cd6",
+        "hash": "1fd6788e",
+        "encoded": "//%20Dropdown%20should%20be%20closed",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "3e4cd6",
+        "hash": "fc362be8",
+        "encoded": "await%20waitFor(()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "3e4cd6",
+        "hash": "ccfa55a0",
+        "encoded": "expect(screen.queryByText('Choose%20Theme')).not.toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "3e4cd6",
+        "hash": "4e22e99a",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "3e4cd6",
+        "hash": "67f8879c",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "3e4cd6",
+        "hash": "3ff5b6f8",
+        "encoded": "test('persists%20theme%20selection%20across%20page%20reloads',%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "3e4cd6",
+        "hash": "c289c54d",
+        "encoded": "//%20Set%20a%20theme%20in%20localStorage",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "3e4cd6",
+        "hash": "5f119517",
+        "encoded": "localStorage.setItem('nhance.theme',%20'highlands');",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "3e4cd6",
+        "hash": "4617d295",
+        "encoded": "renderWithTheme(%3CThemePicker%20/%3E);",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "3e4cd6",
+        "hash": "9795b9df",
+        "encoded": "//%20The%20component%20should%20apply%20the%20saved%20theme%20on%20mount",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "3e4cd6",
+        "hash": "67da20e7",
+        "encoded": "expect(document.body.classList.contains('theme-highlands')).toBe(true);",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "3e4cd6",
+        "hash": "c9587b39",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "3e4cd6",
+        "hash": "b6bb1dc9",
+        "encoded": "test('handles%20keyboard%20navigation',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "3e4cd6",
+        "hash": "fc535b08",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "3e4cd6",
+        "hash": "18f981f2",
+        "encoded": "renderWithTheme(%3CThemePicker%20/%3E);",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "3e4cd6",
+        "hash": "ef429370",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "3e4cd6",
+        "hash": "dda08624",
+        "encoded": "//%20Focus%20the%20button%20and%20press%20Enter%20to%20open",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "3e4cd6",
+        "hash": "552ed3f1",
+        "encoded": "button.focus();",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "3e4cd6",
+        "hash": "c1cb832f",
+        "encoded": "await%20user.keyboard('%7BEnter%7D');",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "3e4cd6",
+        "hash": "2c5f8405",
+        "encoded": "//%20Dropdown%20should%20be%20open",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "3e4cd6",
+        "hash": "4e3aea0b",
+        "encoded": "expect(screen.getByText('Choose%20Theme')).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "3e4cd6",
+        "hash": "8f620638",
+        "encoded": "//%20Press%20Escape%20to%20close",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "3e4cd6",
+        "hash": "dfcae7a1",
+        "encoded": "await%20user.keyboard('%7BEscape%7D');",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "3e4cd6",
+        "hash": "46219563",
+        "encoded": "//%20Dropdown%20should%20be%20closed",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "3e4cd6",
+        "hash": "c2cf6715",
+        "encoded": "await%20waitFor(()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "3e4cd6",
+        "hash": "f8b807f2",
+        "encoded": "expect(screen.queryByText('Choose%20Theme')).not.toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "202": {
+        "chunkId": "3e4cd6",
+        "hash": "0a41df0e",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "3e4cd6",
+        "hash": "34afd92a",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "3e4cd6",
+        "hash": "39521fd1",
+        "encoded": "test('displays%20theme%20color%20previews',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "3e4cd6",
+        "hash": "ec815762",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "3e4cd6",
+        "hash": "5a766b3d",
+        "encoded": "renderWithTheme(%3CThemePicker%20/%3E);",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "3e4cd6",
+        "hash": "7343b5c0",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "3e4cd6",
+        "hash": "81113a47",
+        "encoded": "await%20user.click(button);",
+        "prevChunkIds": []
+      },
+      "212": {
+        "chunkId": "3e4cd6",
+        "hash": "5886ce79",
+        "encoded": "//%20Check%20if%20color%20preview%20dots%20are%20rendered",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "3e4cd6",
+        "hash": "6d2f1b6c",
+        "encoded": "const%20colorDots%20=%20document.querySelectorAll('%5Bstyle*=%22background-color%22%5D');",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "3e4cd6",
+        "hash": "1fb17b42",
+        "encoded": "//%20Each%20theme%20has%203%20color%20dots,%20and%20we%20have%206%20themes",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "3e4cd6",
+        "hash": "3c60c317",
+        "encoded": "expect(colorDots.length).toBeGreaterThanOrEqual(18);",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "3e4cd6",
+        "hash": "660b2ef1",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "3e4cd6",
+        "hash": "92d958f9",
+        "encoded": "test('applies%20custom%20className%20prop',%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "220": {
+        "chunkId": "3e4cd6",
+        "hash": "07fb1893",
+        "encoded": "renderWithTheme(%3CThemePicker%20className=%22custom-class%22%20/%3E);",
+        "prevChunkIds": []
+      },
+      "222": {
+        "chunkId": "3e4cd6",
+        "hash": "61c720bf",
+        "encoded": "const%20container%20=%20document.querySelector('.custom-class');",
+        "prevChunkIds": []
+      },
+      "223": {
+        "chunkId": "3e4cd6",
+        "hash": "519ba903",
+        "encoded": "expect(container).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "3e4cd6",
+        "hash": "f698b7ce",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "3e4cd6",
+        "hash": "69089d21",
+        "encoded": "test('has%20proper%20ARIA%20attributes',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "227": {
+        "chunkId": "3e4cd6",
+        "hash": "5cdc1587",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "228": {
+        "chunkId": "3e4cd6",
+        "hash": "208c0584",
+        "encoded": "renderWithTheme(%3CThemePicker%20/%3E);",
+        "prevChunkIds": []
+      },
+      "230": {
+        "chunkId": "3e4cd6",
+        "hash": "3afc1695",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "232": {
+        "chunkId": "3e4cd6",
+        "hash": "1ceca617",
+        "encoded": "//%20Check%20initial%20ARIA%20attributes",
+        "prevChunkIds": []
+      },
+      "233": {
+        "chunkId": "3e4cd6",
+        "hash": "e827c58d",
+        "encoded": "expect(button).toHaveAttribute('aria-expanded',%20'false');",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "3e4cd6",
+        "hash": "edad7684",
+        "encoded": "expect(button).toHaveAttribute('aria-haspopup',%20'true');",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "3e4cd6",
+        "hash": "10fa6863",
+        "encoded": "//%20Open%20dropdown",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "3e4cd6",
+        "hash": "7ef76d02",
+        "encoded": "await%20user.click(button);",
+        "prevChunkIds": []
+      },
+      "239": {
+        "chunkId": "3e4cd6",
+        "hash": "97416b7c",
+        "encoded": "//%20Check%20updated%20ARIA%20attributes",
+        "prevChunkIds": []
+      },
+      "240": {
+        "chunkId": "3e4cd6",
+        "hash": "f3711902",
+        "encoded": "expect(button).toHaveAttribute('aria-expanded',%20'true');",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "3e4cd6",
+        "hash": "a0793c64",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "3e4cd6",
+        "hash": "1d3a12c5",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "3e4cd6",
+        "hash": "d35cc2e6",
+        "encoded": "describe('ThemePicker%20Integration%20Tests',%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "245": {
+        "chunkId": "3e4cd6",
+        "hash": "25c997c2",
+        "encoded": "beforeEach(()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "3e4cd6",
+        "hash": "b1c212bd",
+        "encoded": "localStorageMock.clear();",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "3e4cd6",
+        "hash": "37e2bfc7",
+        "encoded": "document.body.className%20=%20'';",
+        "prevChunkIds": []
+      },
+      "248": {
+        "chunkId": "3e4cd6",
+        "hash": "5263d6d7",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "3e4cd6",
+        "hash": "eb884f3d",
+        "encoded": "test('theme%20switching%20updates%20all%20themed%20elements',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "251": {
+        "chunkId": "3e4cd6",
+        "hash": "9f178968",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "253": {
+        "chunkId": "3e4cd6",
+        "hash": "8ff97130",
+        "encoded": "//%20Create%20a%20test%20component%20that%20uses%20theme%20variables",
+        "prevChunkIds": []
+      },
+      "254": {
+        "chunkId": "3e4cd6",
+        "hash": "f7c7ef46",
+        "encoded": "const%20ThemedComponent%20=%20()%20=%3E%20(",
+        "prevChunkIds": []
+      },
+      "255": {
+        "chunkId": "3e4cd6",
+        "hash": "bbce0286",
+        "encoded": "%3Cdiv%3E",
+        "prevChunkIds": []
+      },
+      "256": {
+        "chunkId": "3e4cd6",
+        "hash": "bee30340",
+        "encoded": "%3CThemePicker%20/%3E",
+        "prevChunkIds": []
+      },
+      "257": {
+        "chunkId": "3e4cd6",
+        "hash": "88480285",
+        "encoded": "%3Cdiv",
+        "prevChunkIds": []
+      },
+      "258": {
+        "chunkId": "3e4cd6",
+        "hash": "04231152",
+        "encoded": "data-testid=%22themed-element%22",
+        "prevChunkIds": []
+      },
+      "259": {
+        "chunkId": "3e4cd6",
+        "hash": "c26f7d66",
+        "encoded": "style=%7B%7B",
+        "prevChunkIds": []
+      },
+      "260": {
+        "chunkId": "3e4cd6",
+        "hash": "0c903dcd",
+        "encoded": "backgroundColor:%20'var(--primary)',",
+        "prevChunkIds": []
+      },
+      "261": {
+        "chunkId": "3e4cd6",
+        "hash": "7c00362b",
+        "encoded": "color:%20'var(--foreground)'",
+        "prevChunkIds": []
+      },
+      "262": {
+        "chunkId": "3e4cd6",
+        "hash": "e8977b32",
+        "encoded": "%7D%7D",
+        "prevChunkIds": []
+      },
+      "263": {
+        "chunkId": "3e4cd6",
+        "hash": "85b67e39",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "264": {
+        "chunkId": "3e4cd6",
+        "hash": "0726a48b",
+        "encoded": "Themed%20Content",
+        "prevChunkIds": []
+      },
+      "265": {
+        "chunkId": "3e4cd6",
+        "hash": "0787ca7a",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "266": {
+        "chunkId": "3e4cd6",
+        "hash": "90299403",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "267": {
+        "chunkId": "3e4cd6",
+        "hash": "6b3ef70e",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "269": {
+        "chunkId": "3e4cd6",
+        "hash": "b7cde6ff",
+        "encoded": "renderWithTheme(%3CThemedComponent%20/%3E);",
+        "prevChunkIds": []
+      },
+      "271": {
+        "chunkId": "3e4cd6",
+        "hash": "b177b77b",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "272": {
+        "chunkId": "3e4cd6",
+        "hash": "8b58320f",
+        "encoded": "await%20user.click(button);",
+        "prevChunkIds": []
+      },
+      "274": {
+        "chunkId": "3e4cd6",
+        "hash": "67e5133b",
+        "encoded": "//%20Switch%20to%20a%20different%20theme",
+        "prevChunkIds": []
+      },
+      "275": {
+        "chunkId": "3e4cd6",
+        "hash": "b044cbfd",
+        "encoded": "const%20gardenTheme%20=%20screen.getByRole('button',%20%7B%20name:%20/select%20english%20garden%20theme/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "276": {
+        "chunkId": "3e4cd6",
+        "hash": "2c3e45ab",
+        "encoded": "await%20user.click(gardenTheme);",
+        "prevChunkIds": []
+      },
+      "278": {
+        "chunkId": "3e4cd6",
+        "hash": "31be9990",
+        "encoded": "//%20The%20themed%20element%20should%20now%20use%20the%20new%20theme's%20CSS%20variables",
+        "prevChunkIds": []
+      },
+      "279": {
+        "chunkId": "3e4cd6",
+        "hash": "9eb76e01",
+        "encoded": "const%20themedElement%20=%20screen.getByTestId('themed-element');",
+        "prevChunkIds": []
+      },
+      "280": {
+        "chunkId": "3e4cd6",
+        "hash": "50ff0cb0",
+        "encoded": "const%20computedStyle%20=%20window.getComputedStyle(themedElement);",
+        "prevChunkIds": []
+      },
+      "282": {
+        "chunkId": "3e4cd6",
+        "hash": "d7555832",
+        "encoded": "//%20Note:%20In%20a%20real%20browser%20environment,%20the%20CSS%20variables%20would%20be%20resolved",
+        "prevChunkIds": []
+      },
+      "283": {
+        "chunkId": "3e4cd6",
+        "hash": "7a517dca",
+        "encoded": "//%20In%20the%20test%20environment,%20we're%20mainly%20checking%20that%20the%20theme%20class%20is%20applied",
+        "prevChunkIds": []
+      },
+      "284": {
+        "chunkId": "3e4cd6",
+        "hash": "aa499f36",
+        "encoded": "expect(document.body.classList.contains('theme-garden')).toBe(true);",
+        "prevChunkIds": []
+      },
+      "285": {
+        "chunkId": "3e4cd6",
+        "hash": "45cc4ddb",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "287": {
+        "chunkId": "3e4cd6",
+        "hash": "c7adc884",
+        "encoded": "test('multiple%20theme%20pickers%20stay%20synchronized',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "288": {
+        "chunkId": "3e4cd6",
+        "hash": "b2c09fcf",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "290": {
+        "chunkId": "3e4cd6",
+        "hash": "c6eb2fe4",
+        "encoded": "//%20Render%20multiple%20theme%20pickers",
+        "prevChunkIds": []
+      },
+      "291": {
+        "chunkId": "3e4cd6",
+        "hash": "a7d3eb2d",
+        "encoded": "renderWithTheme(",
+        "prevChunkIds": []
+      },
+      "292": {
+        "chunkId": "3e4cd6",
+        "hash": "1c704577",
+        "encoded": "%3Cdiv%3E",
+        "prevChunkIds": []
+      },
+      "293": {
+        "chunkId": "3e4cd6",
+        "hash": "fa11c8a0",
+        "encoded": "%3CThemePicker%20/%3E",
+        "prevChunkIds": []
+      },
+      "294": {
+        "chunkId": "3e4cd6",
+        "hash": "3a9ebe11",
+        "encoded": "%3CThemePicker%20/%3E",
+        "prevChunkIds": []
+      },
+      "295": {
+        "chunkId": "3e4cd6",
+        "hash": "3e86d180",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "296": {
+        "chunkId": "3e4cd6",
+        "hash": "ec3aea1d",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "298": {
+        "chunkId": "3e4cd6",
+        "hash": "69b87b12",
+        "encoded": "const%20buttons%20=%20screen.getAllByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "299": {
+        "chunkId": "3e4cd6",
+        "hash": "9bde9f18",
+        "encoded": "expect(buttons).toHaveLength(2);",
+        "prevChunkIds": []
+      },
+      "301": {
+        "chunkId": "3e4cd6",
+        "hash": "9d56cc63",
+        "encoded": "//%20Open%20first%20picker%20and%20select%20a%20theme",
+        "prevChunkIds": []
+      },
+      "302": {
+        "chunkId": "3e4cd6",
+        "hash": "77b1305f",
+        "encoded": "await%20user.click(buttons%5B0%5D);",
+        "prevChunkIds": []
+      },
+      "303": {
+        "chunkId": "3e4cd6",
+        "hash": "cf2e9db4",
+        "encoded": "const%20royalTheme%20=%20screen.getByRole('button',%20%7B%20name:%20/select%20royal%20windsor%20theme/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "304": {
+        "chunkId": "3e4cd6",
+        "hash": "df735954",
+        "encoded": "await%20user.click(royalTheme);",
+        "prevChunkIds": []
+      },
+      "306": {
+        "chunkId": "3e4cd6",
+        "hash": "629e864f",
+        "encoded": "//%20Open%20second%20picker",
+        "prevChunkIds": []
+      },
+      "307": {
+        "chunkId": "3e4cd6",
+        "hash": "903f3e04",
+        "encoded": "await%20user.click(buttons%5B1%5D);",
+        "prevChunkIds": []
+      },
+      "309": {
+        "chunkId": "3e4cd6",
+        "hash": "e14e03bc",
+        "encoded": "//%20Check%20if%20the%20second%20picker%20shows%20the%20same%20theme%20as%20active",
+        "prevChunkIds": []
+      },
+      "310": {
+        "chunkId": "3e4cd6",
+        "hash": "1bfb33e9",
+        "encoded": "const%20activeIndicators%20=%20screen.getAllByText('Currently%20active');",
+        "prevChunkIds": []
+      },
+      "311": {
+        "chunkId": "3e4cd6",
+        "hash": "abd9642f",
+        "encoded": "expect(activeIndicators).toHaveLength(1);",
+        "prevChunkIds": []
+      },
+      "313": {
+        "chunkId": "3e4cd6",
+        "hash": "c705dba1",
+        "encoded": "//%20Verify%20it's%20the%20Royal%20Windsor%20theme",
+        "prevChunkIds": []
+      },
+      "314": {
+        "chunkId": "3e4cd6",
+        "hash": "b4111926",
+        "encoded": "const%20royalThemeInSecondPicker%20=%20screen.getAllByRole('button',%20%7B%20name:%20/select%20royal%20windsor%20theme/i%20%7D)%5B0%5D;",
+        "prevChunkIds": []
+      },
+      "315": {
+        "chunkId": "3e4cd6",
+        "hash": "5bf8a8ac",
+        "encoded": "expect(royalThemeInSecondPicker).toContainElement(activeIndicators%5B0%5D);",
+        "prevChunkIds": []
+      },
+      "316": {
+        "chunkId": "3e4cd6",
+        "hash": "e4ffc3d6",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "317": {
+        "chunkId": "3e4cd6",
+        "hash": "517bdd45",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "319": {
+        "chunkId": "3e4cd6",
+        "hash": "e2d7fd4a",
+        "encoded": "//%20Accessibility%20tests",
+        "prevChunkIds": []
+      },
+      "320": {
+        "chunkId": "3e4cd6",
+        "hash": "b61546d7",
+        "encoded": "describe('ThemePicker%20Accessibility',%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "321": {
+        "chunkId": "3e4cd6",
+        "hash": "3bcff8e1",
+        "encoded": "test('is%20keyboard%20accessible',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "322": {
+        "chunkId": "3e4cd6",
+        "hash": "88133535",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "323": {
+        "chunkId": "3e4cd6",
+        "hash": "d59cdf7b",
+        "encoded": "renderWithTheme(%3CThemePicker%20/%3E);",
+        "prevChunkIds": []
+      },
+      "325": {
+        "chunkId": "3e4cd6",
+        "hash": "d4b19960",
+        "encoded": "//%20Tab%20to%20the%20theme%20picker%20button",
+        "prevChunkIds": []
+      },
+      "326": {
+        "chunkId": "3e4cd6",
+        "hash": "a8fe4a7e",
+        "encoded": "await%20user.tab();",
+        "prevChunkIds": []
+      },
+      "328": {
+        "chunkId": "3e4cd6",
+        "hash": "94141cf5",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "329": {
+        "chunkId": "3e4cd6",
+        "hash": "b1bb1ca6",
+        "encoded": "expect(button).toHaveFocus();",
+        "prevChunkIds": []
+      },
+      "331": {
+        "chunkId": "3e4cd6",
+        "hash": "8c87de90",
+        "encoded": "//%20Open%20with%20keyboard",
+        "prevChunkIds": []
+      },
+      "332": {
+        "chunkId": "3e4cd6",
+        "hash": "5e1f2fc1",
+        "encoded": "await%20user.keyboard('%7BEnter%7D');",
+        "prevChunkIds": []
+      },
+      "334": {
+        "chunkId": "3e4cd6",
+        "hash": "c41e2cc5",
+        "encoded": "//%20Dropdown%20should%20be%20open",
+        "prevChunkIds": []
+      },
+      "335": {
+        "chunkId": "3e4cd6",
+        "hash": "98991ba4",
+        "encoded": "expect(screen.getByText('Choose%20Theme')).toBeInTheDocument();",
+        "prevChunkIds": []
+      },
+      "337": {
+        "chunkId": "3e4cd6",
+        "hash": "f954b32c",
+        "encoded": "//%20Tab%20through%20theme%20options",
+        "prevChunkIds": []
+      },
+      "338": {
+        "chunkId": "3e4cd6",
+        "hash": "8c884087",
+        "encoded": "await%20user.tab();",
+        "prevChunkIds": []
+      },
+      "339": {
+        "chunkId": "3e4cd6",
+        "hash": "f68c7fac",
+        "encoded": "const%20firstThemeOption%20=%20screen.getByRole('button',%20%7B%20name:%20/select%20default%20theme/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "340": {
+        "chunkId": "3e4cd6",
+        "hash": "8a53e04c",
+        "encoded": "expect(firstThemeOption).toHaveFocus();",
+        "prevChunkIds": []
+      },
+      "341": {
+        "chunkId": "3e4cd6",
+        "hash": "6c2df485",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "343": {
+        "chunkId": "3e4cd6",
+        "hash": "56cf1b95",
+        "encoded": "test('announces%20theme%20changes%20to%20screen%20readers',%20async%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "344": {
+        "chunkId": "3e4cd6",
+        "hash": "2a388013",
+        "encoded": "const%20user%20=%20userEvent.setup();",
+        "prevChunkIds": []
+      },
+      "345": {
+        "chunkId": "3e4cd6",
+        "hash": "109d3480",
+        "encoded": "renderWithTheme(%3CThemePicker%20/%3E);",
+        "prevChunkIds": []
+      },
+      "347": {
+        "chunkId": "3e4cd6",
+        "hash": "9e9a7d42",
+        "encoded": "const%20button%20=%20screen.getByRole('button',%20%7B%20name:%20/theme%20picker/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "348": {
+        "chunkId": "3e4cd6",
+        "hash": "021fb4a0",
+        "encoded": "await%20user.click(button);",
+        "prevChunkIds": []
+      },
+      "350": {
+        "chunkId": "3e4cd6",
+        "hash": "6f15c5c8",
+        "encoded": "//%20All%20theme%20buttons%20should%20have%20proper%20aria-labels",
+        "prevChunkIds": []
+      },
+      "351": {
+        "chunkId": "3e4cd6",
+        "hash": "5df63547",
+        "encoded": "const%20themeButtons%20=%20screen.getAllByRole('button',%20%7B%20name:%20/select%20.*%20theme/i%20%7D);",
+        "prevChunkIds": []
+      },
+      "352": {
+        "chunkId": "3e4cd6",
+        "hash": "e3012fe1",
+        "encoded": "expect(themeButtons.length).toBe(6);",
+        "prevChunkIds": []
+      },
+      "354": {
+        "chunkId": "3e4cd6",
+        "hash": "45c76cd1",
+        "encoded": "themeButtons.forEach(button%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "355": {
+        "chunkId": "3e4cd6",
+        "hash": "f51ee0c9",
+        "encoded": "expect(button).toHaveAttribute('aria-label');",
+        "prevChunkIds": []
+      },
+      "356": {
+        "chunkId": "3e4cd6",
+        "hash": "9d18bb34",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "357": {
+        "chunkId": "3e4cd6",
+        "hash": "a65be2ab",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "358": {
+        "chunkId": "3e4cd6",
+        "hash": "358cb5d4",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

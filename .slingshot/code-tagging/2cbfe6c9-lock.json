@@ -1,0 +1,101 @@
+{
+  "nhance\\vite.config.ts": {
+    "filename": "vite.config.ts",
+    "path": "nhance\\vite.config.ts",
+    "version": "1.2",
+    "contextFile": "2cbfe6c9-context.json",
+    "chunks": {
+      "f7f24d": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720732,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "729f56a8",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "f7f24d",
+        "hash": "90d2076b",
+        "encoded": "import%20%7B%20defineConfig%20%7D%20from%20'vite'",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "f7f24d",
+        "hash": "4d8882de",
+        "encoded": "import%20react%20from%20'@vitejs/plugin-react'",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "f7f24d",
+        "hash": "3904a707",
+        "encoded": "import%20path%20from%20'path'",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "f7f24d",
+        "hash": "e57dd9b9",
+        "encoded": "//%20https://vite.dev/config/",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "f7f24d",
+        "hash": "9ab74713",
+        "encoded": "export%20default%20defineConfig(%7B",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "f7f24d",
+        "hash": "13d03a50",
+        "encoded": "plugins:%20%5Breact()%5D,",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "f7f24d",
+        "hash": "a034a5ad",
+        "encoded": "resolve:%20%7B",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "f7f24d",
+        "hash": "ee36374f",
+        "encoded": "alias:%20%7B",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "f7f24d",
+        "hash": "86b4b72f",
+        "encoded": "'@':%20path.resolve(__dirname,%20'./src'),",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "f7f24d",
+        "hash": "edd993f3",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "f7f24d",
+        "hash": "23312e7d",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "f7f24d",
+        "hash": "8a40929d",
+        "encoded": "%7D)",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

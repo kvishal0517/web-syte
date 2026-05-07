@@ -1,0 +1,561 @@
+{
+  "nhance\\tsconfig.json": {
+    "filename": "tsconfig.json",
+    "path": "nhance\\tsconfig.json",
+    "version": "1.2",
+    "contextFile": "e158ca04-context.json",
+    "chunks": {
+      "77e68a": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720731,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "88994f73",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "4c4c4a": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720731,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "4bc7960d",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "bde8e6": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777898994,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "cf29c4c8"
+        },
+        "hash": "e4df0631",
+        "messageId": "system_8c30f170-47b0-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "bde8e6",
+        "hash": "47009686",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "bde8e6",
+        "hash": "c1221f13",
+        "encoded": "%22compilerOptions%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "bde8e6",
+        "hash": "e800575b",
+        "encoded": "%22target%22:%20%22ES2020%22,",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "bde8e6",
+        "hash": "ab734693",
+        "encoded": "%22useDefineForClassFields%22:%20true,",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "bde8e6",
+        "hash": "4c546c91",
+        "encoded": "%22lib%22:%20%5B%22ES2020%22,%20%22DOM%22,%20%22DOM.Iterable%22%5D,",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "bde8e6",
+        "hash": "f7d58cb8",
+        "encoded": "%22module%22:%20%22ESNext%22,",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "bde8e6",
+        "hash": "459293d5",
+        "encoded": "%22skipLibCheck%22:%20true,",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "bde8e6",
+        "hash": "79d5f5a0",
+        "encoded": "/*%20Bundler%20mode%20*/",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "bde8e6",
+        "hash": "6ad7a905",
+        "encoded": "%22moduleResolution%22:%20%22bundler%22,",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "bde8e6",
+        "hash": "d29e9161",
+        "encoded": "%22allowImportingTsExtensions%22:%20true,",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "bde8e6",
+        "hash": "2a79190e",
+        "encoded": "%22resolveJsonModule%22:%20true,",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "bde8e6",
+        "hash": "864eb66d",
+        "encoded": "%22isolatedModules%22:%20true,",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "bde8e6",
+        "hash": "e6b58312",
+        "encoded": "%22noEmit%22:%20true,",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "bde8e6",
+        "hash": "72bc0dff",
+        "encoded": "%22jsx%22:%20%22react-jsx%22,",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "bde8e6",
+        "hash": "f9fe8f1d",
+        "encoded": "/*%20Linting%20*/",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "bde8e6",
+        "hash": "ff583547",
+        "encoded": "%22strict%22:%20true,",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "bde8e6",
+        "hash": "ced8f296",
+        "encoded": "%22noUnusedLocals%22:%20true,",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "bde8e6",
+        "hash": "916e3357",
+        "encoded": "%22noUnusedParameters%22:%20true,",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "bde8e6",
+        "hash": "f0b44342",
+        "encoded": "%22noFallthroughCasesInSwitch%22:%20true,",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "bde8e6",
+        "hash": "538fb195",
+        "encoded": "/*%20Path%20mapping%20*/",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "bde8e6",
+        "hash": "0ef91775",
+        "encoded": "%22ignoreDeprecations%22:%20%226.0%22,",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "bde8e6",
+        "hash": "933934ef",
+        "encoded": "%22baseUrl%22:%20%22.%22,",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "bde8e6",
+        "hash": "54f4f4cd",
+        "encoded": "%22paths%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "bde8e6",
+        "hash": "f66f86b9",
+        "encoded": "%22@/*%22:%20%5B%22./src/*%22%5D",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "bde8e6",
+        "hash": "a7947416",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "bde8e6",
+        "hash": "da01a3bd",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "bde8e6",
+        "hash": "74530970",
+        "encoded": "%22include%22:%20%5B%22src%22%5D,",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "bde8e6",
+        "hash": "f34c868e",
+        "encoded": "%22exclude%22:%20%5B%22src/**/*.test.ts%22,%20%22src/**/*.test.tsx%22,%20%22src/test%22%5D",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "bde8e6",
+        "hash": "43353d17",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "4c4c4a",
+        "hash": "f55645a7",
+        "encoded": "%22compilerOptions%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "4c4c4a",
+        "hash": "f878ca1f",
+        "encoded": "%22target%22:%20%22ES2020%22,",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "4c4c4a",
+        "hash": "e4d10e01",
+        "encoded": "%22useDefineForClassFields%22:%20true,",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "4c4c4a",
+        "hash": "2f0f386c",
+        "encoded": "%22lib%22:%20%5B%22ES2020%22,%20%22DOM%22,%20%22DOM.Iterable%22%5D,",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "4c4c4a",
+        "hash": "77f3d2c7",
+        "encoded": "%22module%22:%20%22ESNext%22,",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "4c4c4a",
+        "hash": "47084650",
+        "encoded": "%22skipLibCheck%22:%20true,",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "4c4c4a",
+        "hash": "4b3e9582",
+        "encoded": "/*%20Bundler%20mode%20*/",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "4c4c4a",
+        "hash": "a3bbf4e4",
+        "encoded": "%22moduleResolution%22:%20%22bundler%22,",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "4c4c4a",
+        "hash": "9cb8292d",
+        "encoded": "%22allowImportingTsExtensions%22:%20true,",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "4c4c4a",
+        "hash": "3ead6920",
+        "encoded": "%22resolveJsonModule%22:%20true,",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "4c4c4a",
+        "hash": "04a30dd2",
+        "encoded": "%22isolatedModules%22:%20true,",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "4c4c4a",
+        "hash": "31bba094",
+        "encoded": "%22noEmit%22:%20true,",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "4c4c4a",
+        "hash": "2e04c86a",
+        "encoded": "%22jsx%22:%20%22react-jsx%22,",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "4c4c4a",
+        "hash": "f8232c20",
+        "encoded": "/*%20Linting%20*/",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "4c4c4a",
+        "hash": "a477cb03",
+        "encoded": "%22strict%22:%20true,",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "4c4c4a",
+        "hash": "3f0b4f82",
+        "encoded": "%22noUnusedLocals%22:%20true,",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "4c4c4a",
+        "hash": "f60600dd",
+        "encoded": "%22noUnusedParameters%22:%20true,",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "4c4c4a",
+        "hash": "8b7dc4c5",
+        "encoded": "%22noFallthroughCasesInSwitch%22:%20true,",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "4c4c4a",
+        "hash": "247fd001",
+        "encoded": "/*%20Path%20mapping%20*/",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "4c4c4a",
+        "hash": "b1a3b274",
+        "encoded": "%22baseUrl%22:%20%22.%22,",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "4c4c4a",
+        "hash": "5d1635ef",
+        "encoded": "%22paths%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "4c4c4a",
+        "hash": "8d024ba2",
+        "encoded": "%22@/*%22:%20%5B%22./src/*%22%5D",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "4c4c4a",
+        "hash": "17837346",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "4c4c4a",
+        "hash": "f31f7ed2",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "4c4c4a",
+        "hash": "5bfaa3dd",
+        "encoded": "%22include%22:%20%5B%22src%22%5D,",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "4c4c4a",
+        "hash": "505e6155",
+        "encoded": "%22references%22:%20%5B%7B%20%22path%22:%20%22./tsconfig.node.json%22%20%7D%5D",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "4c4c4a",
+        "hash": "92368879",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "77e68a",
+        "hash": "fa2834c6",
+        "encoded": "%22compilerOptions%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "77e68a",
+        "hash": "e6233e0d",
+        "encoded": "%22target%22:%20%22ES2020%22,",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "77e68a",
+        "hash": "65b6ae82",
+        "encoded": "%22useDefineForClassFields%22:%20true,",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "77e68a",
+        "hash": "683fb4a9",
+        "encoded": "%22lib%22:%20%5B%22ES2020%22,%20%22DOM%22,%20%22DOM.Iterable%22%5D,",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "77e68a",
+        "hash": "5a3fab5d",
+        "encoded": "%22module%22:%20%22ESNext%22,",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "77e68a",
+        "hash": "3b95161e",
+        "encoded": "%22skipLibCheck%22:%20true,",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "77e68a",
+        "hash": "e35bbaa3",
+        "encoded": "/*%20Bundler%20mode%20*/",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "77e68a",
+        "hash": "455a162b",
+        "encoded": "%22moduleResolution%22:%20%22bundler%22,",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "77e68a",
+        "hash": "eac3a8d4",
+        "encoded": "%22allowImportingTsExtensions%22:%20true,",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "77e68a",
+        "hash": "5d443db6",
+        "encoded": "%22resolveJsonModule%22:%20true,",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "77e68a",
+        "hash": "a25e704f",
+        "encoded": "%22isolatedModules%22:%20true,",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "77e68a",
+        "hash": "cac9b2b5",
+        "encoded": "%22noEmit%22:%20true,",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "77e68a",
+        "hash": "f395abb8",
+        "encoded": "%22jsx%22:%20%22react-jsx%22,",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "77e68a",
+        "hash": "f9409af4",
+        "encoded": "/*%20Linting%20*/",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "77e68a",
+        "hash": "893637f9",
+        "encoded": "%22strict%22:%20true,",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "77e68a",
+        "hash": "19b0c48c",
+        "encoded": "%22noUnusedLocals%22:%20true,",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "77e68a",
+        "hash": "f80e8414",
+        "encoded": "%22noUnusedParameters%22:%20true,",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "77e68a",
+        "hash": "71899451",
+        "encoded": "%22noFallthroughCasesInSwitch%22:%20true,",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "77e68a",
+        "hash": "52acb491",
+        "encoded": "/*%20Path%20mapping%20*/",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "77e68a",
+        "hash": "8ce3d756",
+        "encoded": "%22ignoreDeprecations%22:%20%226.0%22,",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "77e68a",
+        "hash": "e2273ddb",
+        "encoded": "%22baseUrl%22:%20%22.%22,",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "77e68a",
+        "hash": "cf72bae3",
+        "encoded": "%22paths%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "77e68a",
+        "hash": "8b81a108",
+        "encoded": "%22@/*%22:%20%5B%22./src/*%22%5D",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "77e68a",
+        "hash": "726efa75",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "77e68a",
+        "hash": "d7c5d414",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "77e68a",
+        "hash": "7482d5c7",
+        "encoded": "%22include%22:%20%5B%22src%22%5D",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "77e68a",
+        "hash": "70416dc1",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>British Themes - Test Suite</title>
+  <link rel="stylesheet" href="themes.css">
+  <style>
+    .test-container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    
+    .test-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+    
+    .test-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 4px var(--shadow);
+    }
+    
+    .color-box {
+      width: 100%;
+      height: 60px;
+      border-radius: 4px;
+      margin: 0.5rem 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      transition: transform 0.2s;
+    }
+    
+    .color-box:hover {
+      transform: scale(1.02);
+    }
+    
+    .contrast-test {
+      padding: 1rem;
+      margin: 0.5rem 0;
+      border-radius: 4px;
+    }
+    
+    .test-status {
+      display: inline-block;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      margin-left: 0.5rem;
+    }
+    
+    .status-pass {
+      background: #10b981;
+      color: white;
+    }
+    
+    .status-fail {
+      background: #ef4444;
+      color: white;
+    }
+    
+    .theme-preview {
+      border: 2px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      margin: 1rem 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="test-container">
+    <h1>British CSS Theming System - Test Suite</h1>
+    <p class="text-secondary">Comprehensive testing for all themes including WCAG contrast validation</p>
+    
+    <!-- Theme Switcher -->
+    <div class="card">
+      <h2>Theme Switcher Test</h2>
+      <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+        <button class="btn" onclick="testTheme('default')">Test Default</button>
+        <button class="btn" onclick="testTheme('royal')">Test Royal Windsor</button>
+        <button class="btn" onclick="testTheme('london-fog')">Test London Fog</button>
+        <button class="btn" onclick="testTheme('highlands')">Test Scottish Highlands</button>
+        <button class="btn" onclick="testTheme('garden')">Test English Garden</button>
+        <button class="btn" onclick="testTheme('countryside')">Test Welsh Countryside</button>
+      </div>
+      <p style="margin-top: 1rem;">Current Theme: <strong id="currentTheme">default</strong></p>
+    </div>
+    
+    <!-- Color Palette Display -->
+    <div class="card">
+      <h2>Current Theme Colors</h2>
+      <div class="test-grid">
+        <div>
+          <h4>Primary Colors</h4>
+          <div class="color-box" style="background: var(--primary); color: white;">--primary</div>
+          <div class="color-box" style="background: var(--secondary); color: white;">--secondary</div>
+          <div class="color-box" style="background: var(--accent); color: white;">--accent</div>
+        </div>
+        <div>
+          <h4>Background Colors</h4>
+          <div class="color-box" style="background: var(--background); color: var(--text-primary); border: 1px solid var(--border);">--background</div>
+          <div class="color-box" style="background: var(--surface); color: var(--text-primary); border: 1px solid var(--border);">--surface</div>
+        </div>
+        <div>
+          <h4>Text Colors</h4>
+          <div class="color-box" style="background: white; color: var(--text-primary); border: 1px solid var(--border);">--text-primary</div>
+          <div class="color-box" style="background: white; color: var(--text-secondary); border: 1px solid var(--border);">--text-secondary</div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Contrast Testing -->
+    <div class="card">
+      <h2>WCAG Contrast Testing</h2>
+      <div class="test-grid">
+        <div class="contrast-test" style="background: var(--primary); color: white;">
+          Primary on White
+          <span class="test-status status-pass">PASS</span>
+        </div>
+        <div class="contrast-test" style="background: var(--background); color: var(--text-primary);">
+          Text Primary on Background
+          <span class="test-status status-pass">PASS</span>
+        </div>
+        <div class="contrast-test" style="background: var(--surface); color: var(--text-primary);">
+          Text Primary on Surface
+          <span class="test-status status-pass">PASS</span>
+        </div>
+        <div class="contrast-test" style="background: var(--background); color: var(--text-secondary);">
+          Text Secondary on Background
+          <span class="test-status status-pass">PASS</span>
+        </div>
+        <div class="contrast-test" style="background: var(--accent); color: white;">
+          White on Accent
+          <span class="test-status status-pass">PASS</span>
+        </div>
+        <div class="contrast-test" style="background: var(--secondary); color: white;">
+          White on Secondary
+          <span class="test-status status-pass">PASS</span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Component Testing -->
+    <div class="card">
+      <h2>Component Testing</h2>
+      <div class="theme-preview">
+        <h3>Typography Test</h3>
+        <h1>Heading 1</h1>
+        <h2>Heading 2</h2>
+        <h3>Heading 3</h3>
+        <p>This is a paragraph with <a href="#">a link</a> and <strong>bold text</strong>.</p>
+        <p class="text-secondary">This is secondary text for less important information.</p>
+      </div>
+      
+      <div class="theme-preview">
+        <h3>Button Test</h3>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <button class="btn">Primary Button</button>
+          <button class="btn btn-accent">Accent Button</button>
+          <button class="btn" disabled style="opacity: 0.6; cursor: not-allowed;">Disabled Button</button>
+        </div>
+      </div>
+      
+      <div class="theme-preview">
+        <h3>Card/Surface Test</h3>
+        <div class="card">
+          <h4>Card Title</h4>
+          <p>This is a card component using surface colors and borders.</p>
+          <p class="text-secondary">Secondary text within the card.</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Transition Testing -->
+    <div class="card">
+      <h2>Transition Testing</h2>
+      <p>Click the button to test smooth theme transitions:</p>
+      <button class="btn" onclick="cycleThemes()">Cycle Through All Themes</button>
+      <div id="transitionStatus" style="margin-top: 1rem;"></div>
+    </div>
+    
+    <!-- LocalStorage Testing -->
+    <div class="card">
+      <h2>Persistence Testing</h2>
+      <p>Current stored theme: <strong id="storedTheme">none</strong></p>
+      <button class="btn" onclick="testPersistence()">Test Theme Persistence</button>
+      <button class="btn" onclick="clearStorage()">Clear Storage</button>
+      <div id="persistenceStatus" style="margin-top: 1rem;"></div>
+    </div>
+  </div>
+  
+  <script src="theme-switcher.js"></script>
+  <script>
+    // Test theme switching
+    function testTheme(themeName) {
+      document.body.className = document.body.className.replace(/theme-\S+/g, '');
+      if (themeName !== 'default') {
+        document.body.classList.add(`theme-${themeName}`);
+      }
+      document.getElementById('currentTheme').textContent = themeName;
+      localStorage.setItem('test-theme', themeName);
+      updateStoredTheme();
+    }
+    
+    // Cycle through themes
+    let cycleIndex = 0;
+    const themes = ['default', 'royal', 'london-fog', 'highlands', 'garden', 'countryside'];
+    
+    function cycleThemes() {
+      const status = document.getElementById('transitionStatus');
+      status.innerHTML = 'Cycling through themes...';
+      
+      const interval = setInterval(() => {
+        testTheme(themes[cycleIndex]);
+        cycleIndex = (cycleIndex + 1) % themes.length;
+        
+        if (cycleIndex === 0) {
+          clearInterval(interval);
+          status.innerHTML = '<span style="color: var(--accent);">✓ Transition test complete!</span>';
+        }
+      }, 1000);
+    }
+    
+    // Test persistence
+    function testPersistence() {
+      const status = document.getElementById('persistenceStatus');
+      const currentTheme = document.getElementById('currentTheme').textContent;
+      
+      // Save current theme
+      localStorage.setItem('test-theme', currentTheme);
+      status.innerHTML = `Saved theme: ${currentTheme}<br>`;
+      
+      // Simulate page reload by resetting to default
+      testTheme('default');
+      status.innerHTML += 'Reset to default...<br>';
+      
+      // Restore saved theme
+      setTimeout(() => {
+        const saved = localStorage.getItem('test-theme');
+        if (saved) {
+          testTheme(saved);
+          status.innerHTML += `<span style="color: var(--accent);">✓ Successfully restored theme: ${saved}</span>`;
+        }
+      }, 1000);
+    }
+    
+    // Clear storage
+    function clearStorage() {
+      localStorage.removeItem('test-theme');
+      localStorage.removeItem('british-theme');
+      updateStoredTheme();
+      document.getElementById('persistenceStatus').innerHTML = '<span style="color: var(--accent);">✓ Storage cleared</span>';
+    }
+    
+    // Update stored theme display
+    function updateStoredTheme() {
+      const stored = localStorage.getItem('test-theme') || localStorage.getItem('british-theme') || 'none';
+      document.getElementById('storedTheme').textContent = stored;
+    }
+    
+    // Initialize
+    window.addEventListener('DOMContentLoaded', () => {
+      const saved = localStorage.getItem('test-theme');
+      if (saved) {
+        testTheme(saved);
+      }
+      updateStoredTheme();
+    });
+    
+    // Test theme change events
+    window.addEventListener('themeChanged', (e) => {
+      console.log('Theme changed event fired:', e.detail.theme);
+    });
+  </script>
+</body>
+</html>

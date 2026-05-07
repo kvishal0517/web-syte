@@ -1,0 +1,41 @@
+{
+  "nhance\\src\\components\\ui\\badge.tsx": {
+    "filename": "badge.tsx",
+    "path": "nhance\\src\\components\\ui\\badge.tsx",
+    "version": "1.2",
+    "contextFile": "b4b8d17a-context.json",
+    "chunks": {
+      "07a64b": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777898991,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "cf29c4c8"
+        },
+        "hash": "fa713a74",
+        "messageId": "system_8c30f170-47b0-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "5": {
+        "chunkId": "07a64b",
+        "hash": "2e110028",
+        "encoded": "const%20badgeVariants%20=%20cva(",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "07a64b",
+        "hash": "4473824a",
+        "encoded": "%22inline-flex%20items-center%20rounded-full%20border%20px-3%20py-1%20text-xs%20font-semibold%20transition-colors%20focus:outline-none%20focus:ring-2%20focus:ring-ring%20focus:ring-offset-2%22,",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

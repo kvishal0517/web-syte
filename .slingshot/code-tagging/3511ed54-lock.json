@@ -1,0 +1,1444 @@
+{
+  "nhance\\src\\components\\LocalePicker.tsx": {
+    "filename": "LocalePicker.tsx",
+    "path": "nhance\\src\\components\\LocalePicker.tsx",
+    "version": "1.2",
+    "contextFile": "3511ed54-context.json",
+    "chunks": {
+      "c5289c": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720735,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "839f352d",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "103d43": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720735,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "ab9a076d",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "103d43",
+        "hash": "21a00bd6",
+        "encoded": "import%20React,%20%7B%20useState,%20useEffect%20%7D%20from%20'react';",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "103d43",
+        "hash": "a94d23ab",
+        "encoded": "import%20%7B%20useLocale%20%7D%20from%20'@/lib/locale-context';",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "103d43",
+        "hash": "dfbcd21d",
+        "encoded": "import%20%7B%20regions,%20languages%20%7D%20from%20'@/lib/i18n';",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "103d43",
+        "hash": "06241dac",
+        "encoded": "import%20%7B%20Button%20%7D%20from%20'@/components/ui/button';",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "103d43",
+        "hash": "cdbf2916",
+        "encoded": "import%20%7B%20Card%20%7D%20from%20'@/components/ui/card';",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "103d43",
+        "hash": "44d23245",
+        "encoded": "import%20%7B%20BrandMark%20%7D%20from%20'./BrandMark';",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "103d43",
+        "hash": "d21844ff",
+        "encoded": "import%20%7B%20cn%20%7D%20from%20'@/lib/utils';",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "103d43",
+        "hash": "a3a4855a",
+        "encoded": "import%20%7B%20Check%20%7D%20from%20'lucide-react';",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "103d43",
+        "hash": "94de9e00",
+        "encoded": "const%20STORAGE_KEY%20=%20'nhance.locale.v1';",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "103d43",
+        "hash": "c341d803",
+        "encoded": "export%20const%20LocalePicker:%20React.FC%20=%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "103d43",
+        "hash": "41a39a4f",
+        "encoded": "const%20%7B%20setLocale%20%7D%20=%20useLocale();",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "103d43",
+        "hash": "0963089e",
+        "encoded": "const%20%5Bstep,%20setStep%5D%20=%20useState%3C1%20%7C%202%3E(1);",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "103d43",
+        "hash": "1a210f72",
+        "encoded": "const%20%5BselectedRegion,%20setSelectedRegion%5D%20=%20useState%3Cstring%3E('');",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "103d43",
+        "hash": "f9e10d3b",
+        "encoded": "const%20%5BselectedLanguage,%20setSelectedLanguage%5D%20=%20useState%3Cstring%3E('');",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "103d43",
+        "hash": "429ad2c2",
+        "encoded": "const%20%5Bshow,%20setShow%5D%20=%20useState(false);",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "103d43",
+        "hash": "e22c6916",
+        "encoded": "useEffect(()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "103d43",
+        "hash": "80900953",
+        "encoded": "//%20Check%20if%20locale%20is%20already%20set",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "103d43",
+        "hash": "0035789c",
+        "encoded": "const%20stored%20=%20localStorage.getItem(STORAGE_KEY);",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "103d43",
+        "hash": "58efef75",
+        "encoded": "if%20(!stored)%20%7B",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "103d43",
+        "hash": "bb5292d8",
+        "encoded": "setShow(true);",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "103d43",
+        "hash": "7b3531ab",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "103d43",
+        "hash": "aee5bdc1",
+        "encoded": "%7D,%20%5B%5D);",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "103d43",
+        "hash": "20255b01",
+        "encoded": "if%20(!show)%20return%20null;",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "103d43",
+        "hash": "3b0da3e8",
+        "encoded": "const%20handleRegionSelect%20=%20(regionCode:%20string)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "103d43",
+        "hash": "73befa9d",
+        "encoded": "setSelectedRegion(regionCode);",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "103d43",
+        "hash": "76ab349d",
+        "encoded": "setStep(2);",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "103d43",
+        "hash": "8080b9e9",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "103d43",
+        "hash": "8095fe8d",
+        "encoded": "const%20handleLanguageSelect%20=%20(languageCode:%20string)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "103d43",
+        "hash": "1b73f97d",
+        "encoded": "setSelectedLanguage(languageCode);",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "103d43",
+        "hash": "ba0e82eb",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "103d43",
+        "hash": "2b6d90d0",
+        "encoded": "const%20handleContinue%20=%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "103d43",
+        "hash": "b19ab7db",
+        "encoded": "if%20(selectedRegion%20&&%20selectedLanguage)%20%7B",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "103d43",
+        "hash": "1dae5ecd",
+        "encoded": "setLocale(selectedRegion,%20selectedLanguage);",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "103d43",
+        "hash": "99bae8f5",
+        "encoded": "setShow(false);",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "103d43",
+        "hash": "98f83ab6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "103d43",
+        "hash": "eb717fe2",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "103d43",
+        "hash": "00d9ccec",
+        "encoded": "const%20handleBack%20=%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "103d43",
+        "hash": "c03acc75",
+        "encoded": "setStep(1);",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "103d43",
+        "hash": "14048629",
+        "encoded": "setSelectedLanguage('');",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "103d43",
+        "hash": "6fab5950",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "103d43",
+        "hash": "6f0634b5",
+        "encoded": "const%20selectedRegionData%20=%20regions%5BselectedRegion%5D;",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "103d43",
+        "hash": "581c0fd3",
+        "encoded": "const%20recommendedLanguages%20=%20selectedRegionData?.languages%20%7C%7C%20%5B%5D;",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "103d43",
+        "hash": "811dd336",
+        "encoded": "const%20otherLanguages%20=%20Object.keys(languages).filter(",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "103d43",
+        "hash": "a9b186f8",
+        "encoded": "(lang)%20=%3E%20!recommendedLanguages.includes(lang)",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "103d43",
+        "hash": "fcbe4ad9",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "103d43",
+        "hash": "2916ac80",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "103d43",
+        "hash": "5eca9bb4",
+        "encoded": "%3Cdiv%20className=%22fixed%20inset-0%20z-50%20flex%20items-center%20justify-center%20p-4%22%3E",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "103d43",
+        "hash": "6d1dd605",
+        "encoded": "%7B/*%20Backdrop%20*/%7D",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "103d43",
+        "hash": "3625a14c",
+        "encoded": "%3Cdiv%20className=%22absolute%20inset-0%20bg-background/80%20backdrop-blur-sm%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "103d43",
+        "hash": "9e350802",
+        "encoded": "%7B/*%20Background%20mesh%20*/%7D",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "103d43",
+        "hash": "ea6da438",
+        "encoded": "%3Cdiv%20className=%22absolute%20inset-0%20bg-mesh%20opacity-20%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "103d43",
+        "hash": "52ed9b19",
+        "encoded": "%7B/*%20Modal%20*/%7D",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "103d43",
+        "hash": "4d67623e",
+        "encoded": "%3Cdiv%20className=%22relative%20w-full%20max-w-4xl%22%3E",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "103d43",
+        "hash": "63013bc9",
+        "encoded": "%3CCard%20className=%22border-2%20p-8%22%3E",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "103d43",
+        "hash": "18d51305",
+        "encoded": "%7B/*%20Header%20*/%7D",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "103d43",
+        "hash": "436e76f2",
+        "encoded": "%3Cdiv%20className=%22mb-8%20text-center%22%3E",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "103d43",
+        "hash": "4d9d613c",
+        "encoded": "%3CBrandMark%20size=%22xl%22%20className=%22mb-4%20justify-center%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "103d43",
+        "hash": "603d2828",
+        "encoded": "%3Ch1%20className=%22text-3xl%20font-bold%22%3EWelcome%20to%20nH%C3%A4nce%3C/h1%3E",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "103d43",
+        "hash": "cd56e85a",
+        "encoded": "%3Cp%20className=%22mt-2%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "103d43",
+        "hash": "b1fdc059",
+        "encoded": "Select%20your%20region%20and%20language",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "103d43",
+        "hash": "407999ff",
+        "encoded": "%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "103d43",
+        "hash": "8efa883c",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "103d43",
+        "hash": "b505ebef",
+        "encoded": "%7B/*%20Step%20indicator%20*/%7D",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "103d43",
+        "hash": "170d547c",
+        "encoded": "%3Cdiv%20className=%22mb-8%20flex%20items-center%20justify-center%20gap-2%22%3E",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "103d43",
+        "hash": "990f5fe0",
+        "encoded": "%3Cdiv",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "103d43",
+        "hash": "1fa2a2cf",
+        "encoded": "className=%7Bcn(",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "103d43",
+        "hash": "d16c59d4",
+        "encoded": "'flex%20h-8%20w-8%20items-center%20justify-center%20rounded-full%20text-sm%20font-medium',",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "103d43",
+        "hash": "bafe1db3",
+        "encoded": "step%20%3E=%201",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "103d43",
+        "hash": "8f78fc93",
+        "encoded": "?%20'bg-primary%20text-primary-foreground'",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "103d43",
+        "hash": "b591b6a9",
+        "encoded": ":%20'bg-muted%20text-muted-foreground'",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "103d43",
+        "hash": "367401a2",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "103d43",
+        "hash": "a15980df",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "103d43",
+        "hash": "5eaddcba",
+        "encoded": "1",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "103d43",
+        "hash": "e4f43b7f",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "103d43",
+        "hash": "440d06d3",
+        "encoded": "%3Cdiv%20className=%22h-px%20w-16%20bg-border%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "103d43",
+        "hash": "26d61ccf",
+        "encoded": "%3Cdiv",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "103d43",
+        "hash": "8135840a",
+        "encoded": "className=%7Bcn(",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "103d43",
+        "hash": "f4fd984d",
+        "encoded": "'flex%20h-8%20w-8%20items-center%20justify-center%20rounded-full%20text-sm%20font-medium',",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "103d43",
+        "hash": "5799126e",
+        "encoded": "step%20%3E=%202",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "103d43",
+        "hash": "2d0f24cc",
+        "encoded": "?%20'bg-primary%20text-primary-foreground'",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "103d43",
+        "hash": "b50d2873",
+        "encoded": ":%20'bg-muted%20text-muted-foreground'",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "103d43",
+        "hash": "bfd72cf6",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "103d43",
+        "hash": "82ff7a3b",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "103d43",
+        "hash": "a53d9de8",
+        "encoded": "2",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "103d43",
+        "hash": "c9250a34",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "103d43",
+        "hash": "8cab0943",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "103d43",
+        "hash": "55a90c23",
+        "encoded": "%7B/*%20Content%20*/%7D",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "103d43",
+        "hash": "0a22e39c",
+        "encoded": "%7Bstep%20===%201%20&&%20(",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "103d43",
+        "hash": "80133157",
+        "encoded": "%3Cdiv%3E",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "103d43",
+        "hash": "cee03777",
+        "encoded": "%3Ch2%20className=%22mb-6%20text-center%20text-xl%20font-semibold%22%3E",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "103d43",
+        "hash": "a99ba419",
+        "encoded": "Choose%20your%20region",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "103d43",
+        "hash": "d1449d71",
+        "encoded": "%3C/h2%3E",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "103d43",
+        "hash": "549cae02",
+        "encoded": "%3Cdiv%20className=%22grid%20grid-cols-2%20gap-3%20sm:grid-cols-3%20md:grid-cols-5%22%3E",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "103d43",
+        "hash": "22aa028a",
+        "encoded": "%7BObject.entries(regions).map((%5Bcode,%20region%5D)%20=%3E%20(",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "103d43",
+        "hash": "2a842ab1",
+        "encoded": "%3Cbutton",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "103d43",
+        "hash": "29351297",
+        "encoded": "key=%7Bcode%7D",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "103d43",
+        "hash": "3863092b",
+        "encoded": "onClick=%7B()%20=%3E%20handleRegionSelect(code)%7D",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "103d43",
+        "hash": "9db1ddde",
+        "encoded": "className=%7Bcn(",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "103d43",
+        "hash": "c9b84923",
+        "encoded": "'group%20relative%20rounded-xl%20border-2%20p-4%20text-center%20transition-all%20hover:border-primary%20hover:shadow-md',",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "103d43",
+        "hash": "aca89ba0",
+        "encoded": "selectedRegion%20===%20code",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "103d43",
+        "hash": "aaf2f62f",
+        "encoded": "?%20'border-primary%20bg-primary/5'",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "103d43",
+        "hash": "8e5d2bd7",
+        "encoded": ":%20'border-border'",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "103d43",
+        "hash": "cac6a5f7",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "103d43",
+        "hash": "d3b7a559",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "103d43",
+        "hash": "4679252b",
+        "encoded": "%3Cdiv%20className=%22mb-2%20text-3xl%22%3E%7Bregion.flag%7D%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "103d43",
+        "hash": "ed7a7125",
+        "encoded": "%3Cdiv%20className=%22font-medium%22%3E%7Bregion.name%7D%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "103d43",
+        "hash": "41bfc90e",
+        "encoded": "%3Cdiv%20className=%22text-sm%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "103d43",
+        "hash": "cc106f4e",
+        "encoded": "%7Bregion.currencySymbol%7D%20%7Bregion.currency%7D",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "103d43",
+        "hash": "a284698b",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "103d43",
+        "hash": "2f6bbc7f",
+        "encoded": "%3Cdiv%20className=%22text-xs%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "103d43",
+        "hash": "cdee9603",
+        "encoded": "%7Bregion.taxLabel%7D",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "103d43",
+        "hash": "ec4ca105",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "103d43",
+        "hash": "a3ecea25",
+        "encoded": "%7BselectedRegion%20===%20code%20&&%20(",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "103d43",
+        "hash": "f4a6a6ef",
+        "encoded": "%3CCheck%20className=%22absolute%20right-2%20top-2%20h-4%20w-4%20text-primary%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "103d43",
+        "hash": "f69ae4c6",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "103d43",
+        "hash": "abd0b464",
+        "encoded": "%3C/button%3E",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "103d43",
+        "hash": "6fd40064",
+        "encoded": "))%7D",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "103d43",
+        "hash": "8ffa52be",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "103d43",
+        "hash": "2601914f",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "103d43",
+        "hash": "0cf7e260",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "103d43",
+        "hash": "3ce6f8aa",
+        "encoded": "%7Bstep%20===%202%20&&%20selectedRegionData%20&&%20(",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "103d43",
+        "hash": "cdd1bf22",
+        "encoded": "%3Cdiv%3E",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "103d43",
+        "hash": "6f9c650c",
+        "encoded": "%3Ch2%20className=%22mb-6%20text-center%20text-xl%20font-semibold%22%3E",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "103d43",
+        "hash": "3333114f",
+        "encoded": "Choose%20your%20language",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "103d43",
+        "hash": "5814f335",
+        "encoded": "%3C/h2%3E",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "103d43",
+        "hash": "826cd5d7",
+        "encoded": "%7B/*%20Recommended%20languages%20*/%7D",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "103d43",
+        "hash": "6750c24f",
+        "encoded": "%7BrecommendedLanguages.length%20%3E%200%20&&%20(",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "103d43",
+        "hash": "4f56eb71",
+        "encoded": "%3Cdiv%20className=%22mb-6%22%3E",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "103d43",
+        "hash": "d561360b",
+        "encoded": "%3Ch3%20className=%22mb-3%20text-sm%20font-medium%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "103d43",
+        "hash": "d841eb89",
+        "encoded": "Recommended",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "103d43",
+        "hash": "757ab3f4",
+        "encoded": "%3C/h3%3E",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "103d43",
+        "hash": "65dcb0cf",
+        "encoded": "%3Cdiv%20className=%22grid%20grid-cols-2%20gap-3%20sm:grid-cols-3%22%3E",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "103d43",
+        "hash": "6f885814",
+        "encoded": "%7BrecommendedLanguages.map((langCode)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "103d43",
+        "hash": "18d5614e",
+        "encoded": "const%20lang%20=%20languages%5BlangCode%5D;",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "103d43",
+        "hash": "40696770",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "103d43",
+        "hash": "a1b1be4f",
+        "encoded": "%3Cbutton",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "103d43",
+        "hash": "9e7483d8",
+        "encoded": "key=%7BlangCode%7D",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "103d43",
+        "hash": "f7a6f962",
+        "encoded": "onClick=%7B()%20=%3E%20handleLanguageSelect(langCode)%7D",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "103d43",
+        "hash": "1923f826",
+        "encoded": "className=%7Bcn(",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "103d43",
+        "hash": "b575cd62",
+        "encoded": "'relative%20rounded-xl%20border-2%20p-4%20text-center%20transition-all%20hover:border-primary%20hover:shadow-md',",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "103d43",
+        "hash": "ab8ae6bc",
+        "encoded": "selectedLanguage%20===%20langCode",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "103d43",
+        "hash": "14e5ad9c",
+        "encoded": "?%20'border-primary%20bg-primary/5'",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "103d43",
+        "hash": "9634234b",
+        "encoded": ":%20'border-border'",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "103d43",
+        "hash": "3aa256c9",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "103d43",
+        "hash": "bda90d89",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "103d43",
+        "hash": "6c83c3bd",
+        "encoded": "%3Cdiv%20className=%22font-medium%22%3E%7Blang.nativeName%7D%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "103d43",
+        "hash": "4dd642c6",
+        "encoded": "%3Cdiv%20className=%22text-sm%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "103d43",
+        "hash": "7026e119",
+        "encoded": "%7Blang.name%7D",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "103d43",
+        "hash": "aed13a6e",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "103d43",
+        "hash": "c7fcc7f6",
+        "encoded": "%7BselectedLanguage%20===%20langCode%20&&%20(",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "103d43",
+        "hash": "f430563e",
+        "encoded": "%3CCheck%20className=%22absolute%20right-2%20top-2%20h-4%20w-4%20text-primary%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "103d43",
+        "hash": "1b696d57",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "103d43",
+        "hash": "3008b837",
+        "encoded": "%3C/button%3E",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "103d43",
+        "hash": "da5ae3d6",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "103d43",
+        "hash": "782447f7",
+        "encoded": "%7D)%7D",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "103d43",
+        "hash": "84d15a15",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "103d43",
+        "hash": "4290e25f",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "103d43",
+        "hash": "3e3ebf23",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "103d43",
+        "hash": "15245e48",
+        "encoded": "%7B/*%20Other%20languages%20*/%7D",
+        "prevChunkIds": []
+      },
+      "176": {
+        "chunkId": "103d43",
+        "hash": "33f0d272",
+        "encoded": "%3Cdiv%3E",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "103d43",
+        "hash": "e0d8ee8e",
+        "encoded": "%3Ch3%20className=%22mb-3%20text-sm%20font-medium%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "103d43",
+        "hash": "fb5e89f2",
+        "encoded": "Other%20languages",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "103d43",
+        "hash": "bdc897a6",
+        "encoded": "%3C/h3%3E",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "103d43",
+        "hash": "a9c9837a",
+        "encoded": "%3Cdiv%20className=%22grid%20grid-cols-2%20gap-3%20sm:grid-cols-3%20md:grid-cols-4%22%3E",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "103d43",
+        "hash": "f75ffb4d",
+        "encoded": "%7BotherLanguages.map((langCode)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "103d43",
+        "hash": "417e285b",
+        "encoded": "const%20lang%20=%20languages%5BlangCode%5D;",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "103d43",
+        "hash": "6f44663e",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "103d43",
+        "hash": "36da313d",
+        "encoded": "%3Cbutton",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "103d43",
+        "hash": "70b15d7a",
+        "encoded": "key=%7BlangCode%7D",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "103d43",
+        "hash": "f13de6a9",
+        "encoded": "onClick=%7B()%20=%3E%20handleLanguageSelect(langCode)%7D",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "103d43",
+        "hash": "04c8ba98",
+        "encoded": "className=%7Bcn(",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "103d43",
+        "hash": "4557150b",
+        "encoded": "'relative%20rounded-xl%20border-2%20p-4%20text-center%20transition-all%20hover:border-primary%20hover:shadow-md',",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "103d43",
+        "hash": "578c466e",
+        "encoded": "selectedLanguage%20===%20langCode",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "103d43",
+        "hash": "e5606cb4",
+        "encoded": "?%20'border-primary%20bg-primary/5'",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "103d43",
+        "hash": "568cf353",
+        "encoded": ":%20'border-border'",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "103d43",
+        "hash": "a210a860",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "103d43",
+        "hash": "770f1ec1",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "103d43",
+        "hash": "f1a020a6",
+        "encoded": "%3Cdiv%20className=%22font-medium%22%3E%7Blang.nativeName%7D%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "103d43",
+        "hash": "9d958013",
+        "encoded": "%3Cdiv%20className=%22text-sm%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "103d43",
+        "hash": "283baa32",
+        "encoded": "%7Blang.name%7D",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "103d43",
+        "hash": "c043ced1",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "103d43",
+        "hash": "cf524931",
+        "encoded": "%7BselectedLanguage%20===%20langCode%20&&%20(",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "103d43",
+        "hash": "1f814e94",
+        "encoded": "%3CCheck%20className=%22absolute%20right-2%20top-2%20h-4%20w-4%20text-primary%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "103d43",
+        "hash": "6a640bba",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "103d43",
+        "hash": "45bd123d",
+        "encoded": "%3C/button%3E",
+        "prevChunkIds": []
+      },
+      "202": {
+        "chunkId": "103d43",
+        "hash": "cafe8cd7",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "103d43",
+        "hash": "13c4640b",
+        "encoded": "%7D)%7D",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "103d43",
+        "hash": "0dd5c6ce",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "103d43",
+        "hash": "975f56e1",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "103d43",
+        "hash": "02247b3b",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "103d43",
+        "hash": "8fc0aa58",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "103d43",
+        "hash": "98a0d314",
+        "encoded": "%7B/*%20Actions%20*/%7D",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "103d43",
+        "hash": "37aaaaf9",
+        "encoded": "%3Cdiv%20className=%22mt-8%20flex%20justify-between%22%3E",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "103d43",
+        "hash": "00907f8b",
+        "encoded": "%3CButton",
+        "prevChunkIds": []
+      },
+      "212": {
+        "chunkId": "103d43",
+        "hash": "d3de4703",
+        "encoded": "variant=%22outline%22",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "103d43",
+        "hash": "ac15d8e6",
+        "encoded": "onClick=%7BhandleBack%7D",
+        "prevChunkIds": []
+      },
+      "214": {
+        "chunkId": "103d43",
+        "hash": "ffdd3c97",
+        "encoded": "disabled=%7Bstep%20===%201%7D",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "103d43",
+        "hash": "e57b4326",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "103d43",
+        "hash": "df1433a6",
+        "encoded": "Back",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "103d43",
+        "hash": "427e2fcc",
+        "encoded": "%3C/Button%3E",
+        "prevChunkIds": []
+      },
+      "218": {
+        "chunkId": "103d43",
+        "hash": "73f37dc1",
+        "encoded": "%3CButton",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "103d43",
+        "hash": "a954a87f",
+        "encoded": "onClick=%7Bstep%20===%201%20?%20()%20=%3E%20%7B%7D%20:%20handleContinue%7D",
+        "prevChunkIds": []
+      },
+      "220": {
+        "chunkId": "103d43",
+        "hash": "5cd9bcc6",
+        "encoded": "disabled=%7B",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "103d43",
+        "hash": "12c690f5",
+        "encoded": "(step%20===%201%20&&%20!selectedRegion)%20%7C%7C",
+        "prevChunkIds": []
+      },
+      "222": {
+        "chunkId": "103d43",
+        "hash": "9b316f16",
+        "encoded": "(step%20===%202%20&&%20!selectedLanguage)",
+        "prevChunkIds": []
+      },
+      "223": {
+        "chunkId": "103d43",
+        "hash": "75bbcadd",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "103d43",
+        "hash": "7776b7bd",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "225": {
+        "chunkId": "103d43",
+        "hash": "e0af6e19",
+        "encoded": "%7Bstep%20===%201%20?%20'Next'%20:%20'Continue'%7D",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "103d43",
+        "hash": "aeccdb17",
+        "encoded": "%3C/Button%3E",
+        "prevChunkIds": []
+      },
+      "227": {
+        "chunkId": "103d43",
+        "hash": "e2938e3d",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "228": {
+        "chunkId": "103d43",
+        "hash": "afe48758",
+        "encoded": "%3C/Card%3E",
+        "prevChunkIds": []
+      },
+      "229": {
+        "chunkId": "103d43",
+        "hash": "2c19134d",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "230": {
+        "chunkId": "103d43",
+        "hash": "a1f73d4f",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "231": {
+        "chunkId": "103d43",
+        "hash": "8bb5b8ab",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "232": {
+        "chunkId": "103d43",
+        "hash": "9fa20af7",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "103d43",
+        "hash": "e4ae752b",
+        "encoded": "export%20const%20LocaleSwitcher:%20React.FC%20=%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "235": {
+        "chunkId": "103d43",
+        "hash": "d7d53a6c",
+        "encoded": "const%20%7B%20region,%20language,%20resetLocale,%20t%20%7D%20=%20useLocale();",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "103d43",
+        "hash": "d4246991",
+        "encoded": "const%20currentRegion%20=%20regions%5Bregion%5D;",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "103d43",
+        "hash": "4ae8d4d1",
+        "encoded": "const%20currentLanguage%20=%20languages%5Blanguage%5D;",
+        "prevChunkIds": []
+      },
+      "239": {
+        "chunkId": "103d43",
+        "hash": "525bbd7c",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "240": {
+        "chunkId": "103d43",
+        "hash": "a32ac873",
+        "encoded": "%3CButton",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "103d43",
+        "hash": "70c32486",
+        "encoded": "variant=%22outline%22",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "103d43",
+        "hash": "272fd46d",
+        "encoded": "size=%22sm%22",
+        "prevChunkIds": []
+      },
+      "243": {
+        "chunkId": "103d43",
+        "hash": "dbc4bf7e",
+        "encoded": "onClick=%7BresetLocale%7D",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "103d43",
+        "hash": "0092fb0d",
+        "encoded": "className=%22gap-2%22",
+        "prevChunkIds": []
+      },
+      "245": {
+        "chunkId": "103d43",
+        "hash": "6cf0e058",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "103d43",
+        "hash": "f6b5626c",
+        "encoded": "%3Cspan%3E%7BcurrentRegion.flag%7D%3C/span%3E",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "103d43",
+        "hash": "ced1eb4b",
+        "encoded": "%3Cspan%3E%7BcurrentLanguage.nativeName%7D%3C/span%3E",
+        "prevChunkIds": []
+      },
+      "248": {
+        "chunkId": "103d43",
+        "hash": "1cd7b145",
+        "encoded": "%3C/Button%3E",
+        "prevChunkIds": []
+      },
+      "249": {
+        "chunkId": "103d43",
+        "hash": "fa0a4618",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "103d43",
+        "hash": "9872915a",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "484": {
+        "chunkId": "c5289c",
+        "hash": "3a6d3da4",
+        "encoded": "export%20const%20LocaleSwitcher:%20React.FC%20=%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "485": {
+        "chunkId": "c5289c",
+        "hash": "09eb7e43",
+        "encoded": "const%20%7B%20region,%20language,%20resetLocale%20%7D%20=%20useLocale();",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

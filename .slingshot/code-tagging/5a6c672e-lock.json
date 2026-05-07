@@ -1,0 +1,335 @@
+{
+  "nhance\\src\\api\\models\\types.ts": {
+    "filename": "types.ts",
+    "path": "nhance\\src\\api\\models\\types.ts",
+    "version": "1.2",
+    "contextFile": "5a6c672e-context.json",
+    "chunks": {
+      "d997bd": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720735,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "dd8fd0fd",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "d997bd",
+        "hash": "81a81a1f",
+        "encoded": "//%20Portfolio%20model",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "d997bd",
+        "hash": "e60b473f",
+        "encoded": "export%20interface%20Portfolio%20%7B",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "d997bd",
+        "hash": "eac97956",
+        "encoded": "id:%20string;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "d997bd",
+        "hash": "f43fd5fd",
+        "encoded": "name:%20string;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "d997bd",
+        "hash": "def95d4b",
+        "encoded": "owner:%20string;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "d997bd",
+        "hash": "aa8dac29",
+        "encoded": "tagline:%20string;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "d997bd",
+        "hash": "7d730b88",
+        "encoded": "about:%20string;",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "d997bd",
+        "hash": "ba293ece",
+        "encoded": "vision:%20string;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "d997bd",
+        "hash": "d9c54612",
+        "encoded": "categoryId:%20string;",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "d997bd",
+        "hash": "4aa3ac7a",
+        "encoded": "location:%20string;",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "d997bd",
+        "hash": "8930a7e1",
+        "encoded": "phone:%20string;",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "d997bd",
+        "hash": "ba7f2c39",
+        "encoded": "rating:%20number;",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "d997bd",
+        "hash": "3890aa99",
+        "encoded": "yearsExperience:%20number;",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "d997bd",
+        "hash": "f9e3c43b",
+        "encoded": "featured:%20boolean;",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "d997bd",
+        "hash": "8de0196a",
+        "encoded": "status:%20'Active'%20%7C%20'Pending'%20%7C%20'Draft';",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "d997bd",
+        "hash": "a556ad63",
+        "encoded": "services:%20Array%3C'Consultation'%20%7C%20'Booking'%20%7C%20'Online'%20%7C%20'InPerson'%20%7C%20'Workshops'%20%7C%20'Delivery'%3E;",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "d997bd",
+        "hash": "6ec62535",
+        "encoded": "accentColor:%20string;",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "d997bd",
+        "hash": "76477189",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "d997bd",
+        "hash": "550743d3",
+        "encoded": "//%20Category%20model",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "d997bd",
+        "hash": "42589626",
+        "encoded": "export%20interface%20Category%20%7B",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "d997bd",
+        "hash": "a88f703c",
+        "encoded": "id:%20string;",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "d997bd",
+        "hash": "9d91d65d",
+        "encoded": "name:%20string;",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "d997bd",
+        "hash": "a19dcff7",
+        "encoded": "description:%20string;",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "d997bd",
+        "hash": "a0f13838",
+        "encoded": "icon:%20string;%20//%20Lucide%20icon%20name",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "d997bd",
+        "hash": "94d9674c",
+        "encoded": "color:%20string;%20//%20Hex%20color",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "d997bd",
+        "hash": "e256b81a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "d997bd",
+        "hash": "d0685f7b",
+        "encoded": "//%20Inquiry%20model",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "d997bd",
+        "hash": "8013839a",
+        "encoded": "export%20interface%20Inquiry%20%7B",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "d997bd",
+        "hash": "c7b42f28",
+        "encoded": "id:%20string;",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "d997bd",
+        "hash": "e666753b",
+        "encoded": "subject:%20string;",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "d997bd",
+        "hash": "05bb3a01",
+        "encoded": "customerName:%20string;",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "d997bd",
+        "hash": "0b628ce3",
+        "encoded": "customerEmail:%20string;",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "d997bd",
+        "hash": "6af32595",
+        "encoded": "message:%20string;",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "d997bd",
+        "hash": "a183d6b9",
+        "encoded": "portfolioId?:%20string;",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "d997bd",
+        "hash": "4caac738",
+        "encoded": "receivedDate:%20Date;",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "d997bd",
+        "hash": "f88aedd9",
+        "encoded": "status:%20'New'%20%7C%20'Replied'%20%7C%20'Closed';",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "d997bd",
+        "hash": "1b754c76",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "d997bd",
+        "hash": "a9461e80",
+        "encoded": "//%20Metric%20model",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "d997bd",
+        "hash": "f49bf35c",
+        "encoded": "export%20interface%20Metric%20%7B",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "d997bd",
+        "hash": "0bdcf834",
+        "encoded": "id:%20string;",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "d997bd",
+        "hash": "fe315752",
+        "encoded": "label:%20string;",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "d997bd",
+        "hash": "4bfb1015",
+        "encoded": "day:%20string;",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "d997bd",
+        "hash": "2c1685c4",
+        "encoded": "visits:%20number;",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "d997bd",
+        "hash": "7b204196",
+        "encoded": "leads:%20number;",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "d997bd",
+        "hash": "57c5213d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "d997bd",
+        "hash": "84c28492",
+        "encoded": "//%20Service%20response%20type",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "d997bd",
+        "hash": "1de95aee",
+        "encoded": "export%20interface%20ServiceResponse%3CT%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "d997bd",
+        "hash": "6cf4b4c8",
+        "encoded": "success:%20boolean;",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "d997bd",
+        "hash": "14b72467",
+        "encoded": "data?:%20T;",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "d997bd",
+        "hash": "b5da18b9",
+        "encoded": "error?:%20string;",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "d997bd",
+        "hash": "5c9d24d4",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

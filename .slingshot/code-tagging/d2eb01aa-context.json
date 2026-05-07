@@ -1,0 +1,15 @@
+{
+  "filename": "tsconfig.test.json",
+  "path": "nhance\\tsconfig.test.json",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "cf29c4c8": {
+      "value": "# Apply the nHänce Theme & Typography System\n\nRefresh the visual design of this app to match a Google-inspired warm palette with elegant editorial typography. Implement everything below exactly. Do not ask clarifying questions — make decisions and ship.\n\n## 1. Stack assumptions\n\n- **Tailwind CSS v4** (using `@theme inline` blocks in CSS, NOT a `tailwind.config.js`).\n- If the project uses Tailwind v3, port the tokens to a `tailwind.config.js` `theme.extend` block instead, and put CSS variables on"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

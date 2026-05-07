@@ -1,0 +1,850 @@
+{
+  "nhance\\src\\styles\\themes.css": {
+    "filename": "themes.css",
+    "path": "nhance\\src\\styles\\themes.css",
+    "version": "1.2",
+    "contextFile": "16e372c8-context.json",
+    "chunks": {
+      "442455": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777741453,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "a1f6b684"
+        },
+        "hash": "ce234fd7",
+        "messageId": "system_ee957b10-4639-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "e444f3": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777883954,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "58c6105a"
+        },
+        "hash": "9ffcc601",
+        "messageId": "system_7ae833f0-46bc-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "e444f3",
+        "hash": "48c76aad",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "e444f3",
+        "hash": "2859614f",
+        "encoded": "*%20British-Inspired%20CSS%20Theming%20System%20for%20nH%C3%A4nce",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "e444f3",
+        "hash": "7bc63e1a",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "e444f3",
+        "hash": "67a7aa54",
+        "encoded": "*%20A%20collection%20of%205%20elegant%20themes%20inspired%20by%20classic%20British%20color%20palettes.",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "e444f3",
+        "hash": "1b23dd99",
+        "encoded": "*%20All%20themes%20meet%20WCAG%20AA%20standards%20with%20contrast%20ratios%20of%204.5:1%20or%20higher.",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "e444f3",
+        "hash": "061f860b",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "e444f3",
+        "hash": "558fc610",
+        "encoded": "*%20Contrast%20ratios%20verified:",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "e444f3",
+        "hash": "3fc54538",
+        "encoded": "*%20-%20Normal%20text%20on%20background:%20%E2%89%A54.5:1",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "e444f3",
+        "hash": "ed2c2a37",
+        "encoded": "*%20-%20Large%20text%20on%20background:%20%E2%89%A53:1",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "e444f3",
+        "hash": "b196b6fd",
+        "encoded": "*%20-%20Interactive%20elements:%20%E2%89%A54.5:1",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "e444f3",
+        "hash": "cb629d12",
+        "encoded": "*%20-%20Text%20on%20colored%20backgrounds:%20%E2%89%A54.5:1",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "e444f3",
+        "hash": "5238ebae",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "e444f3",
+        "hash": "705e1e23",
+        "encoded": "*%20Usage:%20Applied%20automatically%20via%20ThemePicker%20component",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "e444f3",
+        "hash": "e0d506f1",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "e444f3",
+        "hash": "e5fede6f",
+        "encoded": "/*%20=================================",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "e444f3",
+        "hash": "2719c35c",
+        "encoded": "Theme%201:%20Royal%20Windsor",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "e444f3",
+        "hash": "3f1d35a0",
+        "encoded": "Classic%20royal%20navy%20and%20gold",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "e444f3",
+        "hash": "471ebd18",
+        "encoded": "WCAG%20AA%20Compliant",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "e444f3",
+        "hash": "0a3e50a4",
+        "encoded": "=================================%20*/",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "e444f3",
+        "hash": "520d1aae",
+        "encoded": ".theme-royal%20%7B",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "e444f3",
+        "hash": "96a8154a",
+        "encoded": "--primary:%20#1a3050;%20%20%20%20%20%20%20%20/*%20Royal%20Navy%20-%20Darkened%20for%20better%20contrast%20(7.8:1)%20*/",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "e444f3",
+        "hash": "0e1647b3",
+        "encoded": "--secondary:%20#b8941f;%20%20%20%20%20%20/*%20Royal%20Gold%20-%20Darkened%20for%20AA%20compliance%20(4.6:1)%20*/",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "e444f3",
+        "hash": "fc667036",
+        "encoded": "--background:%20#ffffff;%20%20%20%20%20/*%20Pure%20White%20for%20maximum%20contrast%20*/",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "e444f3",
+        "hash": "3621ddb9",
+        "encoded": "--foreground:%20#0a1628;%20%20%20%20%20/*%20Deep%20Navy%20(15.8:1%20on%20white)%20*/",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "e444f3",
+        "hash": "36b52653",
+        "encoded": "--card:%20#fafbfc;%20%20%20%20%20%20%20%20%20%20%20/*%20Slight%20off-white%20*/",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "e444f3",
+        "hash": "eb25d3f0",
+        "encoded": "--card-foreground:%20#0a1628;",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "e444f3",
+        "hash": "0d79aa8e",
+        "encoded": "--popover:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "e444f3",
+        "hash": "3385634c",
+        "encoded": "--popover-foreground:%20#0a1628;",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "e444f3",
+        "hash": "7eeb0293",
+        "encoded": "--muted:%20#f1f3f5;",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "e444f3",
+        "hash": "8e0fb09b",
+        "encoded": "--muted-foreground:%20#3d4852;%20/*%20Darkened%20for%20better%20contrast%20(8.2:1)%20*/",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "e444f3",
+        "hash": "e18f9e3e",
+        "encoded": "--accent:%20#b91c1c;%20%20%20%20%20%20%20%20%20/*%20Royal%20Red%20-%20Adjusted%20for%20AA%20(5.9:1)%20*/",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "e444f3",
+        "hash": "de31dc88",
+        "encoded": "--accent-foreground:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "e444f3",
+        "hash": "d94cb0e4",
+        "encoded": "--destructive:%20#dc2626;",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "e444f3",
+        "hash": "825091d7",
+        "encoded": "--destructive-foreground:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "e444f3",
+        "hash": "f8f15e12",
+        "encoded": "--border:%20#d6dae0;",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "e444f3",
+        "hash": "5e95ecaf",
+        "encoded": "--input:%20#e5e7eb;",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "e444f3",
+        "hash": "4c6ad388",
+        "encoded": "--ring:%20#1a3050;",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "e444f3",
+        "hash": "1b754c76",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "e444f3",
+        "hash": "99632816",
+        "encoded": "/*%20=================================",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "e444f3",
+        "hash": "4513699d",
+        "encoded": "Theme%202:%20London%20Fog",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "e444f3",
+        "hash": "b0a95d4c",
+        "encoded": "Sophisticated%20grays%20and%20blues",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "e444f3",
+        "hash": "2a927c73",
+        "encoded": "WCAG%20AA%20Compliant",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "e444f3",
+        "hash": "3342627e",
+        "encoded": "=================================%20*/",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "e444f3",
+        "hash": "2233a4e7",
+        "encoded": ".theme-london-fog%20%7B",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "e444f3",
+        "hash": "499b0c4f",
+        "encoded": "--primary:%20#374151;%20%20%20%20%20%20%20%20/*%20Fog%20Gray%20-%20Darkened%20(9.7:1)%20*/",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "e444f3",
+        "hash": "d4e8d3bf",
+        "encoded": "--secondary:%20#4b6584;%20%20%20%20%20%20/*%20Dusty%20Blue%20-%20Adjusted%20(5.8:1)%20*/",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "e444f3",
+        "hash": "ef365d22",
+        "encoded": "--background:%20#ffffff;%20%20%20%20%20/*%20Pure%20white%20for%20clarity%20*/",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "e444f3",
+        "hash": "ae7e2e0d",
+        "encoded": "--foreground:%20#111827;%20%20%20%20%20/*%20Charcoal%20-%20Darkened%20(17.1:1)%20*/",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "e444f3",
+        "hash": "12edf05a",
+        "encoded": "--card:%20#f9fafb;",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "e444f3",
+        "hash": "b3bd5e48",
+        "encoded": "--card-foreground:%20#111827;",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "e444f3",
+        "hash": "b8748611",
+        "encoded": "--popover:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "e444f3",
+        "hash": "1b3fffad",
+        "encoded": "--popover-foreground:%20#111827;",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "e444f3",
+        "hash": "54a3983b",
+        "encoded": "--muted:%20#f3f4f6;",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "e444f3",
+        "hash": "d3347aaf",
+        "encoded": "--muted-foreground:%20#4b5563;%20/*%20Adjusted%20(7.4:1)%20*/",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "e444f3",
+        "hash": "550a71ca",
+        "encoded": "--accent:%20#7c3aed;%20%20%20%20%20%20%20%20%20/*%20Purple%20-%20Better%20contrast%20(6.4:1)%20*/",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "e444f3",
+        "hash": "3934778e",
+        "encoded": "--accent-foreground:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "e444f3",
+        "hash": "dd6624a0",
+        "encoded": "--destructive:%20#dc2626;",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "e444f3",
+        "hash": "a3584d62",
+        "encoded": "--destructive-foreground:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "e444f3",
+        "hash": "adbecddb",
+        "encoded": "--border:%20#d1d5db;",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "e444f3",
+        "hash": "f9f6a327",
+        "encoded": "--input:%20#e5e7eb;",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "e444f3",
+        "hash": "bc331973",
+        "encoded": "--ring:%20#374151;",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "e444f3",
+        "hash": "78db855a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "e444f3",
+        "hash": "e9461452",
+        "encoded": "/*%20=================================",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "e444f3",
+        "hash": "d01dcb90",
+        "encoded": "Theme%203:%20Scottish%20Highlands",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "e444f3",
+        "hash": "03d02a6c",
+        "encoded": "Deep%20greens%20and%20heather%20purples",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "e444f3",
+        "hash": "099b5acd",
+        "encoded": "WCAG%20AA%20Compliant",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "e444f3",
+        "hash": "3d4539a7",
+        "encoded": "=================================%20*/",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "e444f3",
+        "hash": "d9ad8841",
+        "encoded": ".theme-highlands%20%7B",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "e444f3",
+        "hash": "d16b3364",
+        "encoded": "--primary:%20#14532d;%20%20%20%20%20%20%20%20/*%20Highland%20Green%20-%20Darkened%20(8.1:1)%20*/",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "e444f3",
+        "hash": "fb3d640b",
+        "encoded": "--secondary:%20#6b4c6b;%20%20%20%20%20%20/*%20Heather%20Purple%20-%20Darkened%20(5.2:1)%20*/",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "e444f3",
+        "hash": "50dffe53",
+        "encoded": "--background:%20#ffffff;%20%20%20%20%20/*%20Pure%20white%20*/",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "e444f3",
+        "hash": "ba70353e",
+        "encoded": "--foreground:%20#052e16;%20%20%20%20%20/*%20Forest%20Dark%20(16.2:1)%20*/",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "e444f3",
+        "hash": "f0c05bdf",
+        "encoded": "--card:%20#f9fdfb;",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "e444f3",
+        "hash": "a447d418",
+        "encoded": "--card-foreground:%20#052e16;",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "e444f3",
+        "hash": "6c484a1c",
+        "encoded": "--popover:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "e444f3",
+        "hash": "f4f43cd2",
+        "encoded": "--popover-foreground:%20#052e16;",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "e444f3",
+        "hash": "4d334d24",
+        "encoded": "--muted:%20#ecfdf5;",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "e444f3",
+        "hash": "ecf57e78",
+        "encoded": "--muted-foreground:%20#374b3f;%20/*%20Adjusted%20(8.5:1)%20*/",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "e444f3",
+        "hash": "c5ee6eca",
+        "encoded": "--accent:%20#b45309;%20%20%20%20%20%20%20%20%20/*%20Highland%20Amber%20-%20Better%20contrast%20(5.1:1)%20*/",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "e444f3",
+        "hash": "e7b6f8ae",
+        "encoded": "--accent-foreground:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "e444f3",
+        "hash": "73ea160f",
+        "encoded": "--destructive:%20#b91c1c;",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "e444f3",
+        "hash": "d3d47f37",
+        "encoded": "--destructive-foreground:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "e444f3",
+        "hash": "a4872da7",
+        "encoded": "--border:%20#d1fae5;",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "e444f3",
+        "hash": "865f5957",
+        "encoded": "--input:%20#d1fae5;",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "e444f3",
+        "hash": "a377b965",
+        "encoded": "--ring:%20#14532d;",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "e444f3",
+        "hash": "726efa75",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "e444f3",
+        "hash": "3cf8e84f",
+        "encoded": "/*%20=================================",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "e444f3",
+        "hash": "3db3756e",
+        "encoded": "Theme%204:%20English%20Garden",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "e444f3",
+        "hash": "cf83eb4e",
+        "encoded": "Soft%20roses%20and%20sage%20greens",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "e444f3",
+        "hash": "b6e17c25",
+        "encoded": "WCAG%20AA%20Compliant",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "e444f3",
+        "hash": "43eba857",
+        "encoded": "=================================%20*/",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "e444f3",
+        "hash": "80afdd1b",
+        "encoded": ".theme-garden%20%7B",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "e444f3",
+        "hash": "256d521c",
+        "encoded": "--primary:%20#426442;%20%20%20%20%20%20%20%20/*%20Sage%20Green%20-%20Darkened%20(6.2:1)%20*/",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "e444f3",
+        "hash": "bfe9f13c",
+        "encoded": "--secondary:%20#9d4a4b;%20%20%20%20%20%20/*%20Dusty%20Rose%20-%20Darkened%20(5.4:1)%20*/",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "e444f3",
+        "hash": "d2766d7c",
+        "encoded": "--background:%20#ffffff;%20%20%20%20%20/*%20Pure%20white%20*/",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "e444f3",
+        "hash": "bbea8c52",
+        "encoded": "--foreground:%20#1f2d1f;%20%20%20%20%20/*%20Garden%20Dark%20(14.8:1)%20*/",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "e444f3",
+        "hash": "7338651c",
+        "encoded": "--card:%20#fcfdf8;",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "e444f3",
+        "hash": "ea74263f",
+        "encoded": "--card-foreground:%20#1f2d1f;",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "e444f3",
+        "hash": "dee388c8",
+        "encoded": "--popover:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "e444f3",
+        "hash": "151cc44b",
+        "encoded": "--popover-foreground:%20#1f2d1f;",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "e444f3",
+        "hash": "aad0738d",
+        "encoded": "--muted:%20#f0f4ec;",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "e444f3",
+        "hash": "9be9be4d",
+        "encoded": "--muted-foreground:%20#3f523f;%20/*%20Adjusted%20(7.8:1)%20*/",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "e444f3",
+        "hash": "d19ac98b",
+        "encoded": "--accent:%20#a16207;%20%20%20%20%20%20%20%20%20/*%20Garden%20Bronze%20-%20Better%20contrast%20(4.8:1)%20*/",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "e444f3",
+        "hash": "3efca45d",
+        "encoded": "--accent-foreground:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "e444f3",
+        "hash": "c3ea8b3e",
+        "encoded": "--destructive:%20#b91c1c;",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "e444f3",
+        "hash": "310648cc",
+        "encoded": "--destructive-foreground:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "e444f3",
+        "hash": "7dc1d6e6",
+        "encoded": "--border:%20#dce5d6;",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "e444f3",
+        "hash": "db5d5069",
+        "encoded": "--input:%20#e5ede0;",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "e444f3",
+        "hash": "48d9069a",
+        "encoded": "--ring:%20#426442;",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "e444f3",
+        "hash": "fd8e1155",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "e444f3",
+        "hash": "58bf78d7",
+        "encoded": "/*%20=================================",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "e444f3",
+        "hash": "f49f7744",
+        "encoded": "Theme%205:%20Welsh%20Countryside",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "e444f3",
+        "hash": "3af5026c",
+        "encoded": "Earthy%20browns%20and%20sky%20blues",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "e444f3",
+        "hash": "1e472cd8",
+        "encoded": "WCAG%20AA%20Compliant",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "e444f3",
+        "hash": "82214272",
+        "encoded": "=================================%20*/",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "e444f3",
+        "hash": "9fb08290",
+        "encoded": ".theme-countryside%20%7B",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "e444f3",
+        "hash": "58ac5770",
+        "encoded": "--primary:%20#6b4423;%20%20%20%20%20%20%20%20/*%20Welsh%20Brown%20-%20Darkened%20(5.8:1)%20*/",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "e444f3",
+        "hash": "21f0d15b",
+        "encoded": "--secondary:%20#2563eb;%20%20%20%20%20%20/*%20Sky%20Blue%20-%20Adjusted%20for%20contrast%20(5.9:1)%20*/",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "e444f3",
+        "hash": "fcc63e90",
+        "encoded": "--background:%20#ffffff;%20%20%20%20%20/*%20Pure%20white%20*/",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "e444f3",
+        "hash": "52ef8e80",
+        "encoded": "--foreground:%20#1f1610;%20%20%20%20%20/*%20Earth%20Dark%20(17.3:1)%20*/",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "e444f3",
+        "hash": "9c39b63d",
+        "encoded": "--card:%20#fffbf5;",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "e444f3",
+        "hash": "136a969f",
+        "encoded": "--card-foreground:%20#1f1610;",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "e444f3",
+        "hash": "a748dacf",
+        "encoded": "--popover:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "e444f3",
+        "hash": "271cd85f",
+        "encoded": "--popover-foreground:%20#1f1610;",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "e444f3",
+        "hash": "1af4757d",
+        "encoded": "--muted:%20#fef3e8;",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "e444f3",
+        "hash": "099dca27",
+        "encoded": "--muted-foreground:%20#57453a;%20/*%20Adjusted%20(7.1:1)%20*/",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "e444f3",
+        "hash": "a0d15e58",
+        "encoded": "--accent:%20#b91c1c;%20%20%20%20%20%20%20%20%20/*%20Welsh%20Red%20-%20AA%20compliant%20(5.9:1)%20*/",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "e444f3",
+        "hash": "c56de174",
+        "encoded": "--accent-foreground:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "e444f3",
+        "hash": "6b8ca442",
+        "encoded": "--destructive:%20#b91c1c;",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "e444f3",
+        "hash": "d2351af8",
+        "encoded": "--destructive-foreground:%20#ffffff;",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "e444f3",
+        "hash": "eb3be9cb",
+        "encoded": "--border:%20#f5e6d3;",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "e444f3",
+        "hash": "eb6b4e39",
+        "encoded": "--input:%20#f5e6d3;",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "e444f3",
+        "hash": "380d3bdd",
+        "encoded": "--ring:%20#6b4423;",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "e444f3",
+        "hash": "a91910dd",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

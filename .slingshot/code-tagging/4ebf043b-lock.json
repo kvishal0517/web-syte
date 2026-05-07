@@ -1,0 +1,1616 @@
+{
+  "nhance\\src\\components\\ThemePicker.tsx": {
+    "filename": "ThemePicker.tsx",
+    "path": "nhance\\src\\components\\ThemePicker.tsx",
+    "version": "1.2",
+    "contextFile": "4ebf043b-context.json",
+    "chunks": {
+      "70f9e2": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777741450,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "a1f6b684"
+        },
+        "hash": "90dcc9bc",
+        "messageId": "system_ee957b10-4639-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "8a0820": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777883954,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "58c6105a"
+        },
+        "hash": "e9d35fac",
+        "messageId": "system_7ae833f0-46bc-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "48715a": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777898995,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "cf29c4c8"
+        },
+        "hash": "fa5b43b6",
+        "messageId": "system_8c30f170-47b0-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "e49f58": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777898995,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "cf29c4c8"
+        },
+        "hash": "4ba6d737",
+        "messageId": "system_8c30f170-47b0-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "e49f58",
+        "hash": "de7169d8",
+        "encoded": "import%20%7B%20useState,%20useRef,%20useEffect%20%7D%20from%20'react';",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "70f9e2",
+        "hash": "d91ab529",
+        "encoded": "import%20%7B%20Moon%20%7D%20from%20'lucide-react';",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "70f9e2",
+        "hash": "7890cb20",
+        "encoded": "import%20%7B%20Button%20%7D%20from%20'./ui/button';",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "70f9e2",
+        "hash": "bdd57910",
+        "encoded": "import%20%7B%20cn%20%7D%20from%20'../lib/utils';",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "8a0820",
+        "hash": "98c32ed8",
+        "encoded": "//%20Theme%20definitions%20matching%20the%20updated%20WCAG%20AA%20compliant%20themes.css%20file",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "8a0820",
+        "hash": "004a5374",
+        "encoded": "const%20themes%20=%20%5B",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "8a0820",
+        "hash": "4b860d0d",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "8a0820",
+        "hash": "b60cab6f",
+        "encoded": "id:%20'default',",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "8a0820",
+        "hash": "16bd0d2f",
+        "encoded": "name:%20'Default',",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "8a0820",
+        "hash": "ddcde800",
+        "encoded": "description:%20'Classic%20nH%C3%A4nce%20theme',",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "8a0820",
+        "hash": "96c51bba",
+        "encoded": "preview:%20%7B",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "8a0820",
+        "hash": "1243d0b0",
+        "encoded": "primary:%20'oklch(0.48%200.22%20280)',",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "8a0820",
+        "hash": "e57acc05",
+        "encoded": "secondary:%20'oklch(0.95%200.01%20280)',",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "8a0820",
+        "hash": "39422b8f",
+        "encoded": "background:%20'oklch(0.99%200.005%20280)',",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "8a0820",
+        "hash": "63217779",
+        "encoded": "accent:%20'oklch(0.72%200.18%2030)'",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "8a0820",
+        "hash": "0a373349",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "8a0820",
+        "hash": "220c9b6d",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "8a0820",
+        "hash": "c9d2c854",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "8a0820",
+        "hash": "5c83b9dd",
+        "encoded": "id:%20'royal',",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "8a0820",
+        "hash": "2abf1437",
+        "encoded": "name:%20'Royal%20Windsor',",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "8a0820",
+        "hash": "f2e1d434",
+        "encoded": "description:%20'Classic%20royal%20navy%20and%20gold',",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "8a0820",
+        "hash": "5a21abd0",
+        "encoded": "preview:%20%7B",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "8a0820",
+        "hash": "06ccad5e",
+        "encoded": "primary:%20'#1a3050',%20%20%20%20%20%20//%20Updated%20for%20WCAG%20AA",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "8a0820",
+        "hash": "88a8efea",
+        "encoded": "secondary:%20'#b8941f',%20%20%20%20//%20Updated%20for%20WCAG%20AA",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "8a0820",
+        "hash": "439cbce5",
+        "encoded": "background:%20'#ffffff',",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "8a0820",
+        "hash": "c23cacf2",
+        "encoded": "accent:%20'#b91c1c'",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "8a0820",
+        "hash": "a7947416",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "8a0820",
+        "hash": "da01a3bd",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "8a0820",
+        "hash": "727aa47f",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "8a0820",
+        "hash": "beefec6b",
+        "encoded": "id:%20'london-fog',",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "8a0820",
+        "hash": "2be02f2c",
+        "encoded": "name:%20'London%20Fog',",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "8a0820",
+        "hash": "36cc4aa9",
+        "encoded": "description:%20'Sophisticated%20grays%20and%20blues',",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "8a0820",
+        "hash": "9b061159",
+        "encoded": "preview:%20%7B",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "8a0820",
+        "hash": "34a50f6d",
+        "encoded": "primary:%20'#374151',%20%20%20%20%20%20//%20Updated%20for%20WCAG%20AA",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "8a0820",
+        "hash": "76330262",
+        "encoded": "secondary:%20'#4b6584',%20%20%20%20//%20Updated%20for%20WCAG%20AA",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "8a0820",
+        "hash": "f4e89381",
+        "encoded": "background:%20'#ffffff',",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "8a0820",
+        "hash": "c2135bdb",
+        "encoded": "accent:%20'#7c3aed'",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "8a0820",
+        "hash": "1b754c76",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "8a0820",
+        "hash": "fe8033d3",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "8a0820",
+        "hash": "17a56fa2",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "8a0820",
+        "hash": "ca3e3ec8",
+        "encoded": "id:%20'highlands',",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "8a0820",
+        "hash": "d553dd6c",
+        "encoded": "name:%20'Scottish%20Highlands',",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "8a0820",
+        "hash": "dabcb867",
+        "encoded": "description:%20'Deep%20greens%20and%20heather%20purples',",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "8a0820",
+        "hash": "51b77e68",
+        "encoded": "preview:%20%7B",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "8a0820",
+        "hash": "aa4d9fce",
+        "encoded": "primary:%20'#14532d',%20%20%20%20%20%20//%20Updated%20for%20WCAG%20AA",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "8a0820",
+        "hash": "f2a92174",
+        "encoded": "secondary:%20'#6b4c6b',%20%20%20%20//%20Updated%20for%20WCAG%20AA",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "8a0820",
+        "hash": "d8367acb",
+        "encoded": "background:%20'#ffffff',",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "8a0820",
+        "hash": "2de9ae2e",
+        "encoded": "accent:%20'#b45309'",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "8a0820",
+        "hash": "0b4804f7",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "8a0820",
+        "hash": "41dd60dc",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "8a0820",
+        "hash": "d55df3f1",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "8a0820",
+        "hash": "f462f758",
+        "encoded": "id:%20'garden',",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "8a0820",
+        "hash": "701bef7a",
+        "encoded": "name:%20'English%20Garden',",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "8a0820",
+        "hash": "3287b572",
+        "encoded": "description:%20'Soft%20roses%20and%20sage%20greens',",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "8a0820",
+        "hash": "f6b93dd0",
+        "encoded": "preview:%20%7B",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "8a0820",
+        "hash": "0e55b336",
+        "encoded": "primary:%20'#426442',%20%20%20%20%20%20//%20Updated%20for%20WCAG%20AA",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "8a0820",
+        "hash": "e8709830",
+        "encoded": "secondary:%20'#9d4a4b',%20%20%20%20//%20Updated%20for%20WCAG%20AA",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "8a0820",
+        "hash": "66db0e0a",
+        "encoded": "background:%20'#ffffff',",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "8a0820",
+        "hash": "a90dfa1d",
+        "encoded": "accent:%20'#a16207'",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "8a0820",
+        "hash": "42f7c135",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "8a0820",
+        "hash": "86a459e7",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "8a0820",
+        "hash": "97dbb014",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "8a0820",
+        "hash": "af55f57c",
+        "encoded": "id:%20'countryside',",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "8a0820",
+        "hash": "338722c1",
+        "encoded": "name:%20'Welsh%20Countryside',",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "8a0820",
+        "hash": "8e9d4cf4",
+        "encoded": "description:%20'Earthy%20browns%20and%20sky%20blues',",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "8a0820",
+        "hash": "d4e59ea7",
+        "encoded": "preview:%20%7B",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "8a0820",
+        "hash": "3e14828f",
+        "encoded": "primary:%20'#6b4423',%20%20%20%20%20%20//%20Updated%20for%20WCAG%20AA",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "8a0820",
+        "hash": "eec4b509",
+        "encoded": "secondary:%20'#2563eb',%20%20%20%20//%20Updated%20for%20WCAG%20AA",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "8a0820",
+        "hash": "d9d2b8cf",
+        "encoded": "background:%20'#ffffff',",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "8a0820",
+        "hash": "8c9322f3",
+        "encoded": "accent:%20'#b91c1c'",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "8a0820",
+        "hash": "f064f9d6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "8a0820",
+        "hash": "ae47b750",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "8a0820",
+        "hash": "bb1ec3fb",
+        "encoded": "%5D;",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "70f9e2",
+        "hash": "b2cc77d3",
+        "encoded": "const%20themes%20=%20%5B",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "70f9e2",
+        "hash": "3bca911e",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "70f9e2",
+        "hash": "5083bf15",
+        "encoded": "id:%20'default',",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "70f9e2",
+        "hash": "5d993054",
+        "encoded": "name:%20'Default',",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "70f9e2",
+        "hash": "96c93231",
+        "encoded": "description:%20'Classic%20charcoal%20and%20coral',",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "70f9e2",
+        "hash": "962d2cff",
+        "encoded": "preview:%20%7B",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "70f9e2",
+        "hash": "5b166209",
+        "encoded": "primary:%20'#2c3e50',",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "70f9e2",
+        "hash": "cfeaa85b",
+        "encoded": "secondary:%20'#34495e',",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "70f9e2",
+        "hash": "c840547e",
+        "encoded": "background:%20'#fafbfc',",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "70f9e2",
+        "hash": "cc1d5220",
+        "encoded": "accent:%20'#e74c3c'",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "70f9e2",
+        "hash": "d7cd7257",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "70f9e2",
+        "hash": "a07fb4c6",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "70f9e2",
+        "hash": "a26e8635",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "70f9e2",
+        "hash": "bbb25943",
+        "encoded": "id:%20'royal',",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "70f9e2",
+        "hash": "5fb49ed2",
+        "encoded": "name:%20'Royal%20Windsor',",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "70f9e2",
+        "hash": "a2115484",
+        "encoded": "description:%20'Classic%20royal%20navy%20and%20gold',",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "70f9e2",
+        "hash": "36040051",
+        "encoded": "preview:%20%7B",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "70f9e2",
+        "hash": "47de2e19",
+        "encoded": "primary:%20'#1e3a5f',",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "70f9e2",
+        "hash": "9a350e34",
+        "encoded": "secondary:%20'#d4af37',",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "70f9e2",
+        "hash": "25201847",
+        "encoded": "background:%20'#faf9f7',",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "70f9e2",
+        "hash": "49b741bb",
+        "encoded": "accent:%20'#c9302c'",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "70f9e2",
+        "hash": "4cb4c387",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "70f9e2",
+        "hash": "a2699d35",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "70f9e2",
+        "hash": "b63a6991",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "70f9e2",
+        "hash": "cb5039f6",
+        "encoded": "id:%20'london-fog',",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "70f9e2",
+        "hash": "8c75e57f",
+        "encoded": "name:%20'London%20Fog',",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "70f9e2",
+        "hash": "b303a77f",
+        "encoded": "description:%20'Sophisticated%20grays%20and%20blues',",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "70f9e2",
+        "hash": "1fd1472f",
+        "encoded": "preview:%20%7B",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "70f9e2",
+        "hash": "c3a819bc",
+        "encoded": "primary:%20'#4a5568',",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "70f9e2",
+        "hash": "1b1cfe9d",
+        "encoded": "secondary:%20'#5b7c99',",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "70f9e2",
+        "hash": "8ef02359",
+        "encoded": "background:%20'#f8f9fa',",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "70f9e2",
+        "hash": "cab38cec",
+        "encoded": "accent:%20'#9b59b6'",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "70f9e2",
+        "hash": "5a59cee7",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "70f9e2",
+        "hash": "08978537",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "70f9e2",
+        "hash": "f146eee9",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "70f9e2",
+        "hash": "d78d5e56",
+        "encoded": "id:%20'highlands',",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "70f9e2",
+        "hash": "b156f363",
+        "encoded": "name:%20'Scottish%20Highlands',",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "70f9e2",
+        "hash": "279813e4",
+        "encoded": "description:%20'Deep%20greens%20and%20heather%20purples',",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "70f9e2",
+        "hash": "86288b26",
+        "encoded": "preview:%20%7B",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "70f9e2",
+        "hash": "bcb3fb26",
+        "encoded": "primary:%20'#2d5a2d',",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "70f9e2",
+        "hash": "22537037",
+        "encoded": "secondary:%20'#8b6f8b',",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "70f9e2",
+        "hash": "9b04ac65",
+        "encoded": "background:%20'#f9faf9',",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "70f9e2",
+        "hash": "a556c52b",
+        "encoded": "accent:%20'#d2691e'",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "70f9e2",
+        "hash": "056477bc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "70f9e2",
+        "hash": "b6280b86",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "70f9e2",
+        "hash": "7f286b8e",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "70f9e2",
+        "hash": "df329cab",
+        "encoded": "id:%20'garden',",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "70f9e2",
+        "hash": "076f552c",
+        "encoded": "name:%20'English%20Garden',",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "70f9e2",
+        "hash": "6ed937b7",
+        "encoded": "description:%20'Soft%20roses%20and%20sage%20greens',",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "70f9e2",
+        "hash": "ce5bbe78",
+        "encoded": "preview:%20%7B",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "70f9e2",
+        "hash": "e66f373f",
+        "encoded": "primary:%20'#6b8e6b',",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "48715a",
+        "hash": "ec7a4932",
+        "encoded": "const%20handleThemeSelect%20=%20(themeId:%20string)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "48715a",
+        "hash": "41ffd35c",
+        "encoded": "setSelectedTheme(themeId);",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "48715a",
+        "hash": "fa132027",
+        "encoded": "setIsOpen(false);",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "48715a",
+        "hash": "6e39acab",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "48715a",
+        "hash": "e3812832",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "70f9e2",
+        "hash": "7883553f",
+        "encoded": "background:%20'#fdfcfb',",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "70f9e2",
+        "hash": "c130e3e3",
+        "encoded": "accent:%20'#daa520'",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "70f9e2",
+        "hash": "7ebeb133",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "70f9e2",
+        "hash": "27bcfd32",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "70f9e2",
+        "hash": "1f40a7d6",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "70f9e2",
+        "hash": "dd4e4f6b",
+        "encoded": "id:%20'countryside',",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "70f9e2",
+        "hash": "412038c6",
+        "encoded": "name:%20'Welsh%20Countryside',",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "70f9e2",
+        "hash": "c91abceb",
+        "encoded": "description:%20'Earthy%20browns%20and%20sky%20blues',",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "70f9e2",
+        "hash": "c2633b2f",
+        "encoded": "preview:%20%7B",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "70f9e2",
+        "hash": "a7345af3",
+        "encoded": "primary:%20'#8b6f47',",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "70f9e2",
+        "hash": "b4d99202",
+        "encoded": "secondary:%20'#6495ed',",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "70f9e2",
+        "hash": "deb3ab16",
+        "encoded": "background:%20'#faf8f5',",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "70f9e2",
+        "hash": "ca2e35ef",
+        "encoded": "accent:%20'#dc143c'",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "70f9e2",
+        "hash": "546cf1de",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "70f9e2",
+        "hash": "48cab207",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "70f9e2",
+        "hash": "7f6d6532",
+        "encoded": "%5D;",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "70f9e2",
+        "hash": "eaf15dd2",
+        "encoded": "interface%20ThemePickerProps%20%7B",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "70f9e2",
+        "hash": "5c781bf5",
+        "encoded": "className?:%20string;",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "70f9e2",
+        "hash": "e584d451",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "70f9e2",
+        "hash": "c71a7333",
+        "encoded": "export%20function%20ThemePicker(%7B%20className%20%7D:%20ThemePickerProps)%20%7B",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "70f9e2",
+        "hash": "dc8b524c",
+        "encoded": "const%20%5BisOpen,%20setIsOpen%5D%20=%20useState(false);",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "70f9e2",
+        "hash": "7311aa28",
+        "encoded": "const%20%5BselectedTheme,%20setSelectedTheme%5D%20=%20useState(()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "70f9e2",
+        "hash": "bc92919b",
+        "encoded": "//%20Get%20saved%20theme%20from%20localStorage%20or%20default%20to%20'default'",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "70f9e2",
+        "hash": "15dd868f",
+        "encoded": "if%20(typeof%20window%20!==%20'undefined')%20%7B",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "70f9e2",
+        "hash": "1a83d6de",
+        "encoded": "return%20localStorage.getItem('nhance.theme')%20%7C%7C%20'default';",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "70f9e2",
+        "hash": "b7a756fe",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "70f9e2",
+        "hash": "54929424",
+        "encoded": "return%20'default';",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "70f9e2",
+        "hash": "6171d7e0",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "70f9e2",
+        "hash": "153ef64b",
+        "encoded": "const%20dropdownRef%20=%20useRef%3CHTMLDivElement%3E(null);",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "70f9e2",
+        "hash": "1af6985b",
+        "encoded": "//%20Apply%20theme%20on%20mount%20and%20when%20selectedTheme%20changes",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "70f9e2",
+        "hash": "8dd9ae02",
+        "encoded": "useEffect(()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "70f9e2",
+        "hash": "dcf39254",
+        "encoded": "applyTheme(selectedTheme);",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "70f9e2",
+        "hash": "3a15c595",
+        "encoded": "%7D,%20%5BselectedTheme%5D);",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "70f9e2",
+        "hash": "b0c57cd0",
+        "encoded": "//%20Handle%20click%20outside%20to%20close%20dropdown",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "70f9e2",
+        "hash": "b95df6dc",
+        "encoded": "useEffect(()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "70f9e2",
+        "hash": "c2915c19",
+        "encoded": "function%20handleClickOutside(event:%20MouseEvent)%20%7B",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "70f9e2",
+        "hash": "fb2f6e29",
+        "encoded": "if%20(dropdownRef.current%20&&%20!dropdownRef.current.contains(event.target%20as%20Node))%20%7B",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "70f9e2",
+        "hash": "747f2d53",
+        "encoded": "setIsOpen(false);",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "70f9e2",
+        "hash": "2107d871",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "70f9e2",
+        "hash": "b117a754",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "176": {
+        "chunkId": "70f9e2",
+        "hash": "6e9d3031",
+        "encoded": "if%20(isOpen)%20%7B",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "70f9e2",
+        "hash": "f4daafff",
+        "encoded": "document.addEventListener('mousedown',%20handleClickOutside);",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "70f9e2",
+        "hash": "02649429",
+        "encoded": "return%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "70f9e2",
+        "hash": "67ba22d6",
+        "encoded": "document.removeEventListener('mousedown',%20handleClickOutside);",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "70f9e2",
+        "hash": "fba174f0",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "70f9e2",
+        "hash": "1e08084c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "70f9e2",
+        "hash": "18a41792",
+        "encoded": "%7D,%20%5BisOpen%5D);",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "70f9e2",
+        "hash": "172ba822",
+        "encoded": "const%20applyTheme%20=%20(themeId:%20string)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "70f9e2",
+        "hash": "ba9cdbcf",
+        "encoded": "//%20Remove%20all%20theme%20classes",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "70f9e2",
+        "hash": "d9fb51a8",
+        "encoded": "const%20themeClasses%20=%20themes.map(t%20=%3E%20%60theme-$%7Bt.id%7D%60).filter(c%20=%3E%20c%20!==%20'theme-default');",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "70f9e2",
+        "hash": "cf6acd41",
+        "encoded": "document.body.classList.remove(...themeClasses);",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "70f9e2",
+        "hash": "1e1d9789",
+        "encoded": "//%20Apply%20new%20theme%20class%20if%20not%20default",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "70f9e2",
+        "hash": "eceb302f",
+        "encoded": "if%20(themeId%20!==%20'default')%20%7B",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "70f9e2",
+        "hash": "8224fef5",
+        "encoded": "document.body.classList.add(%60theme-$%7BthemeId%7D%60);",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "70f9e2",
+        "hash": "bd24004b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "70f9e2",
+        "hash": "c941eddb",
+        "encoded": "//%20Save%20to%20localStorage",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "70f9e2",
+        "hash": "7b1e57f1",
+        "encoded": "localStorage.setItem('nhance.theme',%20themeId);",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "70f9e2",
+        "hash": "75c71439",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "70f9e2",
+        "hash": "44a86188",
+        "encoded": "const%20handleThemeSelect%20=%20(themeId:%20string)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "70f9e2",
+        "hash": "ed4ab91e",
+        "encoded": "setSelectedTheme(themeId);",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "70f9e2",
+        "hash": "309061a5",
+        "encoded": "setIsOpen(false);",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "70f9e2",
+        "hash": "af1e89c4",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "70f9e2",
+        "hash": "96ea8a32",
+        "encoded": "const%20currentTheme%20=%20themes.find(t%20=%3E%20t.id%20===%20selectedTheme)%20%7C%7C%20themes%5B0%5D;",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "70f9e2",
+        "hash": "e739a2eb",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "70f9e2",
+        "hash": "2a2e5b3e",
+        "encoded": "%3Cdiv%20className=%7Bcn('relative',%20className)%7D%20ref=%7BdropdownRef%7D%3E",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "70f9e2",
+        "hash": "70294ef2",
+        "encoded": "%3CButton",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "70f9e2",
+        "hash": "6a97c1a5",
+        "encoded": "variant=%22ghost%22",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "70f9e2",
+        "hash": "9df28789",
+        "encoded": "size=%22icon%22",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "70f9e2",
+        "hash": "b1d43584",
+        "encoded": "onClick=%7B()%20=%3E%20setIsOpen(!isOpen)%7D",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "70f9e2",
+        "hash": "c3901d58",
+        "encoded": "className=%22relative%20group%22",
+        "prevChunkIds": []
+      },
+      "212": {
+        "chunkId": "70f9e2",
+        "hash": "35519234",
+        "encoded": "aria-label=%22Theme%20picker%22",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "70f9e2",
+        "hash": "8995bd47",
+        "encoded": "aria-expanded=%7BisOpen%7D",
+        "prevChunkIds": []
+      },
+      "214": {
+        "chunkId": "70f9e2",
+        "hash": "038c6240",
+        "encoded": "aria-haspopup=%22true%22",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "70f9e2",
+        "hash": "e57b4326",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "70f9e2",
+        "hash": "0b40be68",
+        "encoded": "%3CMoon%20className=%22h-5%20w-5%20transition-transform%20group-hover:scale-110%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "70f9e2",
+        "hash": "427e2fcc",
+        "encoded": "%3C/Button%3E",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "70f9e2",
+        "hash": "a89b9aff",
+        "encoded": "%7BisOpen%20&&%20(",
+        "prevChunkIds": []
+      },
+      "220": {
+        "chunkId": "70f9e2",
+        "hash": "823c1e62",
+        "encoded": "%3Cdiv%20className=%22absolute%20right-0%20mt-2%20w-72%20rounded-xl%20bg-white%20shadow-lg%20ring-1%20ring-black%20ring-opacity-5%20z-50%22%3E",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "70f9e2",
+        "hash": "e4140a31",
+        "encoded": "%3Cdiv%20className=%22p-4%22%3E",
+        "prevChunkIds": []
+      },
+      "222": {
+        "chunkId": "70f9e2",
+        "hash": "495a487a",
+        "encoded": "%3Ch3%20className=%22text-sm%20font-semibold%20text-gray-900%20mb-3%22%3EChoose%20Theme%3C/h3%3E",
+        "prevChunkIds": []
+      },
+      "223": {
+        "chunkId": "70f9e2",
+        "hash": "36b02740",
+        "encoded": "%3Cdiv%20className=%22space-y-2%22%3E",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "70f9e2",
+        "hash": "6c4e0013",
+        "encoded": "%7Bthemes.map((theme)%20=%3E%20(",
+        "prevChunkIds": []
+      },
+      "225": {
+        "chunkId": "70f9e2",
+        "hash": "d29a39e1",
+        "encoded": "%3Cbutton",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "70f9e2",
+        "hash": "094bb3e1",
+        "encoded": "key=%7Btheme.id%7D",
+        "prevChunkIds": []
+      },
+      "227": {
+        "chunkId": "70f9e2",
+        "hash": "44af13c6",
+        "encoded": "onClick=%7B()%20=%3E%20handleThemeSelect(theme.id)%7D",
+        "prevChunkIds": []
+      },
+      "228": {
+        "chunkId": "70f9e2",
+        "hash": "f7fdb6a8",
+        "encoded": "className=%7Bcn(",
+        "prevChunkIds": []
+      },
+      "229": {
+        "chunkId": "70f9e2",
+        "hash": "6bcf73b0",
+        "encoded": "'w-full%20text-left%20p-3%20rounded-lg%20transition-all%20duration-200',",
+        "prevChunkIds": []
+      },
+      "230": {
+        "chunkId": "70f9e2",
+        "hash": "4b78fcb3",
+        "encoded": "'hover:bg-gray-50%20focus:outline-none%20focus:ring-2%20focus:ring-primary/20',",
+        "prevChunkIds": []
+      },
+      "231": {
+        "chunkId": "70f9e2",
+        "hash": "905276ea",
+        "encoded": "selectedTheme%20===%20theme.id%20&&%20'bg-gray-50%20ring-2%20ring-primary/20'",
+        "prevChunkIds": []
+      },
+      "232": {
+        "chunkId": "70f9e2",
+        "hash": "e6bd1c91",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "233": {
+        "chunkId": "70f9e2",
+        "hash": "976fa889",
+        "encoded": "aria-label=%7B%60Select%20$%7Btheme.name%7D%20theme%60%7D",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "70f9e2",
+        "hash": "d3d1db63",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "235": {
+        "chunkId": "70f9e2",
+        "hash": "1784cc99",
+        "encoded": "%3Cdiv%20className=%22flex%20items-center%20justify-between%22%3E",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "70f9e2",
+        "hash": "bf0dd390",
+        "encoded": "%3Cdiv%20className=%22flex-1%22%3E",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "70f9e2",
+        "hash": "f450879d",
+        "encoded": "%3Cdiv%20className=%22font-medium%20text-sm%20text-gray-900%22%3E%7Btheme.name%7D%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "238": {
+        "chunkId": "70f9e2",
+        "hash": "0935b302",
+        "encoded": "%3Cdiv%20className=%22text-xs%20text-gray-500%20mt-0.5%22%3E%7Btheme.description%7D%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "239": {
+        "chunkId": "70f9e2",
+        "hash": "34a9d529",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "240": {
+        "chunkId": "70f9e2",
+        "hash": "29a50d12",
+        "encoded": "%3Cdiv%20className=%22flex%20items-center%20gap-1%20ml-3%22%3E",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "70f9e2",
+        "hash": "320c72bb",
+        "encoded": "%3Cdiv",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "70f9e2",
+        "hash": "23513d18",
+        "encoded": "className=%22w-4%20h-4%20rounded-full%20border%20border-gray-200%22",
+        "prevChunkIds": []
+      },
+      "243": {
+        "chunkId": "70f9e2",
+        "hash": "c8abd655",
+        "encoded": "style=%7B%7B%20backgroundColor:%20theme.preview.primary%20%7D%7D",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "70f9e2",
+        "hash": "4b4c2bdd",
+        "encoded": "aria-hidden=%22true%22",
+        "prevChunkIds": []
+      },
+      "245": {
+        "chunkId": "70f9e2",
+        "hash": "d805842c",
+        "encoded": "/%3E",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "70f9e2",
+        "hash": "1f2122a1",
+        "encoded": "%3Cdiv",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "70f9e2",
+        "hash": "435fbe69",
+        "encoded": "className=%22w-4%20h-4%20rounded-full%20border%20border-gray-200%22",
+        "prevChunkIds": []
+      },
+      "248": {
+        "chunkId": "70f9e2",
+        "hash": "c9f03414",
+        "encoded": "style=%7B%7B%20backgroundColor:%20theme.preview.secondary%20%7D%7D",
+        "prevChunkIds": []
+      },
+      "249": {
+        "chunkId": "70f9e2",
+        "hash": "fc7960ce",
+        "encoded": "aria-hidden=%22true%22",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "70f9e2",
+        "hash": "c559b3b1",
+        "encoded": "/%3E",
+        "prevChunkIds": []
+      },
+      "251": {
+        "chunkId": "70f9e2",
+        "hash": "aca734de",
+        "encoded": "%3Cdiv",
+        "prevChunkIds": []
+      },
+      "252": {
+        "chunkId": "70f9e2",
+        "hash": "da3f8f27",
+        "encoded": "className=%22w-4%20h-4%20rounded-full%20border%20border-gray-200%22",
+        "prevChunkIds": []
+      },
+      "253": {
+        "chunkId": "70f9e2",
+        "hash": "07911033",
+        "encoded": "style=%7B%7B%20backgroundColor:%20theme.preview.accent%20%7D%7D",
+        "prevChunkIds": []
+      },
+      "254": {
+        "chunkId": "70f9e2",
+        "hash": "ae26293e",
+        "encoded": "aria-hidden=%22true%22",
+        "prevChunkIds": []
+      },
+      "255": {
+        "chunkId": "70f9e2",
+        "hash": "efc0f361",
+        "encoded": "/%3E",
+        "prevChunkIds": []
+      },
+      "256": {
+        "chunkId": "70f9e2",
+        "hash": "6aff45ba",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "257": {
+        "chunkId": "70f9e2",
+        "hash": "bcb10048",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "258": {
+        "chunkId": "70f9e2",
+        "hash": "ea29af36",
+        "encoded": "%7BselectedTheme%20===%20theme.id%20&&%20(",
+        "prevChunkIds": []
+      },
+      "259": {
+        "chunkId": "70f9e2",
+        "hash": "700b3d2c",
+        "encoded": "%3Cdiv%20className=%22mt-2%20text-xs%20text-primary%20font-medium%22%3ECurrently%20active%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "260": {
+        "chunkId": "70f9e2",
+        "hash": "738dd9c3",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "261": {
+        "chunkId": "70f9e2",
+        "hash": "9956da45",
+        "encoded": "%3C/button%3E",
+        "prevChunkIds": []
+      },
+      "262": {
+        "chunkId": "70f9e2",
+        "hash": "63980409",
+        "encoded": "))%7D",
+        "prevChunkIds": []
+      },
+      "263": {
+        "chunkId": "70f9e2",
+        "hash": "276f66ec",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "264": {
+        "chunkId": "70f9e2",
+        "hash": "dada531e",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "265": {
+        "chunkId": "70f9e2",
+        "hash": "0787ca7a",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "266": {
+        "chunkId": "70f9e2",
+        "hash": "de40dcda",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "267": {
+        "chunkId": "70f9e2",
+        "hash": "f1348fb2",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "268": {
+        "chunkId": "70f9e2",
+        "hash": "8e994416",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "269": {
+        "chunkId": "70f9e2",
+        "hash": "61d1130a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

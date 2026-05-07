@@ -1,0 +1,2141 @@
+{
+  "nhance\\src\\lib\\demo-portfolios.ts": {
+    "filename": "demo-portfolios.ts",
+    "path": "nhance\\src\\lib\\demo-portfolios.ts",
+    "version": "1.2",
+    "contextFile": "2eef77b3-context.json",
+    "chunks": {
+      "faa4a3": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720739,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "04d778fb",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "faa4a3",
+        "hash": "2523b5dc",
+        "encoded": "export%20interface%20DemoPortfolio%20%7B",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "faa4a3",
+        "hash": "3c142e81",
+        "encoded": "id:%20string;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "faa4a3",
+        "hash": "fc934955",
+        "encoded": "name:%20string;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "faa4a3",
+        "hash": "12c12c2e",
+        "encoded": "owner:%20string;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "faa4a3",
+        "hash": "3c7e266d",
+        "encoded": "ownerTitle:%20string;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "faa4a3",
+        "hash": "df903674",
+        "encoded": "category:%20string;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "faa4a3",
+        "hash": "3aa57e54",
+        "encoded": "categoryId:%20string;",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "faa4a3",
+        "hash": "720eb6f6",
+        "encoded": "location:%20string;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "faa4a3",
+        "hash": "17f8ac99",
+        "encoded": "tagline:%20string;",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "faa4a3",
+        "hash": "9534b035",
+        "encoded": "about:%20string;",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "faa4a3",
+        "hash": "fc5b10f9",
+        "encoded": "vision:%20string;",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "faa4a3",
+        "hash": "d38309dd",
+        "encoded": "accentColor:%20string;",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "faa4a3",
+        "hash": "d76a9a33",
+        "encoded": "heroPattern:%20string;",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "faa4a3",
+        "hash": "6daa5506",
+        "encoded": "rating:%20number;",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "faa4a3",
+        "hash": "6d81a16b",
+        "encoded": "reviews:%20number;",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "faa4a3",
+        "hash": "48bcd714",
+        "encoded": "yearsExperience:%20number;",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "faa4a3",
+        "hash": "9701bb84",
+        "encoded": "phoneSuffix:%20string;",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "faa4a3",
+        "hash": "9b100e88",
+        "encoded": "email:%20string;",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "faa4a3",
+        "hash": "d7eed510",
+        "encoded": "hours:%20string;",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "faa4a3",
+        "hash": "edea21f8",
+        "encoded": "badges:%20Array%3C%7B%20text:%20string;%20icon?:%20string%20%7D%3E;",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "faa4a3",
+        "hash": "d05f3b83",
+        "encoded": "highlights:%20Array%3C%7B%20value:%20string;%20label:%20string%20%7D%3E;",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "faa4a3",
+        "hash": "fca0e186",
+        "encoded": "offers:%20Array%3C%7B",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "faa4a3",
+        "hash": "cd04a374",
+        "encoded": "title:%20string;",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "faa4a3",
+        "hash": "a19dcff7",
+        "encoded": "description:%20string;",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "faa4a3",
+        "hash": "fca122e6",
+        "encoded": "price:%20number;%20//%20USD%20base%20price",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "faa4a3",
+        "hash": "c1e47001",
+        "encoded": "%7D%3E;",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "faa4a3",
+        "hash": "6ea2f9b6",
+        "encoded": "timeline:%20Array%3C%7B",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "faa4a3",
+        "hash": "3784a594",
+        "encoded": "year:%20string;",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "faa4a3",
+        "hash": "cebd1c6d",
+        "encoded": "title:%20string;",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "faa4a3",
+        "hash": "8f657da0",
+        "encoded": "org?:%20string;",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "faa4a3",
+        "hash": "251d4fb8",
+        "encoded": "%7D%3E;",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "faa4a3",
+        "hash": "e94b9ab1",
+        "encoded": "testimonials:%20Array%3C%7B",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "faa4a3",
+        "hash": "d9ab2980",
+        "encoded": "quote:%20string;",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "faa4a3",
+        "hash": "b297aa4d",
+        "encoded": "name:%20string;",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "faa4a3",
+        "hash": "d3bba455",
+        "encoded": "role:%20string;",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "faa4a3",
+        "hash": "f7257411",
+        "encoded": "%7D%3E;",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "faa4a3",
+        "hash": "66e8ddae",
+        "encoded": "faqs:%20Array%3C%7B",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "faa4a3",
+        "hash": "3f335d54",
+        "encoded": "question:%20string;",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "faa4a3",
+        "hash": "d7f7dd6c",
+        "encoded": "answer:%20string;",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "faa4a3",
+        "hash": "e7888293",
+        "encoded": "%7D%3E;",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "faa4a3",
+        "hash": "792377b1",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "faa4a3",
+        "hash": "ca366cbe",
+        "encoded": "const%20demoPortfolios:%20Record%3Cstring,%20DemoPortfolio%3E%20=%20%7B",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "faa4a3",
+        "hash": "2ecc60e7",
+        "encoded": "'demo-doctor':%20%7B",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "faa4a3",
+        "hash": "3ca863f0",
+        "encoded": "id:%20'demo-doctor',",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "faa4a3",
+        "hash": "ae6fa829",
+        "encoded": "name:%20'Dr.%20Aarav%20Mehta%5C's%20Clinic',",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "faa4a3",
+        "hash": "70c8e6bc",
+        "encoded": "owner:%20'Dr.%20Aarav%20Mehta',",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "faa4a3",
+        "hash": "9d23d777",
+        "encoded": "ownerTitle:%20'MD,%20AIIMS%20%7C%20Family%20Physician',",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "faa4a3",
+        "hash": "fbce43a9",
+        "encoded": "category:%20'Medical%20&%20Healthcare',",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "faa4a3",
+        "hash": "9c252628",
+        "encoded": "categoryId:%20'cat-medical',",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "faa4a3",
+        "hash": "5f88f2b6",
+        "encoded": "location:%20'Mumbai,%20India',",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "faa4a3",
+        "hash": "bfee88c3",
+        "encoded": "tagline:%20'Compassionate%20care%20for%20your%20entire%20family',",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "faa4a3",
+        "hash": "a4f797b3",
+        "encoded": "about:%20'With%20over%2015%20years%20of%20experience%20in%20family%20medicine,%20Dr.%20Aarav%20Mehta%20has%20been%20a%20trusted%20healthcare%20provider%20for%20thousands%20of%20families%20in%20Mumbai.%20Trained%20at%20the%20prestigious%20All%20India%20Institute%20of%20Medical%20Sciences%20(AIIMS),%20he%20combines%20evidence-based%20medicine%20with%20a%20personal%20touch%20that%20makes%20every%20patient%20feel%20heard%20and%20cared%20for.%5Cn%5CnDr.%20Mehta%20specializes%20in%20preventive%20healthcare,%20chronic%20disease%20management,%20and%20pediatric%20care.%20His%20clinic%20is%20equipped%20with%20modern%20diagnostic%20facilities%20and%20follows%20international%20standards%20of%20patient%20care.%20He%20believes%20in%20empowering%20patients%20with%20knowledge%20about%20their%20health%20and%20involving%20them%20in%20treatment%20decisions.',",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "faa4a3",
+        "hash": "859b9b9e",
+        "encoded": "vision:%20'To%20make%20quality%20healthcare%20accessible%20and%20personal%20for%20every%20family.',",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "faa4a3",
+        "hash": "2ed0a5ef",
+        "encoded": "accentColor:%20'#10B981',",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "faa4a3",
+        "hash": "d8436e02",
+        "encoded": "heroPattern:%20'bg-gradient-to-br%20from-mint%20via-emerald-400%20to-teal-500',",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "faa4a3",
+        "hash": "bac794f8",
+        "encoded": "rating:%204.9,",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "faa4a3",
+        "hash": "80467c15",
+        "encoded": "reviews:%20847,",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "faa4a3",
+        "hash": "333a0d14",
+        "encoded": "yearsExperience:%2015,",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "faa4a3",
+        "hash": "4876cc52",
+        "encoded": "phoneSuffix:%20'98765%2043210',",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "faa4a3",
+        "hash": "28fdafc0",
+        "encoded": "email:%20'contact@draaravmehta.com',",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "faa4a3",
+        "hash": "defe16e1",
+        "encoded": "hours:%20'Mon-Sat:%209:00%20AM%20-%208:00%20PM',",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "faa4a3",
+        "hash": "7bb40f3e",
+        "encoded": "badges:%20%5B",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "faa4a3",
+        "hash": "6465e0be",
+        "encoded": "%7B%20text:%20'MD,%20AIIMS%20Delhi'%20%7D,",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "faa4a3",
+        "hash": "6cf0ac42",
+        "encoded": "%7B%20text:%20'15+%20Years%20Experience'%20%7D,",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "faa4a3",
+        "hash": "485dc7c8",
+        "encoded": "%7B%20text:%20'10,000+%20Patients'%20%7D,",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "faa4a3",
+        "hash": "43c495ad",
+        "encoded": "%7B%20text:%20'Insurance%20Accepted'%20%7D,",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "faa4a3",
+        "hash": "e30a61ca",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "faa4a3",
+        "hash": "f2e04bd4",
+        "encoded": "highlights:%20%5B",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "faa4a3",
+        "hash": "6699efa0",
+        "encoded": "%7B%20value:%20'10K+',%20label:%20'Happy%20Patients'%20%7D,",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "faa4a3",
+        "hash": "1a4c1980",
+        "encoded": "%7B%20value:%20'15',%20label:%20'Years%20of%20Practice'%20%7D,",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "faa4a3",
+        "hash": "954204a5",
+        "encoded": "%7B%20value:%20'4.9',%20label:%20'Patient%20Rating'%20%7D,",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "faa4a3",
+        "hash": "c5c6f002",
+        "encoded": "%7B%20value:%20'24/7',%20label:%20'Emergency%20Support'%20%7D,",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "faa4a3",
+        "hash": "ddd0f2e7",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "faa4a3",
+        "hash": "804ba5ca",
+        "encoded": "offers:%20%5B",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "faa4a3",
+        "hash": "3bca911e",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "faa4a3",
+        "hash": "d98a121c",
+        "encoded": "title:%20'General%20Consultation',",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "faa4a3",
+        "hash": "6c07d547",
+        "encoded": "description:%20'Comprehensive%20health%20checkup%20and%20consultation%20for%20all%20age%20groups',",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "faa4a3",
+        "hash": "22e09561",
+        "encoded": "price:%2025,",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "faa4a3",
+        "hash": "5ddb2265",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "faa4a3",
+        "hash": "def6e0b4",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "faa4a3",
+        "hash": "6e572b6e",
+        "encoded": "title:%20'Child%20Health%20Package',",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "faa4a3",
+        "hash": "6e4ac10c",
+        "encoded": "description:%20'Complete%20pediatric%20care%20including%20vaccinations%20and%20growth%20monitoring',",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "faa4a3",
+        "hash": "ea800958",
+        "encoded": "price:%2040,",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "faa4a3",
+        "hash": "f5451944",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "faa4a3",
+        "hash": "0df3ccb1",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "faa4a3",
+        "hash": "85535f59",
+        "encoded": "title:%20'Senior%20Care%20Program',",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "faa4a3",
+        "hash": "f122b53e",
+        "encoded": "description:%20'Specialized%20care%20for%20elderly%20patients%20with%20chronic%20conditions',",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "faa4a3",
+        "hash": "d2bdbe21",
+        "encoded": "price:%2035,",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "faa4a3",
+        "hash": "d7c5d414",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "faa4a3",
+        "hash": "47eb0fc4",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "faa4a3",
+        "hash": "738c74ea",
+        "encoded": "title:%20'Annual%20Health%20Membership',",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "faa4a3",
+        "hash": "82296038",
+        "encoded": "description:%20'Unlimited%20consultations,%20priority%20appointments,%20and%20health%20monitoring',",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "faa4a3",
+        "hash": "c6f317e1",
+        "encoded": "price:%20299,",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "faa4a3",
+        "hash": "ee8434e0",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "faa4a3",
+        "hash": "5edb3c78",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "faa4a3",
+        "hash": "d8056d01",
+        "encoded": "title:%20'Home%20Visit%20Service',",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "faa4a3",
+        "hash": "deaafb06",
+        "encoded": "description:%20'Doctor%20visits%20at%20your%20home%20for%20patients%20who%20cannot%20travel',",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "faa4a3",
+        "hash": "3c4ddacd",
+        "encoded": "price:%2060,",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "faa4a3",
+        "hash": "abb08ef2",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "faa4a3",
+        "hash": "726fe151",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "faa4a3",
+        "hash": "8aa66b4f",
+        "encoded": "timeline:%20%5B",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "faa4a3",
+        "hash": "e5b53cce",
+        "encoded": "%7B%20year:%20'2008',%20title:%20'MBBS%20from%20AIIMS%20Delhi',%20org:%20'AIIMS'%20%7D,",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "faa4a3",
+        "hash": "4acca803",
+        "encoded": "%7B%20year:%20'2011',%20title:%20'MD%20in%20Family%20Medicine',%20org:%20'AIIMS'%20%7D,",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "faa4a3",
+        "hash": "0ebaa9f4",
+        "encoded": "%7B%20year:%20'2012',%20title:%20'Started%20Private%20Practice',%20org:%20'Mumbai'%20%7D,",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "faa4a3",
+        "hash": "a84d8df8",
+        "encoded": "%7B%20year:%20'2018',%20title:%20'Opened%20Multi-Specialty%20Clinic'%20%7D,",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "faa4a3",
+        "hash": "82fa5287",
+        "encoded": "%7B%20year:%20'2023',%20title:%20'Launched%20Telemedicine%20Services'%20%7D,",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "faa4a3",
+        "hash": "0d697646",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "faa4a3",
+        "hash": "aca6ec42",
+        "encoded": "testimonials:%20%5B",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "faa4a3",
+        "hash": "c2509bc2",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "faa4a3",
+        "hash": "14f659da",
+        "encoded": "quote:%20'Dr.%20Mehta%20has%20been%20our%20family%20doctor%20for%208%20years.%20His%20caring%20approach%20and%20accurate%20diagnosis%20have%20helped%20us%20through%20many%20health%20challenges.',",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "faa4a3",
+        "hash": "f8a51646",
+        "encoded": "name:%20'Priya%20Sharma',",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "faa4a3",
+        "hash": "e936e690",
+        "encoded": "role:%20'Patient%20since%202015',",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "faa4a3",
+        "hash": "b54b7f54",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "faa4a3",
+        "hash": "93c1331b",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "faa4a3",
+        "hash": "a829b729",
+        "encoded": "quote:%20'The%20best%20doctor%20I%5C've%20ever%20consulted.%20He%20takes%20time%20to%20explain%20everything%20and%20genuinely%20cares%20about%20his%20patients%5C'%20wellbeing.',",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "faa4a3",
+        "hash": "493c5cfc",
+        "encoded": "name:%20'Rajesh%20Kumar',",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "faa4a3",
+        "hash": "89d7960d",
+        "encoded": "role:%20'Patient%20since%202018',",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "faa4a3",
+        "hash": "b6280b86",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "faa4a3",
+        "hash": "7f286b8e",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "faa4a3",
+        "hash": "258a9582",
+        "encoded": "quote:%20'Excellent%20with%20children!%20My%20kids%20actually%20look%20forward%20to%20their%20checkups.%20The%20clinic%20is%20clean,%20modern,%20and%20welcoming.',",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "faa4a3",
+        "hash": "6ae25dfd",
+        "encoded": "name:%20'Anita%20Patel',",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "faa4a3",
+        "hash": "e81048fe",
+        "encoded": "role:%20'Mother%20of%20two',",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "faa4a3",
+        "hash": "7330c39c",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "faa4a3",
+        "hash": "350af10f",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "faa4a3",
+        "hash": "93d38483",
+        "encoded": "faqs:%20%5B",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "faa4a3",
+        "hash": "ddad3806",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "faa4a3",
+        "hash": "eab9f1b9",
+        "encoded": "question:%20'Do%20you%20accept%20health%20insurance?',",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "faa4a3",
+        "hash": "9d13c83d",
+        "encoded": "answer:%20'Yes,%20we%20accept%20all%20major%20health%20insurance%20providers%20including%20ICICI%20Lombard,%20HDFC%20ERGO,%20Star%20Health,%20and%20others.',",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "faa4a3",
+        "hash": "5df36d4f",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "faa4a3",
+        "hash": "af48940d",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "faa4a3",
+        "hash": "9e0c68e6",
+        "encoded": "question:%20'What%20are%20your%20emergency%20services?',",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "faa4a3",
+        "hash": "6510b652",
+        "encoded": "answer:%20'We%20provide%2024/7%20telephonic%20consultation%20for%20our%20regular%20patients.%20For%20emergencies,%20we%20have%20tie-ups%20with%20nearby%20hospitals.',",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "faa4a3",
+        "hash": "ed83c39e",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "faa4a3",
+        "hash": "35b7a7a7",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "faa4a3",
+        "hash": "2fd9e17e",
+        "encoded": "question:%20'Do%20you%20offer%20online%20consultations?',",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "faa4a3",
+        "hash": "8851194f",
+        "encoded": "answer:%20'Yes,%20we%20offer%20video%20consultations%20for%20follow-ups%20and%20non-emergency%20cases%20through%20our%20secure%20telemedicine%20platform.',",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "faa4a3",
+        "hash": "60f3be50",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "faa4a3",
+        "hash": "ed7300a5",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "faa4a3",
+        "hash": "f117a71d",
+        "encoded": "question:%20'How%20far%20in%20advance%20should%20I%20book%20appointments?',",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "faa4a3",
+        "hash": "f8badcfe",
+        "encoded": "answer:%20'Regular%20appointments%20can%20be%20booked%201-2%20days%20in%20advance.%20Same-day%20appointments%20are%20available%20for%20urgent%20cases.',",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "faa4a3",
+        "hash": "a6ef5996",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "faa4a3",
+        "hash": "c143857e",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "faa4a3",
+        "hash": "bd152847",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "faa4a3",
+        "hash": "ce32b4c8",
+        "encoded": "'demo-academy':%20%7B",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "faa4a3",
+        "hash": "6df22bdf",
+        "encoded": "id:%20'demo-academy',",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "faa4a3",
+        "hash": "859bdffe",
+        "encoded": "name:%20'BrightPath%20Academy',",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "faa4a3",
+        "hash": "ed663d4e",
+        "encoded": "owner:%20'Sarah%20Mitchell',",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "faa4a3",
+        "hash": "3a6151da",
+        "encoded": "ownerTitle:%20'M.Ed,%20Cambridge%20%7C%20Education%20Director',",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "faa4a3",
+        "hash": "b5891a62",
+        "encoded": "category:%20'Academic%20&%20Education',",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "faa4a3",
+        "hash": "c87bffdc",
+        "encoded": "categoryId:%20'cat-academic',",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "faa4a3",
+        "hash": "fab22907",
+        "encoded": "location:%20'London,%20UK',",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "faa4a3",
+        "hash": "1f6ce86c",
+        "encoded": "tagline:%20'Nurturing%20minds,%20building%20futures',",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "faa4a3",
+        "hash": "bfc6dc7c",
+        "encoded": "about:%20'BrightPath%20Academy%20has%20been%20transforming%20educational%20experiences%20for%20students%20across%20London%20for%20over%20a%20decade.%20Founded%20by%20education%20specialist%20Sarah%20Mitchell,%20our%20academy%20focuses%20on%20personalized%20learning%20paths%20that%20cater%20to%20each%20student%5C's%20unique%20strengths%20and%20challenges.%5Cn%5CnWe%20offer%20comprehensive%20tutoring%20services%20from%20primary%20through%20A-levels,%20specializing%20in%20Mathematics,%20Sciences,%20and%20English.%20Our%20team%20of%20certified%20educators%20uses%20innovative%20teaching%20methods%20combined%20with%20traditional%20academic%20excellence%20to%20ensure%20every%20student%20reaches%20their%20full%20potential.',",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "faa4a3",
+        "hash": "d581a57e",
+        "encoded": "vision:%20'Every%20child%20deserves%20an%20education%20that%20inspires%20and%20empowers%20them%20to%20excel.',",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "faa4a3",
+        "hash": "39ab9232",
+        "encoded": "accentColor:%20'#4F46E5',",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "faa4a3",
+        "hash": "5a2298f2",
+        "encoded": "heroPattern:%20'bg-gradient-to-br%20from-indigo-500%20via-purple-500%20to-indigo-600',",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "faa4a3",
+        "hash": "05f78ae2",
+        "encoded": "rating:%205.0,",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "faa4a3",
+        "hash": "08c828b0",
+        "encoded": "reviews:%20523,",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "faa4a3",
+        "hash": "059bb98d",
+        "encoded": "yearsExperience:%2012,",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "faa4a3",
+        "hash": "ca7bf5d7",
+        "encoded": "phoneSuffix:%20'7700%20123456',",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "faa4a3",
+        "hash": "be44d16f",
+        "encoded": "email:%20'hello@brightpathacademy.co.uk',",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "faa4a3",
+        "hash": "f61eddf7",
+        "encoded": "hours:%20'Mon-Fri:%203:00%20PM%20-%209:00%20PM,%20Sat:%209:00%20AM%20-%206:00%20PM',",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "faa4a3",
+        "hash": "161a0787",
+        "encoded": "badges:%20%5B",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "faa4a3",
+        "hash": "c1c72974",
+        "encoded": "%7B%20text:%20'Ofsted%20Outstanding'%20%7D,",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "faa4a3",
+        "hash": "aa115498",
+        "encoded": "%7B%20text:%20'Cambridge%20Certified'%20%7D,",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "faa4a3",
+        "hash": "54cbce70",
+        "encoded": "%7B%20text:%20'95%25%20A*-B%20Rate'%20%7D,",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "faa4a3",
+        "hash": "0f409784",
+        "encoded": "%7B%20text:%20'500+%20Success%20Stories'%20%7D,",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "faa4a3",
+        "hash": "7b21d8c7",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "faa4a3",
+        "hash": "31a3d9e3",
+        "encoded": "highlights:%20%5B",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "faa4a3",
+        "hash": "7494cbc3",
+        "encoded": "%7B%20value:%20'95%25',%20label:%20'Pass%20Rate'%20%7D,",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "faa4a3",
+        "hash": "f3e4630d",
+        "encoded": "%7B%20value:%20'500+',%20label:%20'Students%20Taught'%20%7D,",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "faa4a3",
+        "hash": "35f718a7",
+        "encoded": "%7B%20value:%20'5.0',%20label:%20'Parent%20Rating'%20%7D,",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "faa4a3",
+        "hash": "40c0014f",
+        "encoded": "%7B%20value:%20'12',%20label:%20'Expert%20Tutors'%20%7D,",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "faa4a3",
+        "hash": "22d5e8ff",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "faa4a3",
+        "hash": "e8515fdd",
+        "encoded": "offers:%20%5B",
+        "prevChunkIds": []
+      },
+      "176": {
+        "chunkId": "faa4a3",
+        "hash": "4f0921af",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "faa4a3",
+        "hash": "eb718336",
+        "encoded": "title:%20'Individual%20Tutoring',",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "faa4a3",
+        "hash": "98bae3d3",
+        "encoded": "description:%20'One-on-one%20personalized%20sessions%20tailored%20to%20your%20child%5C's%20needs',",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "faa4a3",
+        "hash": "0a3b9d9c",
+        "encoded": "price:%2045,",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "faa4a3",
+        "hash": "0ea3b305",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "faa4a3",
+        "hash": "a66c2fb8",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "faa4a3",
+        "hash": "f356bbfd",
+        "encoded": "title:%20'Group%20Classes',",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "faa4a3",
+        "hash": "a383a408",
+        "encoded": "description:%20'Small%20group%20sessions%20(max%205%20students)%20for%20collaborative%20learning',",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "faa4a3",
+        "hash": "cdceb0b8",
+        "encoded": "price:%2025,",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "faa4a3",
+        "hash": "b1de839b",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "faa4a3",
+        "hash": "89e02ad4",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "faa4a3",
+        "hash": "bad4bc99",
+        "encoded": "title:%20'Exam%20Preparation',",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "faa4a3",
+        "hash": "b72b210c",
+        "encoded": "description:%20'Intensive%20preparation%20for%20GCSEs,%20A-Levels,%20and%20entrance%20exams',",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "faa4a3",
+        "hash": "6986f2d1",
+        "encoded": "price:%2055,",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "faa4a3",
+        "hash": "32bc43ba",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "faa4a3",
+        "hash": "b5a5bb3b",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "faa4a3",
+        "hash": "292361d8",
+        "encoded": "title:%20'Summer%20Programs',",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "faa4a3",
+        "hash": "a50ef0ee",
+        "encoded": "description:%20'Engaging%20educational%20activities%20during%20school%20holidays',",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "faa4a3",
+        "hash": "24db6cdc",
+        "encoded": "price:%20200,",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "faa4a3",
+        "hash": "b92b5a32",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "faa4a3",
+        "hash": "326de5a1",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "faa4a3",
+        "hash": "884413c1",
+        "encoded": "title:%20'Online%20Learning',",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "faa4a3",
+        "hash": "623bf824",
+        "encoded": "description:%20'Interactive%20virtual%20classes%20with%20our%20expert%20tutors',",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "faa4a3",
+        "hash": "6f79e27a",
+        "encoded": "price:%2035,",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "faa4a3",
+        "hash": "8e0e42d0",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "faa4a3",
+        "hash": "14716ccf",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "202": {
+        "chunkId": "faa4a3",
+        "hash": "ab3a4a3f",
+        "encoded": "timeline:%20%5B",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "faa4a3",
+        "hash": "9833f03a",
+        "encoded": "%7B%20year:%20'2010',%20title:%20'M.Ed%20from%20Cambridge%20University',%20org:%20'Cambridge'%20%7D,",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "faa4a3",
+        "hash": "dcb82665",
+        "encoded": "%7B%20year:%20'2012',%20title:%20'Founded%20BrightPath%20Academy'%20%7D,",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "faa4a3",
+        "hash": "df3bf660",
+        "encoded": "%7B%20year:%20'2015',%20title:%20'Expanded%20to%203%20Locations'%20%7D,",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "faa4a3",
+        "hash": "7fbfa048",
+        "encoded": "%7B%20year:%20'2019',%20title:%20'Launched%20Online%20Platform'%20%7D,",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "faa4a3",
+        "hash": "6d576029",
+        "encoded": "%7B%20year:%20'2023',%20title:%20'Achieved%20500+%20Student%20Milestone'%20%7D,",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "faa4a3",
+        "hash": "cd0c2840",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "faa4a3",
+        "hash": "6bac31fa",
+        "encoded": "testimonials:%20%5B",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "faa4a3",
+        "hash": "df37d6fa",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "faa4a3",
+        "hash": "7ef3ade2",
+        "encoded": "quote:%20'BrightPath%20transformed%20my%20daughter%5C's%20approach%20to%20learning.%20She%20went%20from%20struggling%20with%20maths%20to%20achieving%20an%20A*%20in%20her%20GCSEs!',",
+        "prevChunkIds": []
+      },
+      "212": {
+        "chunkId": "faa4a3",
+        "hash": "8af5aea1",
+        "encoded": "name:%20'Emma%20Thompson',",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "faa4a3",
+        "hash": "ae5f127e",
+        "encoded": "role:%20'Parent',",
+        "prevChunkIds": []
+      },
+      "214": {
+        "chunkId": "faa4a3",
+        "hash": "fa25b17c",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "faa4a3",
+        "hash": "1ff16032",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "faa4a3",
+        "hash": "f3b65a08",
+        "encoded": "quote:%20'The%20tutors%20here%20don%5C't%20just%20teach;%20they%20inspire.%20My%20son%20now%20loves%20science%20and%20wants%20to%20pursue%20engineering%20at%20university.',",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "faa4a3",
+        "hash": "0ebf4804",
+        "encoded": "name:%20'James%20Wilson',",
+        "prevChunkIds": []
+      },
+      "218": {
+        "chunkId": "faa4a3",
+        "hash": "bbf45aec",
+        "encoded": "role:%20'Parent%20of%20A-Level%20student',",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "faa4a3",
+        "hash": "c1bf0244",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "220": {
+        "chunkId": "faa4a3",
+        "hash": "340141f0",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "faa4a3",
+        "hash": "d817fede",
+        "encoded": "quote:%20'Professional,%20caring,%20and%20results-driven.%20BrightPath%20helped%20me%20get%20into%20my%20dream%20university.',",
+        "prevChunkIds": []
+      },
+      "222": {
+        "chunkId": "faa4a3",
+        "hash": "f0cf056b",
+        "encoded": "name:%20'Sophia%20Chen',",
+        "prevChunkIds": []
+      },
+      "223": {
+        "chunkId": "faa4a3",
+        "hash": "0d35ad13",
+        "encoded": "role:%20'Former%20student,%20now%20at%20Oxford',",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "faa4a3",
+        "hash": "a5d5ee60",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "225": {
+        "chunkId": "faa4a3",
+        "hash": "b2ece1ae",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "faa4a3",
+        "hash": "e91e291e",
+        "encoded": "faqs:%20%5B",
+        "prevChunkIds": []
+      },
+      "227": {
+        "chunkId": "faa4a3",
+        "hash": "87725a83",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "228": {
+        "chunkId": "faa4a3",
+        "hash": "ab402f98",
+        "encoded": "question:%20'What%20age%20groups%20do%20you%20cater%20to?',",
+        "prevChunkIds": []
+      },
+      "229": {
+        "chunkId": "faa4a3",
+        "hash": "2a70ce43",
+        "encoded": "answer:%20'We%20provide%20tutoring%20services%20for%20students%20aged%205-18,%20covering%20primary%20school%20through%20A-levels.',",
+        "prevChunkIds": []
+      },
+      "230": {
+        "chunkId": "faa4a3",
+        "hash": "6f3f0ae0",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "231": {
+        "chunkId": "faa4a3",
+        "hash": "da4630f4",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "232": {
+        "chunkId": "faa4a3",
+        "hash": "c77335d4",
+        "encoded": "question:%20'How%20do%20you%20assess%20student%20progress?',",
+        "prevChunkIds": []
+      },
+      "233": {
+        "chunkId": "faa4a3",
+        "hash": "fb5e8efb",
+        "encoded": "answer:%20'We%20conduct%20regular%20assessments%20and%20provide%20detailed%20monthly%20progress%20reports%20to%20parents,%20along%20with%20termly%20parent-teacher%20meetings.',",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "faa4a3",
+        "hash": "978b4a44",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "235": {
+        "chunkId": "faa4a3",
+        "hash": "2082a6a8",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "faa4a3",
+        "hash": "50a6b3fe",
+        "encoded": "question:%20'What%20makes%20BrightPath%20different?',",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "faa4a3",
+        "hash": "594cc3ed",
+        "encoded": "answer:%20'Our%20personalized%20approach,%20small%20class%20sizes,%20and%20team%20of%20passionate%20educators%20who%20go%20beyond%20textbooks%20to%20inspire%20genuine%20learning.',",
+        "prevChunkIds": []
+      },
+      "238": {
+        "chunkId": "faa4a3",
+        "hash": "5bb9cc0d",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "239": {
+        "chunkId": "faa4a3",
+        "hash": "c01bb23b",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "240": {
+        "chunkId": "faa4a3",
+        "hash": "2c9181dd",
+        "encoded": "question:%20'Do%20you%20offer%20trial%20sessions?',",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "faa4a3",
+        "hash": "8af53ea1",
+        "encoded": "answer:%20'Yes,%20we%20offer%20a%20free%2030-minute%20assessment%20session%20to%20understand%20your%20child%5C's%20needs%20and%20demonstrate%20our%20teaching%20approach.',",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "faa4a3",
+        "hash": "a2c746b0",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "243": {
+        "chunkId": "faa4a3",
+        "hash": "0b00f206",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "faa4a3",
+        "hash": "662b77b8",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "245": {
+        "chunkId": "faa4a3",
+        "hash": "cc27517d",
+        "encoded": "'demo-coaching':%20%7B",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "faa4a3",
+        "hash": "51058ee5",
+        "encoded": "id:%20'demo-coaching',",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "faa4a3",
+        "hash": "1cb6fa37",
+        "encoded": "name:%20'Momentum%20Coaching%20Co.',",
+        "prevChunkIds": []
+      },
+      "248": {
+        "chunkId": "faa4a3",
+        "hash": "1b2f42b2",
+        "encoded": "owner:%20'Leila%20Hassan',",
+        "prevChunkIds": []
+      },
+      "249": {
+        "chunkId": "faa4a3",
+        "hash": "1151631d",
+        "encoded": "ownerTitle:%20'ICF-PCC%20%7C%20Executive%20Coach',",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "faa4a3",
+        "hash": "c5230186",
+        "encoded": "category:%20'Coaching%20&%20Consulting',",
+        "prevChunkIds": []
+      },
+      "251": {
+        "chunkId": "faa4a3",
+        "hash": "0ae4b61f",
+        "encoded": "categoryId:%20'cat-coaching',",
+        "prevChunkIds": []
+      },
+      "252": {
+        "chunkId": "faa4a3",
+        "hash": "16e13cfe",
+        "encoded": "location:%20'Dubai,%20UAE',",
+        "prevChunkIds": []
+      },
+      "253": {
+        "chunkId": "faa4a3",
+        "hash": "e36d95d6",
+        "encoded": "tagline:%20'Unlock%20your%20potential,%20accelerate%20your%20success',",
+        "prevChunkIds": []
+      },
+      "254": {
+        "chunkId": "faa4a3",
+        "hash": "37a2ee9e",
+        "encoded": "about:%20'Leila%20Hassan%20is%20a%20certified%20executive%20coach%20with%20over%20a%20decade%20of%20experience%20helping%20professionals%20and%20entrepreneurs%20break%20through%20barriers%20and%20achieve%20extraordinary%20results.%20With%20a%20background%20in%20corporate%20leadership%20and%20a%20passion%20for%20human%20potential,%20she%20has%20guided%20hundreds%20of%20clients%20to%20career%20breakthroughs%20and%20personal%20transformation.%5Cn%5CnMomentum%20Coaching%20Co.%20offers%20a%20unique%20blend%20of%20strategic%20career%20planning,%20leadership%20development,%20and%20mindset%20coaching.%20Whether%20you%5C're%20climbing%20the%20corporate%20ladder,%20launching%20a%20business,%20or%20navigating%20a%20career%20transition,%20Leila%5C's%20proven%20methodologies%20will%20help%20you%20gain%20clarity,%20build%20confidence,%20and%20create%20lasting%20success.',",
+        "prevChunkIds": []
+      },
+      "255": {
+        "chunkId": "faa4a3",
+        "hash": "0644f0b4",
+        "encoded": "vision:%20'Empowering%20ambitious%20professionals%20to%20design%20careers%20and%20lives%20they%20love.',",
+        "prevChunkIds": []
+      },
+      "256": {
+        "chunkId": "faa4a3",
+        "hash": "5e555b19",
+        "encoded": "accentColor:%20'#8B5CF6',",
+        "prevChunkIds": []
+      },
+      "257": {
+        "chunkId": "faa4a3",
+        "hash": "ba2e6ae9",
+        "encoded": "heroPattern:%20'bg-gradient-to-br%20from-violet-500%20via-purple-500%20to-pink-500',",
+        "prevChunkIds": []
+      },
+      "258": {
+        "chunkId": "faa4a3",
+        "hash": "9b8ea074",
+        "encoded": "rating:%204.9,",
+        "prevChunkIds": []
+      },
+      "259": {
+        "chunkId": "faa4a3",
+        "hash": "06431e75",
+        "encoded": "reviews:%20312,",
+        "prevChunkIds": []
+      },
+      "260": {
+        "chunkId": "faa4a3",
+        "hash": "96b1c593",
+        "encoded": "yearsExperience:%2010,",
+        "prevChunkIds": []
+      },
+      "261": {
+        "chunkId": "faa4a3",
+        "hash": "a472f21e",
+        "encoded": "phoneSuffix:%20'50%20123%204567',",
+        "prevChunkIds": []
+      },
+      "262": {
+        "chunkId": "faa4a3",
+        "hash": "dbf40786",
+        "encoded": "email:%20'hello@momentumcoaching.ae',",
+        "prevChunkIds": []
+      },
+      "263": {
+        "chunkId": "faa4a3",
+        "hash": "59a54387",
+        "encoded": "hours:%20'Sun-Thu:%209:00%20AM%20-%207:00%20PM',",
+        "prevChunkIds": []
+      },
+      "264": {
+        "chunkId": "faa4a3",
+        "hash": "101a5216",
+        "encoded": "badges:%20%5B",
+        "prevChunkIds": []
+      },
+      "265": {
+        "chunkId": "faa4a3",
+        "hash": "86b6a9fa",
+        "encoded": "%7B%20text:%20'ICF-PCC%20Certified'%20%7D,",
+        "prevChunkIds": []
+      },
+      "266": {
+        "chunkId": "faa4a3",
+        "hash": "df02f208",
+        "encoded": "%7B%20text:%20'300+%20Clients'%20%7D,",
+        "prevChunkIds": []
+      },
+      "267": {
+        "chunkId": "faa4a3",
+        "hash": "f37b5291",
+        "encoded": "%7B%20text:%20'Fortune%20500%20Experience'%20%7D,",
+        "prevChunkIds": []
+      },
+      "268": {
+        "chunkId": "faa4a3",
+        "hash": "9823b821",
+        "encoded": "%7B%20text:%20'TEDx%20Speaker'%20%7D,",
+        "prevChunkIds": []
+      },
+      "269": {
+        "chunkId": "faa4a3",
+        "hash": "41dd5d8e",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "270": {
+        "chunkId": "faa4a3",
+        "hash": "e7647dc0",
+        "encoded": "highlights:%20%5B",
+        "prevChunkIds": []
+      },
+      "271": {
+        "chunkId": "faa4a3",
+        "hash": "d5ab5912",
+        "encoded": "%7B%20value:%20'300+',%20label:%20'Lives%20Transformed'%20%7D,",
+        "prevChunkIds": []
+      },
+      "272": {
+        "chunkId": "faa4a3",
+        "hash": "0198df93",
+        "encoded": "%7B%20value:%20'87%25',%20label:%20'Promotion%20Rate'%20%7D,",
+        "prevChunkIds": []
+      },
+      "273": {
+        "chunkId": "faa4a3",
+        "hash": "1c8fdf33",
+        "encoded": "%7B%20value:%20'4.9',%20label:%20'Client%20Rating'%20%7D,",
+        "prevChunkIds": []
+      },
+      "274": {
+        "chunkId": "faa4a3",
+        "hash": "bddc7ee4",
+        "encoded": "%7B%20value:%20'10',%20label:%20'Years%20Coaching'%20%7D,",
+        "prevChunkIds": []
+      },
+      "275": {
+        "chunkId": "faa4a3",
+        "hash": "99437b74",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "276": {
+        "chunkId": "faa4a3",
+        "hash": "24d40e01",
+        "encoded": "offers:%20%5B",
+        "prevChunkIds": []
+      },
+      "277": {
+        "chunkId": "faa4a3",
+        "hash": "b6568d6d",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "278": {
+        "chunkId": "faa4a3",
+        "hash": "7f7b6363",
+        "encoded": "title:%20'Executive%20Coaching%20Package',",
+        "prevChunkIds": []
+      },
+      "279": {
+        "chunkId": "faa4a3",
+        "hash": "7eaf0a22",
+        "encoded": "description:%20'12-week%20intensive%20program%20for%20senior%20leaders%20and%20executives',",
+        "prevChunkIds": []
+      },
+      "280": {
+        "chunkId": "faa4a3",
+        "hash": "1ca5c8f1",
+        "encoded": "price:%203500,",
+        "prevChunkIds": []
+      },
+      "281": {
+        "chunkId": "faa4a3",
+        "hash": "268b0df6",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "282": {
+        "chunkId": "faa4a3",
+        "hash": "fd930d0e",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "283": {
+        "chunkId": "faa4a3",
+        "hash": "20b065ca",
+        "encoded": "title:%20'Career%20Transition%20Coaching',",
+        "prevChunkIds": []
+      },
+      "284": {
+        "chunkId": "faa4a3",
+        "hash": "c00738f8",
+        "encoded": "description:%20'8-week%20program%20to%20navigate%20career%20changes%20with%20confidence',",
+        "prevChunkIds": []
+      },
+      "285": {
+        "chunkId": "faa4a3",
+        "hash": "1ad084bf",
+        "encoded": "price:%201800,",
+        "prevChunkIds": []
+      },
+      "286": {
+        "chunkId": "faa4a3",
+        "hash": "56275aee",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "287": {
+        "chunkId": "faa4a3",
+        "hash": "aad1e48c",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "288": {
+        "chunkId": "faa4a3",
+        "hash": "4564262b",
+        "encoded": "title:%20'Leadership%20Development',",
+        "prevChunkIds": []
+      },
+      "289": {
+        "chunkId": "faa4a3",
+        "hash": "91f85c97",
+        "encoded": "description:%20'Custom%20programs%20for%20emerging%20and%20established%20leaders',",
+        "prevChunkIds": []
+      },
+      "290": {
+        "chunkId": "faa4a3",
+        "hash": "a8da7226",
+        "encoded": "price:%202500,",
+        "prevChunkIds": []
+      },
+      "291": {
+        "chunkId": "faa4a3",
+        "hash": "4571235b",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "292": {
+        "chunkId": "faa4a3",
+        "hash": "a3de67c9",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "293": {
+        "chunkId": "faa4a3",
+        "hash": "52e5d231",
+        "encoded": "title:%20'Team%20Workshops',",
+        "prevChunkIds": []
+      },
+      "294": {
+        "chunkId": "faa4a3",
+        "hash": "16270a9d",
+        "encoded": "description:%20'Full-day%20workshops%20on%20leadership,%20communication,%20and%20performance',",
+        "prevChunkIds": []
+      },
+      "295": {
+        "chunkId": "faa4a3",
+        "hash": "c242ce40",
+        "encoded": "price:%205000,",
+        "prevChunkIds": []
+      },
+      "296": {
+        "chunkId": "faa4a3",
+        "hash": "0b488df6",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "297": {
+        "chunkId": "faa4a3",
+        "hash": "1985b8ca",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "298": {
+        "chunkId": "faa4a3",
+        "hash": "1b2e690f",
+        "encoded": "title:%20'Power%20Hour%20Sessions',",
+        "prevChunkIds": []
+      },
+      "299": {
+        "chunkId": "faa4a3",
+        "hash": "b665f78b",
+        "encoded": "description:%20'Single%20intensive%20coaching%20sessions%20for%20specific%20challenges',",
+        "prevChunkIds": []
+      },
+      "300": {
+        "chunkId": "faa4a3",
+        "hash": "79e22a98",
+        "encoded": "price:%20350,",
+        "prevChunkIds": []
+      },
+      "301": {
+        "chunkId": "faa4a3",
+        "hash": "b9923460",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "302": {
+        "chunkId": "faa4a3",
+        "hash": "d56ed471",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "303": {
+        "chunkId": "faa4a3",
+        "hash": "2258186a",
+        "encoded": "timeline:%20%5B",
+        "prevChunkIds": []
+      },
+      "304": {
+        "chunkId": "faa4a3",
+        "hash": "d8973f01",
+        "encoded": "%7B%20year:%20'2008',%20title:%20'MBA%20from%20INSEAD',%20org:%20'INSEAD'%20%7D,",
+        "prevChunkIds": []
+      },
+      "305": {
+        "chunkId": "faa4a3",
+        "hash": "e9c8a199",
+        "encoded": "%7B%20year:%20'2010',%20title:%20'VP%20at%20Fortune%20500%20Company',%20org:%20'Microsoft'%20%7D,",
+        "prevChunkIds": []
+      },
+      "306": {
+        "chunkId": "faa4a3",
+        "hash": "df9dfc88",
+        "encoded": "%7B%20year:%20'2014',%20title:%20'ICF%20Coaching%20Certification'%20%7D,",
+        "prevChunkIds": []
+      },
+      "307": {
+        "chunkId": "faa4a3",
+        "hash": "3e38082a",
+        "encoded": "%7B%20year:%20'2015',%20title:%20'Founded%20Momentum%20Coaching'%20%7D,",
+        "prevChunkIds": []
+      },
+      "308": {
+        "chunkId": "faa4a3",
+        "hash": "15ab0819",
+        "encoded": "%7B%20year:%20'2022',%20title:%20'Published%20Bestselling%20Book'%20%7D,",
+        "prevChunkIds": []
+      },
+      "309": {
+        "chunkId": "faa4a3",
+        "hash": "4abc712d",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "310": {
+        "chunkId": "faa4a3",
+        "hash": "b9e19ea5",
+        "encoded": "testimonials:%20%5B",
+        "prevChunkIds": []
+      },
+      "311": {
+        "chunkId": "faa4a3",
+        "hash": "469eefb9",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "312": {
+        "chunkId": "faa4a3",
+        "hash": "cab95ff6",
+        "encoded": "quote:%20'Leila%20helped%20me%20transition%20from%20a%20stagnant%20corporate%20role%20to%20launching%20my%20own%20successful%20consultancy.%20Life-changing!',",
+        "prevChunkIds": []
+      },
+      "313": {
+        "chunkId": "faa4a3",
+        "hash": "bc86332c",
+        "encoded": "name:%20'Ahmed%20Al-Rashid',",
+        "prevChunkIds": []
+      },
+      "314": {
+        "chunkId": "faa4a3",
+        "hash": "46d6cd0e",
+        "encoded": "role:%20'Entrepreneur',",
+        "prevChunkIds": []
+      },
+      "315": {
+        "chunkId": "faa4a3",
+        "hash": "7ccde4d3",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "316": {
+        "chunkId": "faa4a3",
+        "hash": "a62ce475",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "317": {
+        "chunkId": "faa4a3",
+        "hash": "5e2ce8b6",
+        "encoded": "quote:%20'Her%20coaching%20gave%20me%20the%20clarity%20and%20confidence%20to%20negotiate%20a%2040%25%20salary%20increase%20and%20a%20promotion%20to%20C-suite.',",
+        "prevChunkIds": []
+      },
+      "318": {
+        "chunkId": "faa4a3",
+        "hash": "f94fd983",
+        "encoded": "name:%20'Maria%20Rodriguez',",
+        "prevChunkIds": []
+      },
+      "319": {
+        "chunkId": "faa4a3",
+        "hash": "849e4269",
+        "encoded": "role:%20'CFO,%20Tech%20Startup',",
+        "prevChunkIds": []
+      },
+      "320": {
+        "chunkId": "faa4a3",
+        "hash": "71475a87",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "321": {
+        "chunkId": "faa4a3",
+        "hash": "7185d60a",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "322": {
+        "chunkId": "faa4a3",
+        "hash": "03f31003",
+        "encoded": "quote:%20'Leila%5C's%20approach%20is%20both%20strategic%20and%20deeply%20personal.%20She%20helped%20me%20align%20my%20career%20with%20my%20values%20and%20purpose.',",
+        "prevChunkIds": []
+      },
+      "323": {
+        "chunkId": "faa4a3",
+        "hash": "ffc3d608",
+        "encoded": "name:%20'David%20Kim',",
+        "prevChunkIds": []
+      },
+      "324": {
+        "chunkId": "faa4a3",
+        "hash": "eb68df16",
+        "encoded": "role:%20'Director,%20Global%20Bank',",
+        "prevChunkIds": []
+      },
+      "325": {
+        "chunkId": "faa4a3",
+        "hash": "681e8b61",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "326": {
+        "chunkId": "faa4a3",
+        "hash": "9eb2caa9",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "327": {
+        "chunkId": "faa4a3",
+        "hash": "7f958636",
+        "encoded": "faqs:%20%5B",
+        "prevChunkIds": []
+      },
+      "328": {
+        "chunkId": "faa4a3",
+        "hash": "0aa12ada",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "329": {
+        "chunkId": "faa4a3",
+        "hash": "0fdcdcd6",
+        "encoded": "question:%20'Who%20is%20coaching%20right%20for?',",
+        "prevChunkIds": []
+      },
+      "330": {
+        "chunkId": "faa4a3",
+        "hash": "33a2db08",
+        "encoded": "answer:%20'Coaching%20is%20ideal%20for%20ambitious%20professionals%20ready%20to%20invest%20in%20their%20growth,%20whether%20you%5C're%20seeking%20promotion,%20changing%20careers,%20or%20improving%20leadership%20skills.',",
+        "prevChunkIds": []
+      },
+      "331": {
+        "chunkId": "faa4a3",
+        "hash": "354d7dbf",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "332": {
+        "chunkId": "faa4a3",
+        "hash": "505c5379",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "333": {
+        "chunkId": "faa4a3",
+        "hash": "b383cf27",
+        "encoded": "question:%20'How%20is%20coaching%20different%20from%20therapy?',",
+        "prevChunkIds": []
+      },
+      "334": {
+        "chunkId": "faa4a3",
+        "hash": "2dc38d64",
+        "encoded": "answer:%20'Coaching%20is%20future-focused%20and%20action-oriented,%20helping%20you%20achieve%20specific%20professional%20and%20personal%20goals,%20while%20therapy%20typically%20addresses%20past%20issues%20and%20mental%20health.',",
+        "prevChunkIds": []
+      },
+      "335": {
+        "chunkId": "faa4a3",
+        "hash": "c8cb6341",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "336": {
+        "chunkId": "faa4a3",
+        "hash": "d53c7174",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "337": {
+        "chunkId": "faa4a3",
+        "hash": "ea20b2e8",
+        "encoded": "question:%20'What%20results%20can%20I%20expect?',",
+        "prevChunkIds": []
+      },
+      "338": {
+        "chunkId": "faa4a3",
+        "hash": "f55f7e5b",
+        "encoded": "answer:%20'Clients%20typically%20report%20increased%20clarity,%20confidence,%20and%20career%20advancement.%2087%25%20of%20our%20clients%20achieve%20their%20primary%20goal%20within%206%20months.',",
+        "prevChunkIds": []
+      },
+      "339": {
+        "chunkId": "faa4a3",
+        "hash": "175da853",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "340": {
+        "chunkId": "faa4a3",
+        "hash": "64dff140",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "341": {
+        "chunkId": "faa4a3",
+        "hash": "a7a17f2d",
+        "encoded": "question:%20'Do%20you%20offer%20virtual%20coaching?',",
+        "prevChunkIds": []
+      },
+      "342": {
+        "chunkId": "faa4a3",
+        "hash": "9669247b",
+        "encoded": "answer:%20'Yes,%20we%20offer%20both%20in-person%20sessions%20in%20Dubai%20and%20virtual%20coaching%20worldwide%20via%20secure%20video%20platforms.',",
+        "prevChunkIds": []
+      },
+      "343": {
+        "chunkId": "faa4a3",
+        "hash": "4c5da27a",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "344": {
+        "chunkId": "faa4a3",
+        "hash": "0e36174a",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "345": {
+        "chunkId": "faa4a3",
+        "hash": "091621c9",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "346": {
+        "chunkId": "faa4a3",
+        "hash": "63f57631",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "348": {
+        "chunkId": "faa4a3",
+        "hash": "98de91a5",
+        "encoded": "export%20function%20getDemoPortfolio(id:%20string):%20DemoPortfolio%20%7C%20null%20%7B",
+        "prevChunkIds": []
+      },
+      "349": {
+        "chunkId": "faa4a3",
+        "hash": "31793a7b",
+        "encoded": "return%20demoPortfolios%5Bid%5D%20%7C%7C%20null;",
+        "prevChunkIds": []
+      },
+      "350": {
+        "chunkId": "faa4a3",
+        "hash": "db488d09",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "352": {
+        "chunkId": "faa4a3",
+        "hash": "f9bbcded",
+        "encoded": "export%20function%20getAllDemoPortfolios():%20DemoPortfolio%5B%5D%20%7B",
+        "prevChunkIds": []
+      },
+      "353": {
+        "chunkId": "faa4a3",
+        "hash": "710f864f",
+        "encoded": "return%20Object.values(demoPortfolios);",
+        "prevChunkIds": []
+      },
+      "354": {
+        "chunkId": "faa4a3",
+        "hash": "bb5dc0a7",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "filename": "theme-colors-wcag.css",
+  "path": "nhance\\src\\styles\\theme-colors-wcag.css",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "58c6105a": {
+      "value": "improve color readability and contrast in the nHänce theme system, ensuring all themes meet WCAG AA standards while maintaining the British-inspired aesthetic, ensuring all themes meet WCAG AA standards while maintaining the British-inspired aesthetic"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

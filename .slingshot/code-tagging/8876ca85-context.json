@@ -1,0 +1,15 @@
+{
+  "filename": "theme-selector.html",
+  "path": "theme-selector.html",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "6ace0939": {
+      "value": "I do NOT want to modify component logic.\n\nCreate a separate CSS-based theming system using CSS variables that can be applied globally via a root class (e.g., .theme-royal, .theme-forest, etc.).\n\nRequirements:\n\nDefine at least 5 unique themes inspired by classic British color palettes (royal, vintage, elegant tones).\nEach theme must include:\nprimary color\nsecondary color\nbackground color\nsurface/card color\ntext primary & text secondary\naccent color\nEnsure strong contrast and readability (WCAG-fri"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

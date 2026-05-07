@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Motion tokens */
+  --dur-fast: 120ms;
+  --dur-medium: 200ms;
+  --dur-slow: 360ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0.2, 1);
+  --ease-emphasized: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Shape */
+  --radius: 1rem;
+
+  /* GOOGLE-INSPIRED PALETTE (warmed for portfolio appeal) */
+  --brand-blue: oklch(0.62 0.21 257);    /* Google Blue #1A73E8 */
+  --brand-red: oklch(0.65 0.22 27);      /* Google Red #EA4335 */
+  --brand-yellow: oklch(0.78 0.16 80);   /* Google Yellow #F9AB00 */
+  --brand-green: oklch(0.68 0.18 150);   /* Google Green #34A853 */
+  --brand-purple: oklch(0.62 0.22 305);  /* Accent purple */
+  --brand-ink: oklch(0.22 0.02 270);     /* Deep ink */
+  --brand-cream: oklch(0.99 0.01 90);    /* Warm cream */
+
+  /* Surface colors */
+  --background: oklch(0.99 0.008 85);   /* warm cream */
+  --foreground: oklch(0.22 0.02 270);   /* deep ink */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.02 270);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.02 270);
+
+  /* Action colors */
+  --primary: var(--brand-blue);
+  --primary-foreground: oklch(0.99 0.005 240);
+  --secondary: oklch(0.96 0.015 80);
+  --secondary-foreground: oklch(0.28 0.04 270);
+  --accent: var(--brand-red);
+  --accent-foreground: oklch(1 0 0);
+  --destructive: var(--brand-red);
+  --destructive-foreground: oklch(1 0 0);
+
+  /* Supporting */
+  --muted: oklch(0.96 0.012 85);
+  --muted-foreground: oklch(0.5 0.02 270);
+  --border: oklch(0.92 0.012 85);
+  --input: oklch(0.92 0.012 85);
+  --ring: var(--brand-blue);
+
+  /* Aliases used widely in components */
+  --coral: var(--brand-red);
+  --mint: var(--brand-green);
+  --amber: var(--brand-yellow);
+  --violet: var(--brand-purple);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  --shadow-inner: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    outline-color: color-mix(in oklch, var(--ring), transparent 50%);
+  }
+  html {
+    font-family: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "ss01", "cv11";
+  }
+  h1, h2, h3, h4 {
+    letter-spacing: -0.03em;
+    @apply font-bold;
+  }
+  .font-display {
+    font-family: "Fraunces", "Playfair Display", "Cormorant Garamond", Georgia, serif;
+    font-feature-settings: "ss01";
+  }
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 1ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 1ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  /* Painterly mesh background using brand colors */
+  .bg-mesh {
+    background-image:
+      radial-gradient(at 8% 14%, oklch(0.85 0.16 257 / 0.35) 0px, transparent 55%),
+      radial-gradient(at 92% 8%, oklch(0.85 0.18 27 / 0.25) 0px, transparent 55%),
+      radial-gradient(at 80% 92%, oklch(0.86 0.16 150 / 0.25) 0px, transparent 55%),
+      radial-gradient(at 12% 88%, oklch(0.88 0.16 80 / 0.35) 0px, transparent 55%);
+  }
+
+  .bg-mesh-dark {
+    background-image:
+      radial-gradient(at 8% 14%, oklch(0.4 0.16 257 / 0.25) 0px, transparent 55%),
+      radial-gradient(at 92% 8%, oklch(0.4 0.18 27 / 0.15) 0px, transparent 55%),
+      radial-gradient(at 80% 92%, oklch(0.4 0.16 150 / 0.15) 0px, transparent 55%),
+      radial-gradient(at 12% 88%, oklch(0.4 0.16 80 / 0.25) 0px, transparent 55%);
+  }
+
+  /* Subtle dotted grid for editorial sections */
+  .bg-dotgrid {
+    background-image: radial-gradient(oklch(0.85 0.012 85) 1px, transparent 1px);
+    background-size: 18px 18px;
+    background-position: -1px -1px;
+  }
+
+  /* Brand gradient text */
+  .text-gradient-brand {
+    background: linear-gradient(
+      135deg,
+      oklch(0.62 0.21 257),
+      oklch(0.62 0.22 305) 45%,
+      oklch(0.65 0.22 27)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .text-gradient-warm {
+    background: linear-gradient(135deg, oklch(0.65 0.22 27), oklch(0.78 0.16 80));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Stat / micro labels */
+  .text-eyebrow {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-weight: 600;
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  .glass {
+    @apply bg-background/60 backdrop-blur-md border border-white/20 shadow-lg;
+  }
+
+  .hover-lift {
+    @apply transition-transform duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+
+  .card-premium {
+    @apply rounded-[2rem] border-2 border-border/50 bg-card p-8 shadow-sm transition-all hover:shadow-xl hover:border-primary/20;
+  }
+}

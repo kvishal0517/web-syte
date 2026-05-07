@@ -1,0 +1,1973 @@
+{
+  "nhance\\src\\lib\\i18n.ts": {
+    "filename": "i18n.ts",
+    "path": "nhance\\src\\lib\\i18n.ts",
+    "version": "1.2",
+    "contextFile": "aee5cd0f-context.json",
+    "chunks": {
+      "00d014": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720734,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "f9f2d716",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "00d014",
+        "hash": "da1fe99d",
+        "encoded": "//%20Region%20configuration",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "00d014",
+        "hash": "76a28a5f",
+        "encoded": "export%20interface%20Region%20%7B",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "00d014",
+        "hash": "68a51719",
+        "encoded": "code:%20string;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "00d014",
+        "hash": "f43fd5fd",
+        "encoded": "name:%20string;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "00d014",
+        "hash": "ed30edf1",
+        "encoded": "flag:%20string;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "00d014",
+        "hash": "104987bc",
+        "encoded": "currency:%20string;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "00d014",
+        "hash": "5e5cdd0a",
+        "encoded": "currencySymbol:%20string;",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "00d014",
+        "hash": "3dc1e718",
+        "encoded": "multiplier:%20number;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "00d014",
+        "hash": "ace6ffc0",
+        "encoded": "languages:%20string%5B%5D;",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "00d014",
+        "hash": "e338a6ac",
+        "encoded": "taxLabel:%20string;",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "00d014",
+        "hash": "1a2c9ef5",
+        "encoded": "phonePrefix:%20string;",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "00d014",
+        "hash": "e9a9f96c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "00d014",
+        "hash": "3d47c30b",
+        "encoded": "export%20const%20regions:%20Record%3Cstring,%20Region%3E%20=%20%7B",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "00d014",
+        "hash": "e9c90f54",
+        "encoded": "IN:%20%7B",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "00d014",
+        "hash": "d71f51ab",
+        "encoded": "code:%20'IN',",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "00d014",
+        "hash": "771f88c4",
+        "encoded": "name:%20'India',",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "00d014",
+        "hash": "5384173a",
+        "encoded": "flag:%20'%F0%9F%87%AE%F0%9F%87%B3',",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "00d014",
+        "hash": "9e540782",
+        "encoded": "currency:%20'INR',",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "00d014",
+        "hash": "efb6fc27",
+        "encoded": "currencySymbol:%20'%E2%82%B9',",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "00d014",
+        "hash": "29c1258b",
+        "encoded": "multiplier:%2080,",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "00d014",
+        "hash": "c3faaf2a",
+        "encoded": "languages:%20%5B'en',%20'hi'%5D,",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "00d014",
+        "hash": "0e3b94c2",
+        "encoded": "taxLabel:%20'incl.%20GST',",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "00d014",
+        "hash": "5cd6e4b4",
+        "encoded": "phonePrefix:%20'+91',",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "00d014",
+        "hash": "daa73354",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "00d014",
+        "hash": "25bee485",
+        "encoded": "US:%20%7B",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "00d014",
+        "hash": "7d8e17a7",
+        "encoded": "code:%20'US',",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "00d014",
+        "hash": "2fb54684",
+        "encoded": "name:%20'United%20States',",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "00d014",
+        "hash": "481ddecb",
+        "encoded": "flag:%20'%F0%9F%87%BA%F0%9F%87%B8',",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "00d014",
+        "hash": "1ade648d",
+        "encoded": "currency:%20'USD',",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "00d014",
+        "hash": "8d6e50b0",
+        "encoded": "currencySymbol:%20'$',",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "00d014",
+        "hash": "8075c843",
+        "encoded": "multiplier:%201,",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "00d014",
+        "hash": "7932be50",
+        "encoded": "languages:%20%5B'en',%20'es'%5D,",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "00d014",
+        "hash": "5e8a58aa",
+        "encoded": "taxLabel:%20'plus%20tax',",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "00d014",
+        "hash": "311514ac",
+        "encoded": "phonePrefix:%20'+1',",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "00d014",
+        "hash": "da1b69e9",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "00d014",
+        "hash": "d864e3f7",
+        "encoded": "GB:%20%7B",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "00d014",
+        "hash": "4435c35c",
+        "encoded": "code:%20'GB',",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "00d014",
+        "hash": "3073d482",
+        "encoded": "name:%20'United%20Kingdom',",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "00d014",
+        "hash": "ba5bedaf",
+        "encoded": "flag:%20'%F0%9F%87%AC%F0%9F%87%A7',",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "00d014",
+        "hash": "c41561eb",
+        "encoded": "currency:%20'GBP',",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "00d014",
+        "hash": "4aeda528",
+        "encoded": "currencySymbol:%20'%C2%A3',",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "00d014",
+        "hash": "b5f18f8b",
+        "encoded": "multiplier:%200.8,",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "00d014",
+        "hash": "df7501bd",
+        "encoded": "languages:%20%5B'en'%5D,",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "00d014",
+        "hash": "d6aad59a",
+        "encoded": "taxLabel:%20'incl.%20VAT',",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "00d014",
+        "hash": "aad0b86a",
+        "encoded": "phonePrefix:%20'+44',",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "00d014",
+        "hash": "59282b78",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "00d014",
+        "hash": "e8265741",
+        "encoded": "AE:%20%7B",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "00d014",
+        "hash": "60494b98",
+        "encoded": "code:%20'AE',",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "00d014",
+        "hash": "f11045f2",
+        "encoded": "name:%20'United%20Arab%20Emirates',",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "00d014",
+        "hash": "9f42bbac",
+        "encoded": "flag:%20'%F0%9F%87%A6%F0%9F%87%AA',",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "00d014",
+        "hash": "70c47687",
+        "encoded": "currency:%20'AED',",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "00d014",
+        "hash": "29270e90",
+        "encoded": "currencySymbol:%20'%D8%AF.%D8%A5',",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "00d014",
+        "hash": "d60c99f3",
+        "encoded": "multiplier:%203.7,",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "00d014",
+        "hash": "eb291658",
+        "encoded": "languages:%20%5B'en',%20'ar'%5D,",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "00d014",
+        "hash": "9a480748",
+        "encoded": "taxLabel:%20'incl.%20VAT',",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "00d014",
+        "hash": "fe5a8442",
+        "encoded": "phonePrefix:%20'+971',",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "00d014",
+        "hash": "a56419ed",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "00d014",
+        "hash": "4074c9b2",
+        "encoded": "SG:%20%7B",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "00d014",
+        "hash": "45778c6b",
+        "encoded": "code:%20'SG',",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "00d014",
+        "hash": "9ea1727c",
+        "encoded": "name:%20'Singapore',",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "00d014",
+        "hash": "302b086b",
+        "encoded": "flag:%20'%F0%9F%87%B8%F0%9F%87%AC',",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "00d014",
+        "hash": "f4e5c25c",
+        "encoded": "currency:%20'SGD',",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "00d014",
+        "hash": "e0de4e0a",
+        "encoded": "currencySymbol:%20'S$',",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "00d014",
+        "hash": "a267c41f",
+        "encoded": "multiplier:%201.35,",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "00d014",
+        "hash": "22aa3648",
+        "encoded": "languages:%20%5B'en'%5D,",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "00d014",
+        "hash": "a92532f0",
+        "encoded": "taxLabel:%20'incl.%20GST',",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "00d014",
+        "hash": "3342363d",
+        "encoded": "phonePrefix:%20'+65',",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "00d014",
+        "hash": "8dec3385",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "00d014",
+        "hash": "fa970d71",
+        "encoded": "DE:%20%7B",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "00d014",
+        "hash": "470fbe2f",
+        "encoded": "code:%20'DE',",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "00d014",
+        "hash": "f2aafd83",
+        "encoded": "name:%20'Germany',",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "00d014",
+        "hash": "98824f26",
+        "encoded": "flag:%20'%F0%9F%87%A9%F0%9F%87%AA',",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "00d014",
+        "hash": "b89cfd4c",
+        "encoded": "currency:%20'EUR',",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "00d014",
+        "hash": "7b96ddf4",
+        "encoded": "currencySymbol:%20'%E2%82%AC',",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "00d014",
+        "hash": "3ecd6a9f",
+        "encoded": "multiplier:%200.92,",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "00d014",
+        "hash": "44e686df",
+        "encoded": "languages:%20%5B'de',%20'en'%5D,",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "00d014",
+        "hash": "e4cc1d9f",
+        "encoded": "taxLabel:%20'inkl.%20MwSt.',",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "00d014",
+        "hash": "45fb149b",
+        "encoded": "phonePrefix:%20'+49',",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "00d014",
+        "hash": "5ddb2265",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "00d014",
+        "hash": "566fb0da",
+        "encoded": "FR:%20%7B",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "00d014",
+        "hash": "80442853",
+        "encoded": "code:%20'FR',",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "00d014",
+        "hash": "42cb4051",
+        "encoded": "name:%20'France',",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "00d014",
+        "hash": "c17eb2f0",
+        "encoded": "flag:%20'%F0%9F%87%AB%F0%9F%87%B7',",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "00d014",
+        "hash": "6ae1eb7c",
+        "encoded": "currency:%20'EUR',",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "00d014",
+        "hash": "e06651c8",
+        "encoded": "currencySymbol:%20'%E2%82%AC',",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "00d014",
+        "hash": "88bcb255",
+        "encoded": "multiplier:%200.92,",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "00d014",
+        "hash": "a0322820",
+        "encoded": "languages:%20%5B'fr',%20'en'%5D,",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "00d014",
+        "hash": "2b9051d9",
+        "encoded": "taxLabel:%20'TTC',",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "00d014",
+        "hash": "b8ce7cca",
+        "encoded": "phonePrefix:%20'+33',",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "00d014",
+        "hash": "b6a0a906",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "00d014",
+        "hash": "4b47b48c",
+        "encoded": "ES:%20%7B",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "00d014",
+        "hash": "05c8a13b",
+        "encoded": "code:%20'ES',",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "00d014",
+        "hash": "a66d8169",
+        "encoded": "name:%20'Spain',",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "00d014",
+        "hash": "a02e43d8",
+        "encoded": "flag:%20'%F0%9F%87%AA%F0%9F%87%B8',",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "00d014",
+        "hash": "9b83e600",
+        "encoded": "currency:%20'EUR',",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "00d014",
+        "hash": "8082f627",
+        "encoded": "currencySymbol:%20'%E2%82%AC',",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "00d014",
+        "hash": "c0d3779c",
+        "encoded": "multiplier:%200.92,",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "00d014",
+        "hash": "b9d43e31",
+        "encoded": "languages:%20%5B'es',%20'en'%5D,",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "00d014",
+        "hash": "571ab08e",
+        "encoded": "taxLabel:%20'IVA%20incluido',",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "00d014",
+        "hash": "ba513cf1",
+        "encoded": "phonePrefix:%20'+34',",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "00d014",
+        "hash": "976a72fd",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "00d014",
+        "hash": "5163a7d7",
+        "encoded": "JP:%20%7B",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "00d014",
+        "hash": "007bfe3c",
+        "encoded": "code:%20'JP',",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "00d014",
+        "hash": "08ba6a32",
+        "encoded": "name:%20'Japan',",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "00d014",
+        "hash": "36009ff7",
+        "encoded": "flag:%20'%F0%9F%87%AF%F0%9F%87%B5',",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "00d014",
+        "hash": "c25cafb9",
+        "encoded": "currency:%20'JPY',",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "00d014",
+        "hash": "b8a8d127",
+        "encoded": "currencySymbol:%20'%C2%A5',",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "00d014",
+        "hash": "8c9b5ead",
+        "encoded": "multiplier:%20150,",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "00d014",
+        "hash": "f5a10b5d",
+        "encoded": "languages:%20%5B'ja',%20'en'%5D,",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "00d014",
+        "hash": "0f949b77",
+        "encoded": "taxLabel:%20'%E7%A8%8E%E8%BE%BC',",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "00d014",
+        "hash": "3c39f579",
+        "encoded": "phonePrefix:%20'+81',",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "00d014",
+        "hash": "18d108ec",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "00d014",
+        "hash": "49a3e534",
+        "encoded": "BR:%20%7B",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "00d014",
+        "hash": "b3851f33",
+        "encoded": "code:%20'BR',",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "00d014",
+        "hash": "e3dd84ec",
+        "encoded": "name:%20'Brazil',",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "00d014",
+        "hash": "6fea3667",
+        "encoded": "flag:%20'%F0%9F%87%A7%F0%9F%87%B7',",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "00d014",
+        "hash": "f12e92d8",
+        "encoded": "currency:%20'BRL',",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "00d014",
+        "hash": "3e85acb0",
+        "encoded": "currencySymbol:%20'R$',",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "00d014",
+        "hash": "e6f560e7",
+        "encoded": "multiplier:%205.1,",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "00d014",
+        "hash": "64c56b54",
+        "encoded": "languages:%20%5B'pt',%20'en'%5D,",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "00d014",
+        "hash": "001c0b24",
+        "encoded": "taxLabel:%20'impostos%20inclu%C3%ADdos',",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "00d014",
+        "hash": "7c17342f",
+        "encoded": "phonePrefix:%20'+55',",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "00d014",
+        "hash": "7330c39c",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "00d014",
+        "hash": "ddc133c6",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "00d014",
+        "hash": "019bb948",
+        "encoded": "//%20Language%20configuration",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "00d014",
+        "hash": "1f9efd12",
+        "encoded": "export%20interface%20Language%20%7B",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "00d014",
+        "hash": "e98b9ce0",
+        "encoded": "code:%20string;",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "00d014",
+        "hash": "f4aae6c6",
+        "encoded": "name:%20string;",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "00d014",
+        "hash": "b2d9851c",
+        "encoded": "nativeName:%20string;",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "00d014",
+        "hash": "c1055582",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "00d014",
+        "hash": "505917c0",
+        "encoded": "export%20const%20languages:%20Record%3Cstring,%20Language%3E%20=%20%7B",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "00d014",
+        "hash": "552dd0c7",
+        "encoded": "en:%20%7B%20code:%20'en',%20name:%20'English',%20nativeName:%20'English'%20%7D,",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "00d014",
+        "hash": "6ef3f70c",
+        "encoded": "hi:%20%7B%20code:%20'hi',%20name:%20'Hindi',%20nativeName:%20'%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80'%20%7D,",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "00d014",
+        "hash": "272e624a",
+        "encoded": "es:%20%7B%20code:%20'es',%20name:%20'Spanish',%20nativeName:%20'Espa%C3%B1ol'%20%7D,",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "00d014",
+        "hash": "88470969",
+        "encoded": "fr:%20%7B%20code:%20'fr',%20name:%20'French',%20nativeName:%20'Fran%C3%A7ais'%20%7D,",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "00d014",
+        "hash": "c1304112",
+        "encoded": "de:%20%7B%20code:%20'de',%20name:%20'German',%20nativeName:%20'Deutsch'%20%7D,",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "00d014",
+        "hash": "9ff5f089",
+        "encoded": "ja:%20%7B%20code:%20'ja',%20name:%20'Japanese',%20nativeName:%20'%E6%97%A5%E6%9C%AC%E8%AA%9E'%20%7D,",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "00d014",
+        "hash": "d2f99a65",
+        "encoded": "pt:%20%7B%20code:%20'pt',%20name:%20'Portuguese',%20nativeName:%20'Portugu%C3%AAs'%20%7D,",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "00d014",
+        "hash": "1e102f6a",
+        "encoded": "ar:%20%7B%20code:%20'ar',%20name:%20'Arabic',%20nativeName:%20'%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9'%20%7D,",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "00d014",
+        "hash": "8ca94f89",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "00d014",
+        "hash": "de785072",
+        "encoded": "//%20Price%20formatting%20function",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "00d014",
+        "hash": "a63fb0f3",
+        "encoded": "export%20function%20formatPrice(usdAmount:%20number,%20regionCode:%20string):%20string%20%7B",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "00d014",
+        "hash": "bd0ff08a",
+        "encoded": "const%20region%20=%20regions%5BregionCode%5D;",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "00d014",
+        "hash": "f9104d83",
+        "encoded": "if%20(!region)%20%7B",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "00d014",
+        "hash": "9316ea7a",
+        "encoded": "throw%20new%20Error(%60Invalid%20region%20code:%20$%7BregionCode%7D%60);",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "00d014",
+        "hash": "44e12b83",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "00d014",
+        "hash": "b4a22236",
+        "encoded": "const%20localAmount%20=%20usdAmount%20*%20region.multiplier;",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "00d014",
+        "hash": "8c63a2c4",
+        "encoded": "//%20Round%20based%20on%20currency",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "00d014",
+        "hash": "8bd92eb1",
+        "encoded": "const%20roundedAmount%20=%20%5B'JPY',%20'INR'%5D.includes(region.currency)",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "00d014",
+        "hash": "5d4566ca",
+        "encoded": "?%20Math.round(localAmount%20/%2010)%20*%2010",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "00d014",
+        "hash": "ddc643d9",
+        "encoded": ":%20Math.round(localAmount);",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "00d014",
+        "hash": "00c42de0",
+        "encoded": "//%20Format%20with%20Intl.NumberFormat",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "00d014",
+        "hash": "0b4c4138",
+        "encoded": "const%20formatted%20=%20new%20Intl.NumberFormat(region.code,%20%7B",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "00d014",
+        "hash": "b59f51df",
+        "encoded": "style:%20'currency',",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "00d014",
+        "hash": "f9c792da",
+        "encoded": "currency:%20region.currency,",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "00d014",
+        "hash": "77561c03",
+        "encoded": "minimumFractionDigits:%200,",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "00d014",
+        "hash": "09655c3d",
+        "encoded": "maximumFractionDigits:%200,",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "00d014",
+        "hash": "7c9c7a25",
+        "encoded": "%7D).format(roundedAmount);",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "00d014",
+        "hash": "ee5ec2e6",
+        "encoded": "return%20formatted;",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "00d014",
+        "hash": "73b8c9b4",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "00d014",
+        "hash": "2c2aaeb6",
+        "encoded": "//%20Check%20if%20language%20is%20RTL",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "00d014",
+        "hash": "d7081194",
+        "encoded": "export%20function%20isRTL(languageCode:%20string):%20boolean%20%7B",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "00d014",
+        "hash": "710ce5d4",
+        "encoded": "return%20languageCode%20===%20'ar';",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "00d014",
+        "hash": "6577ae4e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "00d014",
+        "hash": "8145eedb",
+        "encoded": "//%20Dictionary%20type",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "00d014",
+        "hash": "3d725ef5",
+        "encoded": "export%20type%20Dictionary%20=%20Record%3Cstring,%20string%3E;",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "00d014",
+        "hash": "e28b7163",
+        "encoded": "//%20Translations",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "00d014",
+        "hash": "43105791",
+        "encoded": "export%20const%20translations:%20Record%3Cstring,%20Dictionary%3E%20=%20%7B",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "00d014",
+        "hash": "4071074b",
+        "encoded": "en:%20%7B",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "00d014",
+        "hash": "ce4f7052",
+        "encoded": "//%20Navigation",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "00d014",
+        "hash": "889d0f94",
+        "encoded": "'nav.home':%20'Home',",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "00d014",
+        "hash": "280d7268",
+        "encoded": "'nav.explore':%20'Explore',",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "00d014",
+        "hash": "09144aa3",
+        "encoded": "'nav.categories':%20'Categories',",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "00d014",
+        "hash": "48705ba2",
+        "encoded": "'nav.pricing':%20'Pricing',",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "00d014",
+        "hash": "2e41958f",
+        "encoded": "'nav.security':%20'Security',",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "00d014",
+        "hash": "57553be8",
+        "encoded": "'nav.dashboard':%20'Dashboard',",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "00d014",
+        "hash": "12bbed2c",
+        "encoded": "'nav.getStarted':%20'Get%20started',",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "00d014",
+        "hash": "6296ab35",
+        "encoded": "//%20Hero",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "00d014",
+        "hash": "67e290ba",
+        "encoded": "'hero.badge':%20'Trusted%20by%2010,000+%20professionals',",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "00d014",
+        "hash": "529d87c4",
+        "encoded": "'hero.headline':%20'Share%20your%20%7Bexpertise%7D%20and%20%7Bvision%7D%20with%20the%20world',",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "00d014",
+        "hash": "20cfefa5",
+        "encoded": "'hero.expertise':%20'expertise',",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "00d014",
+        "hash": "ac901bdf",
+        "encoded": "'hero.vision':%20'vision',",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "00d014",
+        "hash": "eb507974",
+        "encoded": "'hero.subhead':%20'Create%20a%20stunning%20portfolio%20that%20showcases%20your%20professional%20journey,%20connects%20with%20clients,%20and%20grows%20your%20business.',",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "00d014",
+        "hash": "ad532022",
+        "encoded": "'hero.cta.request':%20'Request%20my%20portfolio',",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "00d014",
+        "hash": "bc4549ec",
+        "encoded": "'hero.cta.explore':%20'Explore%20portfolios',",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "00d014",
+        "hash": "44f8e9ec",
+        "encoded": "'hero.trust.soc2':%20'SOC2%20Compliant',",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "00d014",
+        "hash": "f497355c",
+        "encoded": "'hero.trust.uptime':%20'99.99%25%20Uptime',",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "00d014",
+        "hash": "7146c315",
+        "encoded": "'hero.trust.analytics':%20'Real-time%20Analytics',",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "00d014",
+        "hash": "bde11529",
+        "encoded": "//%20Features",
+        "prevChunkIds": []
+      },
+      "202": {
+        "chunkId": "00d014",
+        "hash": "cdabd00a",
+        "encoded": "'features.security.title':%20'Bank-grade%20security',",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "00d014",
+        "hash": "3d7f292e",
+        "encoded": "'features.security.desc':%20'Your%20data%20is%20protected%20with%20enterprise-level%20encryption%20and%20security%20protocols.',",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "00d014",
+        "hash": "fb10e918",
+        "encoded": "'features.customizable.title':%20'Fully%20customizable',",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "00d014",
+        "hash": "4ce0516d",
+        "encoded": "'features.customizable.desc':%20'Tailor%20every%20aspect%20of%20your%20portfolio%20to%20match%20your%20unique%20brand%20and%20style.',",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "00d014",
+        "hash": "de5d0787",
+        "encoded": "'features.mobile.title':%20'Mobile-perfect',",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "00d014",
+        "hash": "95c527a3",
+        "encoded": "'features.mobile.desc':%20'Beautiful%20and%20responsive%20on%20every%20device,%20from%20phones%20to%20desktops.',",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "00d014",
+        "hash": "5a725e08",
+        "encoded": "'features.seo.title':%20'SEO%20optimized',",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "00d014",
+        "hash": "6ac2b46a",
+        "encoded": "'features.seo.desc':%20'Get%20discovered%20with%20built-in%20SEO%20tools%20and%20search%20engine%20optimization.',",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "00d014",
+        "hash": "76fd6a0d",
+        "encoded": "'features.bookings.title':%20'Smart%20bookings',",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "00d014",
+        "hash": "08597a3f",
+        "encoded": "'features.bookings.desc':%20'Let%20clients%20book%20appointments%20directly%20through%20your%20portfolio.',",
+        "prevChunkIds": []
+      },
+      "212": {
+        "chunkId": "00d014",
+        "hash": "ad6d9bae",
+        "encoded": "'features.analytics.title':%20'Detailed%20analytics',",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "00d014",
+        "hash": "1e54efe3",
+        "encoded": "'features.analytics.desc':%20'Track%20visitors,%20engagement,%20and%20conversions%20with%20comprehensive%20insights.',",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "00d014",
+        "hash": "565df9dc",
+        "encoded": "//%20Forms",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "00d014",
+        "hash": "4fcfa6ee",
+        "encoded": "'form.name':%20'Name',",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "00d014",
+        "hash": "e09070f0",
+        "encoded": "'form.email':%20'Email',",
+        "prevChunkIds": []
+      },
+      "218": {
+        "chunkId": "00d014",
+        "hash": "adfa997c",
+        "encoded": "'form.businessType':%20'Business%20type',",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "00d014",
+        "hash": "ef983454",
+        "encoded": "'form.subject':%20'Subject',",
+        "prevChunkIds": []
+      },
+      "220": {
+        "chunkId": "00d014",
+        "hash": "194b54ef",
+        "encoded": "'form.message':%20'Message',",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "00d014",
+        "hash": "2d545055",
+        "encoded": "'form.submit.request':%20'Request%20my%20portfolio',",
+        "prevChunkIds": []
+      },
+      "222": {
+        "chunkId": "00d014",
+        "hash": "4ee4f074",
+        "encoded": "'form.submit.inquiry':%20'Send%20inquiry',",
+        "prevChunkIds": []
+      },
+      "223": {
+        "chunkId": "00d014",
+        "hash": "fdd2da7c",
+        "encoded": "'form.sending':%20'Sending%E2%80%A6',",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "00d014",
+        "hash": "dc92e89d",
+        "encoded": "'form.success.title':%20'Inquiry%20received%20%E2%9C%A8',",
+        "prevChunkIds": []
+      },
+      "225": {
+        "chunkId": "00d014",
+        "hash": "62c4aa79",
+        "encoded": "'form.success.another':%20'Send%20another%20inquiry',",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "00d014",
+        "hash": "19a02cec",
+        "encoded": "'form.error':%20'Something%20went%20wrong.%20Please%20try%20again.',",
+        "prevChunkIds": []
+      },
+      "228": {
+        "chunkId": "00d014",
+        "hash": "ca9489cd",
+        "encoded": "//%20Pricing",
+        "prevChunkIds": []
+      },
+      "229": {
+        "chunkId": "00d014",
+        "hash": "ce2ce5a1",
+        "encoded": "'pricing.title':%20'Simple,%20transparent%20pricing',",
+        "prevChunkIds": []
+      },
+      "230": {
+        "chunkId": "00d014",
+        "hash": "602ec643",
+        "encoded": "'pricing.subtitle':%20'Choose%20the%20plan%20that%20fits%20your%20needs',",
+        "prevChunkIds": []
+      },
+      "231": {
+        "chunkId": "00d014",
+        "hash": "212e0fcd",
+        "encoded": "'pricing.currency.display':%20'Pricing%20shown%20for%20%7Bflag%7D%20%7Bcountry%7D%20%C2%B7%20%7Bcurrency%7D%20%C2%B7%20%7Btax%7D',",
+        "prevChunkIds": []
+      },
+      "232": {
+        "chunkId": "00d014",
+        "hash": "6455efe0",
+        "encoded": "'pricing.starter.name':%20'Starter',",
+        "prevChunkIds": []
+      },
+      "233": {
+        "chunkId": "00d014",
+        "hash": "33d02406",
+        "encoded": "'pricing.growth.name':%20'Growth',",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "00d014",
+        "hash": "a0010555",
+        "encoded": "'pricing.pro.name':%20'Pro',",
+        "prevChunkIds": []
+      },
+      "235": {
+        "chunkId": "00d014",
+        "hash": "7a5c0131",
+        "encoded": "'pricing.mostPopular':%20'Most%20popular',",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "00d014",
+        "hash": "cfeeb6f2",
+        "encoded": "'pricing.custom.title':%20'Need%20something%20custom?',",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "00d014",
+        "hash": "d76084b1",
+        "encoded": "'pricing.custom.cta':%20'Contact%20sales',",
+        "prevChunkIds": []
+      },
+      "238": {
+        "chunkId": "00d014",
+        "hash": "55027b28",
+        "encoded": "'pricing.feature.portfolio':%20'Professional%20portfolio',",
+        "prevChunkIds": []
+      },
+      "239": {
+        "chunkId": "00d014",
+        "hash": "7d9c339c",
+        "encoded": "'pricing.feature.customization':%20'Full%20customization',",
+        "prevChunkIds": []
+      },
+      "240": {
+        "chunkId": "00d014",
+        "hash": "0952697f",
+        "encoded": "'pricing.feature.analytics':%20'Basic%20analytics',",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "00d014",
+        "hash": "31ffc971",
+        "encoded": "'pricing.feature.seo':%20'SEO%20tools',",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "00d014",
+        "hash": "97b7184f",
+        "encoded": "'pricing.feature.support':%20'Email%20support',",
+        "prevChunkIds": []
+      },
+      "243": {
+        "chunkId": "00d014",
+        "hash": "f6b5c742",
+        "encoded": "'pricing.feature.booking':%20'Booking%20system',",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "00d014",
+        "hash": "180e3a95",
+        "encoded": "'pricing.feature.priority':%20'Priority%20support',",
+        "prevChunkIds": []
+      },
+      "245": {
+        "chunkId": "00d014",
+        "hash": "b5943d5f",
+        "encoded": "'pricing.feature.api':%20'API%20access',",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "00d014",
+        "hash": "222d2a04",
+        "encoded": "'pricing.feature.whitelabel':%20'White-label%20option',",
+        "prevChunkIds": []
+      },
+      "248": {
+        "chunkId": "00d014",
+        "hash": "675935ac",
+        "encoded": "//%20Security",
+        "prevChunkIds": []
+      },
+      "249": {
+        "chunkId": "00d014",
+        "hash": "5dd3f8fd",
+        "encoded": "'security.title':%20'Your%20security%20is%20our%20priority',",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "00d014",
+        "hash": "4f5a2dd9",
+        "encoded": "'security.subtitle':%20'Enterprise-grade%20protection%20for%20your%20peace%20of%20mind',",
+        "prevChunkIds": []
+      },
+      "251": {
+        "chunkId": "00d014",
+        "hash": "bed5e452",
+        "encoded": "'security.encryption':%20'End-to-end%20encryption',",
+        "prevChunkIds": []
+      },
+      "252": {
+        "chunkId": "00d014",
+        "hash": "d617f90b",
+        "encoded": "'security.compliance':%20'SOC2%20Type%20II%20certified',",
+        "prevChunkIds": []
+      },
+      "253": {
+        "chunkId": "00d014",
+        "hash": "48b0233d",
+        "encoded": "'security.backup':%20'Automated%20backups',",
+        "prevChunkIds": []
+      },
+      "254": {
+        "chunkId": "00d014",
+        "hash": "a27d984b",
+        "encoded": "'security.monitoring':%20'24/7%20monitoring',",
+        "prevChunkIds": []
+      },
+      "255": {
+        "chunkId": "00d014",
+        "hash": "83e9e10d",
+        "encoded": "'security.access':%20'Role-based%20access',",
+        "prevChunkIds": []
+      },
+      "256": {
+        "chunkId": "00d014",
+        "hash": "63d0139d",
+        "encoded": "'security.audit':%20'Regular%20security%20audits',",
+        "prevChunkIds": []
+      },
+      "257": {
+        "chunkId": "00d014",
+        "hash": "ed42586e",
+        "encoded": "'security.gdpr':%20'GDPR%20compliant',",
+        "prevChunkIds": []
+      },
+      "258": {
+        "chunkId": "00d014",
+        "hash": "304d0e6d",
+        "encoded": "'security.support':%20'Dedicated%20security%20team',",
+        "prevChunkIds": []
+      },
+      "259": {
+        "chunkId": "00d014",
+        "hash": "f9028e9d",
+        "encoded": "'security.promise.title':%20'Our%20promise',",
+        "prevChunkIds": []
+      },
+      "260": {
+        "chunkId": "00d014",
+        "hash": "f2a7b578",
+        "encoded": "'security.promise.desc':%20'We%20treat%20your%20data%20with%20the%20same%20care%20and%20security%20as%20we%20would%20our%20own.',",
+        "prevChunkIds": []
+      },
+      "262": {
+        "chunkId": "00d014",
+        "hash": "120055cb",
+        "encoded": "//%20Dashboard",
+        "prevChunkIds": []
+      },
+      "263": {
+        "chunkId": "00d014",
+        "hash": "e24c4339",
+        "encoded": "'dashboard.visitors':%20'Visitors%20this%20week',",
+        "prevChunkIds": []
+      },
+      "264": {
+        "chunkId": "00d014",
+        "hash": "eb53b2be",
+        "encoded": "'dashboard.leads':%20'Leads%20captured',",
+        "prevChunkIds": []
+      },
+      "265": {
+        "chunkId": "00d014",
+        "hash": "15f770f0",
+        "encoded": "'dashboard.inquiries':%20'New%20inquiries',",
+        "prevChunkIds": []
+      },
+      "266": {
+        "chunkId": "00d014",
+        "hash": "0b633109",
+        "encoded": "'dashboard.rating':%20'Avg%20rating',",
+        "prevChunkIds": []
+      },
+      "267": {
+        "chunkId": "00d014",
+        "hash": "e5f0a017",
+        "encoded": "'dashboard.chart.title':%20'Weekly%20visits',",
+        "prevChunkIds": []
+      },
+      "268": {
+        "chunkId": "00d014",
+        "hash": "62e52f4b",
+        "encoded": "'dashboard.inquiries.recent':%20'Recent%20inquiries',",
+        "prevChunkIds": []
+      },
+      "269": {
+        "chunkId": "00d014",
+        "hash": "feeabf9b",
+        "encoded": "'dashboard.portfolios.active':%20'Active%20portfolios',",
+        "prevChunkIds": []
+      },
+      "270": {
+        "chunkId": "00d014",
+        "hash": "dce24641",
+        "encoded": "'dashboard.status.new':%20'New',",
+        "prevChunkIds": []
+      },
+      "271": {
+        "chunkId": "00d014",
+        "hash": "f75f2bcb",
+        "encoded": "'dashboard.status.replied':%20'Replied',",
+        "prevChunkIds": []
+      },
+      "272": {
+        "chunkId": "00d014",
+        "hash": "910b8114",
+        "encoded": "'dashboard.status.closed':%20'Closed',",
+        "prevChunkIds": []
+      },
+      "273": {
+        "chunkId": "00d014",
+        "hash": "3efa6797",
+        "encoded": "'dashboard.status.active':%20'Active',",
+        "prevChunkIds": []
+      },
+      "274": {
+        "chunkId": "00d014",
+        "hash": "7bbd7b6f",
+        "encoded": "'dashboard.status.pending':%20'Pending',",
+        "prevChunkIds": []
+      },
+      "275": {
+        "chunkId": "00d014",
+        "hash": "2fd5a33b",
+        "encoded": "'dashboard.status.draft':%20'Draft',",
+        "prevChunkIds": []
+      },
+      "277": {
+        "chunkId": "00d014",
+        "hash": "54934444",
+        "encoded": "//%20Demo",
+        "prevChunkIds": []
+      },
+      "278": {
+        "chunkId": "00d014",
+        "hash": "db5d6c34",
+        "encoded": "'demo.showcase.title':%20'See%20what%20your%20nH%C3%A4nce%20portfolio%20could%20look%20like',",
+        "prevChunkIds": []
+      },
+      "279": {
+        "chunkId": "00d014",
+        "hash": "ae312d34",
+        "encoded": "'demo.showcase.subtitle':%20'Explore%20our%20demo%20portfolios%20to%20see%20the%20possibilities',",
+        "prevChunkIds": []
+      },
+      "280": {
+        "chunkId": "00d014",
+        "hash": "b7365c3b",
+        "encoded": "'demo.badge.live':%20'Live%20demo',",
+        "prevChunkIds": []
+      },
+      "282": {
+        "chunkId": "00d014",
+        "hash": "6c27abc5",
+        "encoded": "//%20Categories",
+        "prevChunkIds": []
+      },
+      "283": {
+        "chunkId": "00d014",
+        "hash": "ecf97eaa",
+        "encoded": "'categories.all':%20'All%20categories',",
+        "prevChunkIds": []
+      },
+      "284": {
+        "chunkId": "00d014",
+        "hash": "21bd0b2e",
+        "encoded": "'categories.count':%20'%7Bcount%7D%20portfolios',",
+        "prevChunkIds": []
+      },
+      "286": {
+        "chunkId": "00d014",
+        "hash": "33d97cd2",
+        "encoded": "//%20Explore",
+        "prevChunkIds": []
+      },
+      "287": {
+        "chunkId": "00d014",
+        "hash": "f8853fb2",
+        "encoded": "'explore.search':%20'Search%20portfolios%E2%80%A6',",
+        "prevChunkIds": []
+      },
+      "288": {
+        "chunkId": "00d014",
+        "hash": "48f7d335",
+        "encoded": "'explore.sort':%20'Sort%20by',",
+        "prevChunkIds": []
+      },
+      "289": {
+        "chunkId": "00d014",
+        "hash": "6c8a0e6d",
+        "encoded": "'explore.sort.featured':%20'Featured',",
+        "prevChunkIds": []
+      },
+      "290": {
+        "chunkId": "00d014",
+        "hash": "b3455d61",
+        "encoded": "'explore.sort.newest':%20'Newest',",
+        "prevChunkIds": []
+      },
+      "291": {
+        "chunkId": "00d014",
+        "hash": "b2c52308",
+        "encoded": "'explore.sort.rating':%20'Highest%20rated',",
+        "prevChunkIds": []
+      },
+      "292": {
+        "chunkId": "00d014",
+        "hash": "d75a83b6",
+        "encoded": "'explore.filter':%20'Filter',",
+        "prevChunkIds": []
+      },
+      "293": {
+        "chunkId": "00d014",
+        "hash": "a1534264",
+        "encoded": "'explore.results':%20'%7Bcount%7D%20results',",
+        "prevChunkIds": []
+      },
+      "295": {
+        "chunkId": "00d014",
+        "hash": "0ce9efde",
+        "encoded": "//%20Common",
+        "prevChunkIds": []
+      },
+      "296": {
+        "chunkId": "00d014",
+        "hash": "be98063f",
+        "encoded": "'common.loading':%20'Loading%E2%80%A6',",
+        "prevChunkIds": []
+      },
+      "297": {
+        "chunkId": "00d014",
+        "hash": "082bbb63",
+        "encoded": "'common.error':%20'Error',",
+        "prevChunkIds": []
+      },
+      "298": {
+        "chunkId": "00d014",
+        "hash": "c5a39c47",
+        "encoded": "'common.retry':%20'Try%20again',",
+        "prevChunkIds": []
+      },
+      "299": {
+        "chunkId": "00d014",
+        "hash": "3e9a0cde",
+        "encoded": "'common.back':%20'Back',",
+        "prevChunkIds": []
+      },
+      "300": {
+        "chunkId": "00d014",
+        "hash": "db773d11",
+        "encoded": "'common.next':%20'Next',",
+        "prevChunkIds": []
+      },
+      "301": {
+        "chunkId": "00d014",
+        "hash": "bf023d7e",
+        "encoded": "'common.continue':%20'Continue',",
+        "prevChunkIds": []
+      },
+      "302": {
+        "chunkId": "00d014",
+        "hash": "8639a0d6",
+        "encoded": "'common.cancel':%20'Cancel',",
+        "prevChunkIds": []
+      },
+      "303": {
+        "chunkId": "00d014",
+        "hash": "594893a2",
+        "encoded": "'common.save':%20'Save',",
+        "prevChunkIds": []
+      },
+      "304": {
+        "chunkId": "00d014",
+        "hash": "42fba0ae",
+        "encoded": "'common.delete':%20'Delete',",
+        "prevChunkIds": []
+      },
+      "305": {
+        "chunkId": "00d014",
+        "hash": "1121f205",
+        "encoded": "'common.edit':%20'Edit',",
+        "prevChunkIds": []
+      },
+      "306": {
+        "chunkId": "00d014",
+        "hash": "9575ffa8",
+        "encoded": "'common.view':%20'View',",
+        "prevChunkIds": []
+      },
+      "307": {
+        "chunkId": "00d014",
+        "hash": "67bc3333",
+        "encoded": "'common.share':%20'Share',",
+        "prevChunkIds": []
+      },
+      "308": {
+        "chunkId": "00d014",
+        "hash": "7cb0c355",
+        "encoded": "'common.download':%20'Download',",
+        "prevChunkIds": []
+      },
+      "309": {
+        "chunkId": "00d014",
+        "hash": "70f5008c",
+        "encoded": "'common.close':%20'Close',",
+        "prevChunkIds": []
+      },
+      "310": {
+        "chunkId": "00d014",
+        "hash": "832e5bcf",
+        "encoded": "'common.yes':%20'Yes',",
+        "prevChunkIds": []
+      },
+      "311": {
+        "chunkId": "00d014",
+        "hash": "c3312dcd",
+        "encoded": "'common.no':%20'No',",
+        "prevChunkIds": []
+      },
+      "313": {
+        "chunkId": "00d014",
+        "hash": "084730ba",
+        "encoded": "//%20Locale%20Picker",
+        "prevChunkIds": []
+      },
+      "314": {
+        "chunkId": "00d014",
+        "hash": "21678d40",
+        "encoded": "'locale.picker.title':%20'Welcome%20to%20nH%C3%A4nce',",
+        "prevChunkIds": []
+      },
+      "315": {
+        "chunkId": "00d014",
+        "hash": "8ee3019d",
+        "encoded": "'locale.picker.subtitle':%20'Select%20your%20region%20and%20language',",
+        "prevChunkIds": []
+      },
+      "316": {
+        "chunkId": "00d014",
+        "hash": "df6ac834",
+        "encoded": "'locale.picker.step1':%20'Choose%20your%20region',",
+        "prevChunkIds": []
+      },
+      "317": {
+        "chunkId": "00d014",
+        "hash": "1c9e21f8",
+        "encoded": "'locale.picker.step2':%20'Choose%20your%20language',",
+        "prevChunkIds": []
+      },
+      "318": {
+        "chunkId": "00d014",
+        "hash": "f4f1a989",
+        "encoded": "'locale.picker.recommended':%20'Recommended',",
+        "prevChunkIds": []
+      },
+      "319": {
+        "chunkId": "00d014",
+        "hash": "a32b962a",
+        "encoded": "'locale.picker.other':%20'Other%20languages',",
+        "prevChunkIds": []
+      },
+      "320": {
+        "chunkId": "00d014",
+        "hash": "db3277d3",
+        "encoded": "'locale.change':%20'Change%20region/language',",
+        "prevChunkIds": []
+      },
+      "321": {
+        "chunkId": "00d014",
+        "hash": "49e41422",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "323": {
+        "chunkId": "00d014",
+        "hash": "42526ab8",
+        "encoded": "//%20Add%20other%20language%20translations%20here",
+        "prevChunkIds": []
+      },
+      "324": {
+        "chunkId": "00d014",
+        "hash": "ebe5e132",
+        "encoded": "hi:%20%7B",
+        "prevChunkIds": []
+      },
+      "325": {
+        "chunkId": "00d014",
+        "hash": "b4501c1a",
+        "encoded": "'nav.home':%20'%E0%A4%B9%E0%A5%8B%E0%A4%AE',",
+        "prevChunkIds": []
+      },
+      "326": {
+        "chunkId": "00d014",
+        "hash": "a1c9142c",
+        "encoded": "'nav.explore':%20'%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%8B%E0%A4%B0',",
+        "prevChunkIds": []
+      },
+      "327": {
+        "chunkId": "00d014",
+        "hash": "89403460",
+        "encoded": "'nav.categories':%20'%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81',",
+        "prevChunkIds": []
+      },
+      "328": {
+        "chunkId": "00d014",
+        "hash": "c80b0c04",
+        "encoded": "'nav.pricing':%20'%E0%A4%AE%E0%A5%82%E0%A4%B2%E0%A5%8D%E0%A4%AF',",
+        "prevChunkIds": []
+      },
+      "329": {
+        "chunkId": "00d014",
+        "hash": "4bbfdb51",
+        "encoded": "'nav.security':%20'%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE',",
+        "prevChunkIds": []
+      },
+      "330": {
+        "chunkId": "00d014",
+        "hash": "16b033ed",
+        "encoded": "'nav.dashboard':%20'%E0%A4%A1%E0%A5%88%E0%A4%B6%E0%A4%AC%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%A1',",
+        "prevChunkIds": []
+      },
+      "331": {
+        "chunkId": "00d014",
+        "hash": "07455f83",
+        "encoded": "'nav.getStarted':%20'%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%82%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82',",
+        "prevChunkIds": []
+      },
+      "332": {
+        "chunkId": "00d014",
+        "hash": "8e28e91b",
+        "encoded": "//%20...%20add%20all%20other%20keys",
+        "prevChunkIds": []
+      },
+      "333": {
+        "chunkId": "00d014",
+        "hash": "d5d7d6d6",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "335": {
+        "chunkId": "00d014",
+        "hash": "c0b76ed7",
+        "encoded": "//%20Placeholder%20for%20other%20languages%20-%20in%20production,%20these%20would%20be%20complete",
+        "prevChunkIds": []
+      },
+      "336": {
+        "chunkId": "00d014",
+        "hash": "4ac9458c",
+        "encoded": "es:%20%7B%7D,",
+        "prevChunkIds": []
+      },
+      "337": {
+        "chunkId": "00d014",
+        "hash": "ad94b7ed",
+        "encoded": "fr:%20%7B%7D,",
+        "prevChunkIds": []
+      },
+      "338": {
+        "chunkId": "00d014",
+        "hash": "946cae45",
+        "encoded": "de:%20%7B%7D,",
+        "prevChunkIds": []
+      },
+      "339": {
+        "chunkId": "00d014",
+        "hash": "f52f4247",
+        "encoded": "ja:%20%7B%7D,",
+        "prevChunkIds": []
+      },
+      "340": {
+        "chunkId": "00d014",
+        "hash": "ad91f775",
+        "encoded": "pt:%20%7B%7D,",
+        "prevChunkIds": []
+      },
+      "341": {
+        "chunkId": "00d014",
+        "hash": "acba1fa7",
+        "encoded": "ar:%20%7B%7D,",
+        "prevChunkIds": []
+      },
+      "342": {
+        "chunkId": "00d014",
+        "hash": "d5e00c30",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "344": {
+        "chunkId": "00d014",
+        "hash": "51cdf145",
+        "encoded": "//%20Get%20translation%20with%20fallback%20to%20English",
+        "prevChunkIds": []
+      },
+      "345": {
+        "chunkId": "00d014",
+        "hash": "9631550f",
+        "encoded": "export%20function%20getTranslation(key:%20string,%20languageCode:%20string):%20string%20%7B",
+        "prevChunkIds": []
+      },
+      "346": {
+        "chunkId": "00d014",
+        "hash": "49666bcb",
+        "encoded": "const%20dictionary%20=%20translations%5BlanguageCode%5D%20%7C%7C%20translations.en;",
+        "prevChunkIds": []
+      },
+      "347": {
+        "chunkId": "00d014",
+        "hash": "51a69839",
+        "encoded": "return%20dictionary%5Bkey%5D%20%7C%7C%20translations.en%5Bkey%5D%20%7C%7C%20key;",
+        "prevChunkIds": []
+      },
+      "348": {
+        "chunkId": "00d014",
+        "hash": "20cd5d84",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

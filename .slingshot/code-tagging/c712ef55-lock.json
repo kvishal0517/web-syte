@@ -1,0 +1,305 @@
+{
+  "nhance\\src\\hooks\\useTheme.ts": {
+    "filename": "useTheme.ts",
+    "path": "nhance\\src\\hooks\\useTheme.ts",
+    "version": "1.2",
+    "contextFile": "c712ef55-context.json",
+    "chunks": {
+      "cc43ed": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777741451,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "a1f6b684"
+        },
+        "hash": "ef3aaf16",
+        "messageId": "system_ee957b10-4639-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "cc43ed",
+        "hash": "0342033d",
+        "encoded": "import%20%7B%20useState,%20useEffect%20%7D%20from%20'react';",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "cc43ed",
+        "hash": "5ebb3551",
+        "encoded": "export%20interface%20Theme%20%7B",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "cc43ed",
+        "hash": "2216ed5d",
+        "encoded": "id:%20string;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "cc43ed",
+        "hash": "6782839a",
+        "encoded": "name:%20string;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "cc43ed",
+        "hash": "49ea55d3",
+        "encoded": "description:%20string;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "cc43ed",
+        "hash": "03469704",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "cc43ed",
+        "hash": "b0a2ee88",
+        "encoded": "const%20THEME_STORAGE_KEY%20=%20'nhance.theme';",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "cc43ed",
+        "hash": "1df204f1",
+        "encoded": "export%20function%20useTheme()%20%7B",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "cc43ed",
+        "hash": "9be6869a",
+        "encoded": "const%20%5BcurrentTheme,%20setCurrentTheme%5D%20=%20useState%3Cstring%3E(()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "cc43ed",
+        "hash": "d19a7de1",
+        "encoded": "if%20(typeof%20window%20!==%20'undefined')%20%7B",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "cc43ed",
+        "hash": "32a29e84",
+        "encoded": "return%20localStorage.getItem(THEME_STORAGE_KEY)%20%7C%7C%20'default';",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "cc43ed",
+        "hash": "66d45cc1",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "cc43ed",
+        "hash": "23d9018f",
+        "encoded": "return%20'default';",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "cc43ed",
+        "hash": "99e8e451",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "cc43ed",
+        "hash": "e03e3126",
+        "encoded": "//%20Apply%20theme%20class%20to%20body",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "cc43ed",
+        "hash": "6d0b7e0a",
+        "encoded": "const%20applyTheme%20=%20(themeId:%20string)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "cc43ed",
+        "hash": "9f68c36f",
+        "encoded": "//%20List%20of%20all%20possible%20theme%20classes",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "cc43ed",
+        "hash": "e548361f",
+        "encoded": "const%20themeClasses%20=%20%5B",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "cc43ed",
+        "hash": "87017cf2",
+        "encoded": "'theme-royal',",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "cc43ed",
+        "hash": "819b2598",
+        "encoded": "'theme-london-fog',",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "cc43ed",
+        "hash": "f134415f",
+        "encoded": "'theme-highlands',",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "cc43ed",
+        "hash": "ad7f6328",
+        "encoded": "'theme-garden',",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "cc43ed",
+        "hash": "37b6b873",
+        "encoded": "'theme-countryside'",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "cc43ed",
+        "hash": "edd1441b",
+        "encoded": "%5D;",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "cc43ed",
+        "hash": "fb806fbc",
+        "encoded": "//%20Remove%20all%20theme%20classes",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "cc43ed",
+        "hash": "116d824c",
+        "encoded": "document.body.classList.remove(...themeClasses);",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "cc43ed",
+        "hash": "b9dbbaba",
+        "encoded": "//%20Apply%20new%20theme%20class%20if%20not%20default",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "cc43ed",
+        "hash": "717bfba8",
+        "encoded": "if%20(themeId%20!==%20'default')%20%7B",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "cc43ed",
+        "hash": "cd43b3d4",
+        "encoded": "document.body.classList.add(%60theme-$%7BthemeId%7D%60);",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "cc43ed",
+        "hash": "dfad4947",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "cc43ed",
+        "hash": "e703810d",
+        "encoded": "//%20Save%20to%20localStorage",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "cc43ed",
+        "hash": "53740e37",
+        "encoded": "localStorage.setItem(THEME_STORAGE_KEY,%20themeId);",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "cc43ed",
+        "hash": "f00cafa1",
+        "encoded": "setCurrentTheme(themeId);",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "cc43ed",
+        "hash": "c14374bb",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "cc43ed",
+        "hash": "92b1f3c6",
+        "encoded": "//%20Apply%20saved%20theme%20on%20mount",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "cc43ed",
+        "hash": "786fbe99",
+        "encoded": "useEffect(()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "cc43ed",
+        "hash": "6a3c66ef",
+        "encoded": "const%20savedTheme%20=%20localStorage.getItem(THEME_STORAGE_KEY)%20%7C%7C%20'default';",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "cc43ed",
+        "hash": "8734b2dd",
+        "encoded": "if%20(savedTheme%20!==%20'default')%20%7B",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "cc43ed",
+        "hash": "3a8c298d",
+        "encoded": "document.body.classList.add(%60theme-$%7BsavedTheme%7D%60);",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "cc43ed",
+        "hash": "57c5213d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "cc43ed",
+        "hash": "398babb9",
+        "encoded": "%7D,%20%5B%5D);",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "cc43ed",
+        "hash": "d4fe5a9f",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "cc43ed",
+        "hash": "c840086c",
+        "encoded": "currentTheme,",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "cc43ed",
+        "hash": "bb38c8f9",
+        "encoded": "setTheme:%20applyTheme",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "cc43ed",
+        "hash": "4b3011e5",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "cc43ed",
+        "hash": "5c9d24d4",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

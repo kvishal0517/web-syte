@@ -1,0 +1,71 @@
+{
+  "nhance\\tsconfig.test.json": {
+    "filename": "tsconfig.test.json",
+    "path": "nhance\\tsconfig.test.json",
+    "version": "1.2",
+    "contextFile": "d2eb01aa-context.json",
+    "chunks": {
+      "df9d19": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777898993,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "cf29c4c8"
+        },
+        "hash": "ed90984e",
+        "messageId": "system_8c30f170-47b0-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "df9d19",
+        "hash": "47009686",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "df9d19",
+        "hash": "747b120c",
+        "encoded": "%22extends%22:%20%22./tsconfig.json%22,",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "df9d19",
+        "hash": "ec41990c",
+        "encoded": "%22compilerOptions%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "df9d19",
+        "hash": "9e52a12d",
+        "encoded": "%22types%22:%20%5B%22vitest/globals%22%5D",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "df9d19",
+        "hash": "de3b39de",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "df9d19",
+        "hash": "7a3d022e",
+        "encoded": "%22include%22:%20%5B%22src/**/*.test.ts%22,%20%22src/**/*.test.tsx%22,%20%22src/test/setup.ts%22%5D",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "df9d19",
+        "hash": "03469704",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

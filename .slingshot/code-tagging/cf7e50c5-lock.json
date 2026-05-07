@@ -1,0 +1,617 @@
+{
+  "nhance\\src\\api\\services\\categoryService.ts": {
+    "filename": "categoryService.ts",
+    "path": "nhance\\src\\api\\services\\categoryService.ts",
+    "version": "1.2",
+    "contextFile": "cf7e50c5-context.json",
+    "chunks": {
+      "1d4949": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720736,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "778e7b7a",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "1d4949",
+        "hash": "def81350",
+        "encoded": "import%20%7B%20Category,%20ServiceResponse%20%7D%20from%20'../models/types';",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "1d4949",
+        "hash": "dcc44b5f",
+        "encoded": "//%20Mock%20data",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "1d4949",
+        "hash": "21411fa7",
+        "encoded": "const%20categories:%20Category%5B%5D%20=%20%5B",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "1d4949",
+        "hash": "19c0acd5",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "1d4949",
+        "hash": "bc375f0a",
+        "encoded": "id:%20'cat-food',",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "1d4949",
+        "hash": "b2f2dfcf",
+        "encoded": "name:%20'Food%20&%20Culinary',",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "1d4949",
+        "hash": "fb4ecafb",
+        "encoded": "description:%20'Chefs,%20restaurants,%20and%20culinary%20professionals',",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "1d4949",
+        "hash": "d7b8a630",
+        "encoded": "icon:%20'Utensils',",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "1d4949",
+        "hash": "71ddf751",
+        "encoded": "color:%20'#FF6B6B',",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "1d4949",
+        "hash": "edd993f3",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "1d4949",
+        "hash": "6aee126d",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "1d4949",
+        "hash": "45c8cf1f",
+        "encoded": "id:%20'cat-academic',",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "1d4949",
+        "hash": "e9803a7a",
+        "encoded": "name:%20'Academic%20&%20Education',",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "1d4949",
+        "hash": "1579d6fe",
+        "encoded": "description:%20'Teachers,%20tutors,%20and%20educational%20institutions',",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "1d4949",
+        "hash": "39c51b82",
+        "encoded": "icon:%20'GraduationCap',",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "1d4949",
+        "hash": "9161a6ef",
+        "encoded": "color:%20'#4ECDC4',",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "1d4949",
+        "hash": "220c9b6d",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "1d4949",
+        "hash": "c9d2c854",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "1d4949",
+        "hash": "ab497162",
+        "encoded": "id:%20'cat-legal',",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "1d4949",
+        "hash": "bb046738",
+        "encoded": "name:%20'Legal%20Services',",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "1d4949",
+        "hash": "afba7d6d",
+        "encoded": "description:%20'Lawyers,%20advocates,%20and%20legal%20consultants',",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "1d4949",
+        "hash": "42e28e27",
+        "encoded": "icon:%20'Scale',",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "1d4949",
+        "hash": "9d2b9c83",
+        "encoded": "color:%20'#2D3748',",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "1d4949",
+        "hash": "daa73354",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "1d4949",
+        "hash": "771f2e9b",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "1d4949",
+        "hash": "be89c23d",
+        "encoded": "id:%20'cat-medical',",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "1d4949",
+        "hash": "bc4111db",
+        "encoded": "name:%20'Medical%20&%20Healthcare',",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "1d4949",
+        "hash": "158c95f8",
+        "encoded": "description:%20'Doctors,%20clinics,%20and%20healthcare%20providers',",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "1d4949",
+        "hash": "5fec699d",
+        "encoded": "icon:%20'Heart',",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "1d4949",
+        "hash": "705052c2",
+        "encoded": "color:%20'#10B981',",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "1d4949",
+        "hash": "2f2e8934",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "1d4949",
+        "hash": "4ad748de",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "1d4949",
+        "hash": "d573c8fd",
+        "encoded": "id:%20'cat-engineering',",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "1d4949",
+        "hash": "ccffb001",
+        "encoded": "name:%20'Engineering',",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "1d4949",
+        "hash": "56d31fc2",
+        "encoded": "description:%20'Engineers%20and%20technical%20consultants',",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "1d4949",
+        "hash": "dc807a6e",
+        "encoded": "icon:%20'Wrench',",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "1d4949",
+        "hash": "c0265b59",
+        "encoded": "color:%20'#F59E0B',",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "1d4949",
+        "hash": "ca75e77a",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "1d4949",
+        "hash": "9539d4ca",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "1d4949",
+        "hash": "e4c55d7d",
+        "encoded": "id:%20'cat-coaching',",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "1d4949",
+        "hash": "f473c32a",
+        "encoded": "name:%20'Coaching%20&%20Consulting',",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "1d4949",
+        "hash": "d9ed4fbb",
+        "encoded": "description:%20'Life%20coaches,%20business%20consultants,%20and%20mentors',",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "1d4949",
+        "hash": "4613d835",
+        "encoded": "icon:%20'Users',",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "1d4949",
+        "hash": "cf328734",
+        "encoded": "color:%20'#8B5CF6',",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "1d4949",
+        "hash": "0f7a0d79",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "1d4949",
+        "hash": "dce7bfad",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "1d4949",
+        "hash": "02e0496c",
+        "encoded": "id:%20'cat-creative',",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "1d4949",
+        "hash": "27caf320",
+        "encoded": "name:%20'Creative%20&%20Design',",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "1d4949",
+        "hash": "3bb87acb",
+        "encoded": "description:%20'Artists,%20designers,%20and%20creative%20professionals',",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "1d4949",
+        "hash": "cc6d3a89",
+        "encoded": "icon:%20'Palette',",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "1d4949",
+        "hash": "83bab988",
+        "encoded": "color:%20'#EC4899',",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "1d4949",
+        "hash": "cfafa4e3",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "1d4949",
+        "hash": "e02efd17",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "1d4949",
+        "hash": "985dcdab",
+        "encoded": "id:%20'cat-wellness',",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "1d4949",
+        "hash": "3c485446",
+        "encoded": "name:%20'Wellness%20&%20Fitness',",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "1d4949",
+        "hash": "7f438a27",
+        "encoded": "description:%20'Yoga%20instructors,%20personal%20trainers,%20and%20wellness%20coaches',",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "1d4949",
+        "hash": "5adb9ad3",
+        "encoded": "icon:%20'Activity',",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "1d4949",
+        "hash": "262d85a6",
+        "encoded": "color:%20'#06B6D4',",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "1d4949",
+        "hash": "f8847b9a",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "1d4949",
+        "hash": "112fbe68",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "1d4949",
+        "hash": "98e9718c",
+        "encoded": "id:%20'cat-tech',",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "1d4949",
+        "hash": "fb8a53d5",
+        "encoded": "name:%20'Technology',",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "1d4949",
+        "hash": "01c28e19",
+        "encoded": "description:%20'Software%20developers,%20IT%20consultants,%20and%20tech%20professionals',",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "1d4949",
+        "hash": "abfb2464",
+        "encoded": "icon:%20'Code',",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "1d4949",
+        "hash": "33349db0",
+        "encoded": "color:%20'#3B82F6',",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "1d4949",
+        "hash": "7b88621a",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "1d4949",
+        "hash": "9b51db6a",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "1d4949",
+        "hash": "d2509b98",
+        "encoded": "id:%20'cat-finance',",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "1d4949",
+        "hash": "05440d20",
+        "encoded": "name:%20'Finance%20&%20Accounting',",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "1d4949",
+        "hash": "5bbfa8a4",
+        "encoded": "description:%20'Financial%20advisors,%20accountants,%20and%20investment%20consultants',",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "1d4949",
+        "hash": "ff41fcc9",
+        "encoded": "icon:%20'TrendingUp',",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "1d4949",
+        "hash": "353bcc04",
+        "encoded": "color:%20'#059669',",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "1d4949",
+        "hash": "d1ed9091",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "1d4949",
+        "hash": "8b2e335a",
+        "encoded": "%5D;",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "1d4949",
+        "hash": "a3566d10",
+        "encoded": "export%20const%20categoryService%20=%20%7B",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "1d4949",
+        "hash": "e79726a7",
+        "encoded": "async%20getAll():%20Promise%3CServiceResponse%3CCategory%5B%5D%3E%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "1d4949",
+        "hash": "4603e107",
+        "encoded": "//%20Simulate%20API%20delay",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "1d4949",
+        "hash": "17dbabfb",
+        "encoded": "await%20new%20Promise(resolve%20=%3E%20setTimeout(resolve,%20300));",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "1d4949",
+        "hash": "1dff927d",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "1d4949",
+        "hash": "fd133538",
+        "encoded": "success:%20true,",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "1d4949",
+        "hash": "c78b3198",
+        "encoded": "data:%20categories,",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "1d4949",
+        "hash": "74fcb7ab",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "1d4949",
+        "hash": "f5451944",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "1d4949",
+        "hash": "8ba17d53",
+        "encoded": "async%20getById(id:%20string):%20Promise%3CServiceResponse%3CCategory%3E%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "1d4949",
+        "hash": "521afa51",
+        "encoded": "await%20new%20Promise(resolve%20=%3E%20setTimeout(resolve,%20200));",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "1d4949",
+        "hash": "d5a66d86",
+        "encoded": "const%20category%20=%20categories.find(c%20=%3E%20c.id%20===%20id);",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "1d4949",
+        "hash": "81e8e4d8",
+        "encoded": "if%20(!category)%20%7B",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "1d4949",
+        "hash": "69e70b24",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "1d4949",
+        "hash": "8448fd47",
+        "encoded": "success:%20false,",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "1d4949",
+        "hash": "c847d3fc",
+        "encoded": "error:%20'Category%20not%20found',",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "1d4949",
+        "hash": "26c65e40",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "1d4949",
+        "hash": "4cb4c387",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "1d4949",
+        "hash": "cde4283f",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "1d4949",
+        "hash": "d733ee6b",
+        "encoded": "success:%20true,",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "1d4949",
+        "hash": "2e7011ba",
+        "encoded": "data:%20category,",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "1d4949",
+        "hash": "891eea05",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "1d4949",
+        "hash": "976a72fd",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "1d4949",
+        "hash": "345d244f",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

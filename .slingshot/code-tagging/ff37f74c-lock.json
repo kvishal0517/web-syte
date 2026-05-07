@@ -1,0 +1,1362 @@
+{
+  "nhance\\src\\pages\\Security.tsx": {
+    "filename": "Security.tsx",
+    "path": "nhance\\src\\pages\\Security.tsx",
+    "version": "1.2",
+    "contextFile": "ff37f74c-context.json",
+    "chunks": {
+      "acf81b": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720743,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "9aab9600",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "7753b0": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720743,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "710a2a85",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "b637b5": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720743,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "7cd85849",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "8edda1": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720743,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "d237d253",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "d86efa": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720743,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "e0876129",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "2a6423": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720743,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "263582be",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "2a6423",
+        "hash": "98ac06df",
+        "encoded": "import%20React%20from%20'react';",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "2a6423",
+        "hash": "a94d23ab",
+        "encoded": "import%20%7B%20useLocale%20%7D%20from%20'@/lib/locale-context';",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "2a6423",
+        "hash": "d308901e",
+        "encoded": "import%20%7B%20Card%20%7D%20from%20'@/components/ui/card';",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "2a6423",
+        "hash": "115635d1",
+        "encoded": "import%20%7B%20Badge%20%7D%20from%20'@/components/ui/badge';",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "2a6423",
+        "hash": "597aa234",
+        "encoded": "import%20%7B%20cn%20%7D%20from%20'@/lib/utils';",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "2a6423",
+        "hash": "9e009312",
+        "encoded": "import%20*%20as%20Icons%20from%20'lucide-react';",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "2a6423",
+        "hash": "8e0d6d52",
+        "encoded": "interface%20SecurityPillar%20%7B",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "2a6423",
+        "hash": "36faafc5",
+        "encoded": "icon:%20keyof%20typeof%20Icons;",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "2a6423",
+        "hash": "2bab9707",
+        "encoded": "titleKey:%20string;",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "2a6423",
+        "hash": "cb633f90",
+        "encoded": "description:%20string;",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "2a6423",
+        "hash": "0eda0211",
+        "encoded": "color:%20string;",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "2a6423",
+        "hash": "6a3f2143",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "2a6423",
+        "hash": "85526082",
+        "encoded": "const%20securityPillars:%20SecurityPillar%5B%5D%20=%20%5B",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "2a6423",
+        "hash": "542f901a",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "2a6423",
+        "hash": "30028b6c",
+        "encoded": "icon:%20'Lock',",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "2a6423",
+        "hash": "0c29be99",
+        "encoded": "titleKey:%20'security.encryption',",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "2a6423",
+        "hash": "cbb10343",
+        "encoded": "description:%20'All%20data%20is%20encrypted%20at%20rest%20and%20in%20transit%20using%20industry-standard%20AES-256%20encryption.',",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "2a6423",
+        "hash": "9f82a50a",
+        "encoded": "color:%20'text-primary',",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "2a6423",
+        "hash": "7ce81970",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "2a6423",
+        "hash": "52ce85a9",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "2a6423",
+        "hash": "84619494",
+        "encoded": "icon:%20'Shield',",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "2a6423",
+        "hash": "f2a528ad",
+        "encoded": "titleKey:%20'security.compliance',",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "2a6423",
+        "hash": "60b070da",
+        "encoded": "description:%20'We%20maintain%20SOC2%20Type%20II%20certification%20and%20undergo%20regular%20third-party%20security%20audits.',",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "2a6423",
+        "hash": "face7081",
+        "encoded": "color:%20'text-violet',",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "2a6423",
+        "hash": "0b87a378",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "2a6423",
+        "hash": "c3d55038",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "2a6423",
+        "hash": "f66cf08e",
+        "encoded": "icon:%20'Database',",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "2a6423",
+        "hash": "77916f04",
+        "encoded": "titleKey:%20'security.backup',",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "2a6423",
+        "hash": "e1ed9c58",
+        "encoded": "description:%20'Your%20data%20is%20automatically%20backed%20up%20every%20hour%20with%20point-in-time%20recovery%20available.',",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "2a6423",
+        "hash": "a4854bc6",
+        "encoded": "color:%20'text-mint',",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "2a6423",
+        "hash": "82e603d7",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "2a6423",
+        "hash": "92ca250b",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "2a6423",
+        "hash": "9e59a476",
+        "encoded": "icon:%20'Activity',",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "2a6423",
+        "hash": "2e6578d7",
+        "encoded": "titleKey:%20'security.monitoring',",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "2a6423",
+        "hash": "68ea3d05",
+        "encoded": "description:%20'Our%20security%20team%20monitors%20for%20threats%20around%20the%20clock%20to%20keep%20your%20data%20safe.',",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "2a6423",
+        "hash": "f54676f3",
+        "encoded": "color:%20'text-coral',",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "2a6423",
+        "hash": "ca75e77a",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "2a6423",
+        "hash": "9539d4ca",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "2a6423",
+        "hash": "f1c11963",
+        "encoded": "icon:%20'UserCheck',",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "2a6423",
+        "hash": "bc999288",
+        "encoded": "titleKey:%20'security.access',",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "2a6423",
+        "hash": "b4000974",
+        "encoded": "description:%20'Granular%20access%20controls%20ensure%20only%20authorized%20users%20can%20view%20or%20modify%20your%20data.',",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "2a6423",
+        "hash": "ba35997e",
+        "encoded": "color:%20'text-amber',",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "2a6423",
+        "hash": "82c8ca80",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "2a6423",
+        "hash": "592e621a",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "2a6423",
+        "hash": "762c880b",
+        "encoded": "icon:%20'FileCheck',",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "2a6423",
+        "hash": "3148cbcd",
+        "encoded": "titleKey:%20'security.audit',",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "2a6423",
+        "hash": "5506f875",
+        "encoded": "description:%20'We%20conduct%20quarterly%20security%20audits%20and%20penetration%20testing%20to%20identify%20vulnerabilities.',",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "2a6423",
+        "hash": "b2a2bbe2",
+        "encoded": "color:%20'text-primary',",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "2a6423",
+        "hash": "41dd60dc",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "2a6423",
+        "hash": "d55df3f1",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "2a6423",
+        "hash": "3250bd2e",
+        "encoded": "icon:%20'Globe',",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "2a6423",
+        "hash": "43b32b46",
+        "encoded": "titleKey:%20'security.gdpr',",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "2a6423",
+        "hash": "a010358a",
+        "encoded": "description:%20'Fully%20compliant%20with%20GDPR,%20CCPA,%20and%20other%20data%20protection%20regulations%20worldwide.',",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "2a6423",
+        "hash": "1f35e7db",
+        "encoded": "color:%20'text-violet',",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "2a6423",
+        "hash": "ad50244c",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "2a6423",
+        "hash": "1ff6d858",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "2a6423",
+        "hash": "66c57234",
+        "encoded": "icon:%20'Users',",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "2a6423",
+        "hash": "b0552d01",
+        "encoded": "titleKey:%20'security.support',",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "2a6423",
+        "hash": "b69ff155",
+        "encoded": "description:%20'Our%20dedicated%20security%20team%20is%20available%2024/7%20to%20address%20any%20concerns%20or%20incidents.',",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "2a6423",
+        "hash": "e21683a8",
+        "encoded": "color:%20'text-mint',",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "2a6423",
+        "hash": "a740a3db",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "2a6423",
+        "hash": "528e962f",
+        "encoded": "%5D;",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "2a6423",
+        "hash": "011726e3",
+        "encoded": "const%20complianceBadges%20=%20%5B",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "2a6423",
+        "hash": "70ba6e60",
+        "encoded": "%7B%20name:%20'SOC2%20Type%20II',%20icon:%20'Award'%20%7D,",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "2a6423",
+        "hash": "07213a1a",
+        "encoded": "%7B%20name:%20'ISO%2027001',%20icon:%20'Shield'%20%7D,",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "2a6423",
+        "hash": "d5c95489",
+        "encoded": "%7B%20name:%20'GDPR',%20icon:%20'FileCheck'%20%7D,",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "2a6423",
+        "hash": "fc6c8360",
+        "encoded": "%7B%20name:%20'HIPAA',%20icon:%20'Heart'%20%7D,",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "2a6423",
+        "hash": "0449c5c0",
+        "encoded": "%7B%20name:%20'PCI%20DSS',%20icon:%20'CreditCard'%20%7D,",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "2a6423",
+        "hash": "d5c8f998",
+        "encoded": "%7B%20name:%20'CCPA',%20icon:%20'Globe'%20%7D,",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "2a6423",
+        "hash": "89e67f14",
+        "encoded": "%5D;",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "2a6423",
+        "hash": "d9dfe4da",
+        "encoded": "export%20const%20Security:%20React.FC%20=%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "2a6423",
+        "hash": "27996379",
+        "encoded": "const%20%7B%20t%20%7D%20=%20useLocale();",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "2a6423",
+        "hash": "8bd36e1a",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "2a6423",
+        "hash": "309298bd",
+        "encoded": "%3Cdiv%20className=%22min-h-screen%22%3E",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "2a6423",
+        "hash": "645a738a",
+        "encoded": "%7B/*%20Hero%20Section%20*/%7D",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "2a6423",
+        "hash": "683d72e9",
+        "encoded": "%3Csection%20className=%22bg-muted/30%20py-16%22%3E",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "2a6423",
+        "hash": "4f600403",
+        "encoded": "%3Cdiv%20className=%22container%22%3E",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "2a6423",
+        "hash": "50277cbb",
+        "encoded": "%3Cdiv%20className=%22mx-auto%20max-w-3xl%20text-center%22%3E",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "2a6423",
+        "hash": "7941392a",
+        "encoded": "%3Cdiv%20className=%22mb-6%20inline-flex%20h-16%20w-16%20items-center%20justify-center%20rounded-full%20bg-primary/10%22%3E",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "2a6423",
+        "hash": "d6a614b8",
+        "encoded": "%3CIcons.Shield%20className=%22h-8%20w-8%20text-primary%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "2a6423",
+        "hash": "f687fb74",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "2a6423",
+        "hash": "3fb1ad7e",
+        "encoded": "%3Ch1%20className=%22mb-4%20text-3xl%20font-bold%20md:text-4xl%22%3E",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "2a6423",
+        "hash": "f2b08312",
+        "encoded": "%7Bt('security.title')%7D",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "2a6423",
+        "hash": "bda84fe7",
+        "encoded": "%3C/h1%3E",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "2a6423",
+        "hash": "eb992a85",
+        "encoded": "%3Cp%20className=%22text-lg%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "2a6423",
+        "hash": "fcfd6682",
+        "encoded": "%7Bt('security.subtitle')%7D",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "2a6423",
+        "hash": "bb310204",
+        "encoded": "%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "2a6423",
+        "hash": "94f93d35",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "2a6423",
+        "hash": "fafe2e1c",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "2a6423",
+        "hash": "876fd5d1",
+        "encoded": "%3C/section%3E",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "2a6423",
+        "hash": "bca88085",
+        "encoded": "%7B/*%20Security%20Pillars%20*/%7D",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "2a6423",
+        "hash": "ec0b73f5",
+        "encoded": "%3Csection%20className=%22py-16%22%3E",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "2a6423",
+        "hash": "dc477d01",
+        "encoded": "%3Cdiv%20className=%22container%22%3E",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "2a6423",
+        "hash": "d336cbed",
+        "encoded": "%3Cdiv%20className=%22grid%20gap-6%20sm:grid-cols-2%20lg:grid-cols-4%22%3E",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "2a6423",
+        "hash": "c782fd0f",
+        "encoded": "%7BsecurityPillars.map((pillar)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "2a6423",
+        "hash": "61f00dcc",
+        "encoded": "const%20Icon%20=%20Icons%5Bpillar.icon%5D;",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "2a6423",
+        "hash": "6befb36a",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "2a6423",
+        "hash": "b6102a9d",
+        "encoded": "%3CCard%20key=%7Bpillar.titleKey%7D%20className=%22p-6%22%3E",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "2a6423",
+        "hash": "b787e56f",
+        "encoded": "%3CIcon%20className=%7Bcn('mb-4%20h-8%20w-8',%20pillar.color)%7D%20/%3E",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "2a6423",
+        "hash": "e822c21d",
+        "encoded": "%3Ch3%20className=%22mb-2%20font-semibold%22%3E",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "2a6423",
+        "hash": "95cca003",
+        "encoded": "%7Bt(pillar.titleKey)%7D",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "2a6423",
+        "hash": "8da03226",
+        "encoded": "%3C/h3%3E",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "2a6423",
+        "hash": "facdbb43",
+        "encoded": "%3Cp%20className=%22text-sm%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "2a6423",
+        "hash": "ffec78e1",
+        "encoded": "%7Bpillar.description%7D",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "2a6423",
+        "hash": "bd1953c6",
+        "encoded": "%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "2a6423",
+        "hash": "f12e017a",
+        "encoded": "%3C/Card%3E",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "2a6423",
+        "hash": "40a0c560",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "2a6423",
+        "hash": "c16f00c3",
+        "encoded": "%7D)%7D",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "2a6423",
+        "hash": "9c89674a",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "2a6423",
+        "hash": "9dac9300",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "2a6423",
+        "hash": "61d9f0d6",
+        "encoded": "%3C/section%3E",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "2a6423",
+        "hash": "894812ad",
+        "encoded": "%7B/*%20Compliance%20Badges%20*/%7D",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "2a6423",
+        "hash": "5bacb0e7",
+        "encoded": "%3Csection%20className=%22border-y%20bg-muted/30%20py-16%22%3E",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "2a6423",
+        "hash": "08ac7ab8",
+        "encoded": "%3Cdiv%20className=%22container%22%3E",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "2a6423",
+        "hash": "e424b97a",
+        "encoded": "%3Ch2%20className=%22mb-8%20text-center%20text-2xl%20font-semibold%22%3E",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "2a6423",
+        "hash": "e8753355",
+        "encoded": "Compliance%20&%20Certifications",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "2a6423",
+        "hash": "b541a99f",
+        "encoded": "%3C/h2%3E",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "2a6423",
+        "hash": "c8659e44",
+        "encoded": "%3Cdiv%20className=%22grid%20grid-cols-2%20gap-4%20sm:grid-cols-3%20md:grid-cols-6%22%3E",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "2a6423",
+        "hash": "14a5caca",
+        "encoded": "%7BcomplianceBadges.map((badge)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "2a6423",
+        "hash": "dc776254",
+        "encoded": "const%20Icon%20=%20Icons%5Bbadge.icon%20as%20keyof%20typeof%20Icons%5D;",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "2a6423",
+        "hash": "1231d07e",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "2a6423",
+        "hash": "454762cc",
+        "encoded": "%3Cdiv",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "2a6423",
+        "hash": "c93056e5",
+        "encoded": "key=%7Bbadge.name%7D",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "2a6423",
+        "hash": "c8575f08",
+        "encoded": "className=%22flex%20flex-col%20items-center%20gap-2%20rounded-lg%20border%20bg-background%20p-4%20text-center%22",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "2a6423",
+        "hash": "c13a99c9",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "2a6423",
+        "hash": "84508155",
+        "encoded": "%3CIcon%20className=%22h-6%20w-6%20text-muted-foreground%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "2a6423",
+        "hash": "f5a1fc53",
+        "encoded": "%3Cspan%20className=%22text-sm%20font-medium%22%3E%7Bbadge.name%7D%3C/span%3E",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "2a6423",
+        "hash": "0046d3a1",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "2a6423",
+        "hash": "49eddb80",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "2a6423",
+        "hash": "2150f088",
+        "encoded": "%7D)%7D",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "2a6423",
+        "hash": "ad4b5bba",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "2a6423",
+        "hash": "d51947aa",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "2a6423",
+        "hash": "868dd215",
+        "encoded": "%3C/section%3E",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "2a6423",
+        "hash": "858ced80",
+        "encoded": "%7B/*%20Our%20Promise%20*/%7D",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "2a6423",
+        "hash": "1c192837",
+        "encoded": "%3Csection%20className=%22py-16%22%3E",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "2a6423",
+        "hash": "1b1a4813",
+        "encoded": "%3Cdiv%20className=%22container%22%3E",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "2a6423",
+        "hash": "d5d1ea99",
+        "encoded": "%3CCard%20className=%22bg-gradient-to-br%20from-primary/5%20via-violet/5%20to-coral/5%20p-8%20md:p-12%22%3E",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "2a6423",
+        "hash": "ae075a91",
+        "encoded": "%3Cdiv%20className=%22mx-auto%20max-w-3xl%20text-center%22%3E",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "2a6423",
+        "hash": "2b670657",
+        "encoded": "%3Ch2%20className=%22mb-4%20text-2xl%20font-bold%20md:text-3xl%22%3E",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "2a6423",
+        "hash": "e28ffa74",
+        "encoded": "%7Bt('security.promise.title')%7D",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "2a6423",
+        "hash": "f2229d37",
+        "encoded": "%3C/h2%3E",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "2a6423",
+        "hash": "7676b10f",
+        "encoded": "%3Cp%20className=%22mb-8%20text-lg%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "2a6423",
+        "hash": "d4466748",
+        "encoded": "%7Bt('security.promise.desc')%7D",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "2a6423",
+        "hash": "72e6a3f7",
+        "encoded": "%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "2a6423",
+        "hash": "39a8563e",
+        "encoded": "%3Cdiv%20className=%22grid%20gap-6%20text-left%20md:grid-cols-3%22%3E",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "2a6423",
+        "hash": "12a6b60d",
+        "encoded": "%3Cdiv%3E",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "2a6423",
+        "hash": "216db8c4",
+        "encoded": "%3CIcons.CheckCircle%20className=%22mb-3%20h-6%20w-6%20text-mint%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "2a6423",
+        "hash": "b03de54a",
+        "encoded": "%3Ch4%20className=%22mb-2%20font-semibold%22%3ETransparency%3C/h4%3E",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "2a6423",
+        "hash": "9261ca5c",
+        "encoded": "%3Cp%20className=%22text-sm%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "2a6423",
+        "hash": "6855486c",
+        "encoded": "We're%20open%20about%20our%20security%20practices%20and%20will%20notify%20you%20immediately%20of%20any%20incidents.",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "2a6423",
+        "hash": "88e8f6c2",
+        "encoded": "%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "2a6423",
+        "hash": "32921797",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "2a6423",
+        "hash": "1b1fe117",
+        "encoded": "%3Cdiv%3E",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "2a6423",
+        "hash": "2b6c4d5a",
+        "encoded": "%3CIcons.CheckCircle%20className=%22mb-3%20h-6%20w-6%20text-mint%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "2a6423",
+        "hash": "02082988",
+        "encoded": "%3Ch4%20className=%22mb-2%20font-semibold%22%3EPrivacy%20First%3C/h4%3E",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "2a6423",
+        "hash": "4a9caa5f",
+        "encoded": "%3Cp%20className=%22text-sm%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "2a6423",
+        "hash": "2dc5cd80",
+        "encoded": "Your%20data%20is%20yours.%20We%20never%20sell%20or%20share%20your%20information%20with%20third%20parties.",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "2a6423",
+        "hash": "20255684",
+        "encoded": "%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "2a6423",
+        "hash": "0aab1393",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "2a6423",
+        "hash": "ceb77594",
+        "encoded": "%3Cdiv%3E",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "2a6423",
+        "hash": "ae8b1188",
+        "encoded": "%3CIcons.CheckCircle%20className=%22mb-3%20h-6%20w-6%20text-mint%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "2a6423",
+        "hash": "11e28f35",
+        "encoded": "%3Ch4%20className=%22mb-2%20font-semibold%22%3EContinuous%20Improvement%3C/h4%3E",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "2a6423",
+        "hash": "3fc6fdc9",
+        "encoded": "%3Cp%20className=%22text-sm%20text-muted-foreground%22%3E",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "2a6423",
+        "hash": "3b735268",
+        "encoded": "We%20constantly%20update%20our%20security%20measures%20to%20stay%20ahead%20of%20emerging%20threats.",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "2a6423",
+        "hash": "0c45ab21",
+        "encoded": "%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "2a6423",
+        "hash": "a51cf4d3",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "2a6423",
+        "hash": "dc787cdb",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "176": {
+        "chunkId": "2a6423",
+        "hash": "05b77d02",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "2a6423",
+        "hash": "58cc7c49",
+        "encoded": "%3C/Card%3E",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "2a6423",
+        "hash": "81084be5",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "2a6423",
+        "hash": "cf491cfb",
+        "encoded": "%3C/section%3E",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "2a6423",
+        "hash": "71af7c51",
+        "encoded": "%7B/*%20Security%20Features%20List%20*/%7D",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "2a6423",
+        "hash": "93b267e1",
+        "encoded": "%3Csection%20className=%22py-16%22%3E",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "2a6423",
+        "hash": "ed149f02",
+        "encoded": "%3Cdiv%20className=%22container%22%3E",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "2a6423",
+        "hash": "bd81755b",
+        "encoded": "%3Ch2%20className=%22mb-8%20text-center%20text-2xl%20font-semibold%22%3E",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "2a6423",
+        "hash": "7afb403d",
+        "encoded": "Additional%20Security%20Features",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "2a6423",
+        "hash": "583f74a1",
+        "encoded": "%3C/h2%3E",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "2a6423",
+        "hash": "7557412f",
+        "encoded": "%3Cdiv%20className=%22mx-auto%20max-w-3xl%22%3E",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "2a6423",
+        "hash": "9991cc8f",
+        "encoded": "%3Cdiv%20className=%22space-y-4%22%3E",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "2a6423",
+        "hash": "aa8d2036",
+        "encoded": "%7B%5B",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "2a6423",
+        "hash": "9fee2f56",
+        "encoded": "'Two-factor%20authentication%20(2FA)%20for%20all%20accounts',",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "2a6423",
+        "hash": "f1644825",
+        "encoded": "'IP%20allowlisting%20for%20enterprise%20customers',",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "2a6423",
+        "hash": "afcdeff1",
+        "encoded": "'Session%20management%20and%20automatic%20timeouts',",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "2a6423",
+        "hash": "96325b07",
+        "encoded": "'Detailed%20audit%20logs%20for%20all%20actions',",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "2a6423",
+        "hash": "76101d14",
+        "encoded": "'Data%20residency%20options%20in%20multiple%20regions',",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "2a6423",
+        "hash": "1ed2f94c",
+        "encoded": "'Regular%20security%20training%20for%20all%20employees',",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "2a6423",
+        "hash": "924d78d2",
+        "encoded": "'Bug%20bounty%20program%20with%20security%20researchers',",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "2a6423",
+        "hash": "72870bb5",
+        "encoded": "'Incident%20response%20team%20available%2024/7',",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "2a6423",
+        "hash": "c7d3316d",
+        "encoded": "%5D.map((feature,%20i)%20=%3E%20(",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "2a6423",
+        "hash": "886e4026",
+        "encoded": "%3Cdiv%20key=%7Bi%7D%20className=%22flex%20items-start%20gap-3%22%3E",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "2a6423",
+        "hash": "21c7a464",
+        "encoded": "%3CIcons.Check%20className=%22mt-0.5%20h-5%20w-5%20flex-shrink-0%20text-mint%22%20/%3E",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "2a6423",
+        "hash": "007436e6",
+        "encoded": "%3Cp%3E%7Bfeature%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "202": {
+        "chunkId": "2a6423",
+        "hash": "eed125f8",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "2a6423",
+        "hash": "e8948bdc",
+        "encoded": "))%7D",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "2a6423",
+        "hash": "0dd5c6ce",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "2a6423",
+        "hash": "975f56e1",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "2a6423",
+        "hash": "02247b3b",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "2a6423",
+        "hash": "44ffea3c",
+        "encoded": "%3C/section%3E",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "2a6423",
+        "hash": "c3dc052a",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "2a6423",
+        "hash": "49c3b8b1",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "2a6423",
+        "hash": "6fec3559",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "d86efa",
+        "hash": "35792c04",
+        "encoded": "//%20import%20%7B%20Badge%20%7D%20from%20'@/components/ui/badge';",
+        "prevChunkIds": []
+      },
+      "311": {
+        "chunkId": "8edda1",
+        "hash": "01bc3edc",
+        "encoded": "const%20IconComponent%20=%20Icons%5Bpillar.icon%5D%20as%20React.ComponentType%3Cany%3E;",
+        "prevChunkIds": []
+      },
+      "312": {
+        "chunkId": "8edda1",
+        "hash": "d17f880f",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "315": {
+        "chunkId": "b637b5",
+        "hash": "5be66df1",
+        "encoded": "%3CIconComponent%20className=%7Bcn('mb-4%20h-8%20w-8',%20pillar.color)%7D%20/%3E",
+        "prevChunkIds": []
+      },
+      "337": {
+        "chunkId": "7753b0",
+        "hash": "c3ae2a7f",
+        "encoded": "const%20IconComponent%20=%20Icons%5Bbadge.icon%20as%20keyof%20typeof%20Icons%5D%20as%20React.ComponentType%3Cany%3E;",
+        "prevChunkIds": []
+      },
+      "338": {
+        "chunkId": "7753b0",
+        "hash": "03d84af4",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "344": {
+        "chunkId": "acf81b",
+        "hash": "d09b892e",
+        "encoded": "%3CIconComponent%20className=%22h-6%20w-6%20text-muted-foreground%22%20/%3E",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

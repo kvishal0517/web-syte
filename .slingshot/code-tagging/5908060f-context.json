@@ -1,0 +1,15 @@
+{
+  "filename": "postcss.config.js",
+  "path": "nhance\\postcss.config.js",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "7341cd62": {
+      "value": "# Build: nHänce — A Multilingual Portfolio Platform for Professionals\n\nYou are a senior full-stack engineer. Build a production-quality web app called **nHänce** following every detail below. Do not ask clarifying questions — make reasonable decisions and ship. Use a vibrant, modern, delightful design language.\n\n## 1. Stack & Setup\n\n- **Vite + React 18 + TypeScript** (strict mode)\n- **Tailwind CSS v4** (using `@import \"tailwindcss\"` and `@theme inline` blocks in CSS — NOT a tailwind.config.js)\n-"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

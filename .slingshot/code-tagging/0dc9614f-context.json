@@ -1,0 +1,18 @@
+{
+  "filename": "DemoPortfolioView.tsx",
+  "path": "nhance\\src\\pages\\DemoPortfolioView.tsx",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "7341cd62": {
+      "value": "# Build: nHänce — A Multilingual Portfolio Platform for Professionals\n\nYou are a senior full-stack engineer. Build a production-quality web app called **nHänce** following every detail below. Do not ask clarifying questions — make reasonable decisions and ship. Use a vibrant, modern, delightful design language.\n\n## 1. Stack & Setup\n\n- **Vite + React 18 + TypeScript** (strict mode)\n- **Tailwind CSS v4** (using `@import \"tailwindcss\"` and `@theme inline` blocks in CSS — NOT a tailwind.config.js)\n-"
+    },
+    "cf29c4c8": {
+      "value": "# Apply the nHänce Theme & Typography System\n\nRefresh the visual design of this app to match a Google-inspired warm palette with elegant editorial typography. Implement everything below exactly. Do not ask clarifying questions — make decisions and ship.\n\n## 1. Stack assumptions\n\n- **Tailwind CSS v4** (using `@theme inline` blocks in CSS, NOT a `tailwind.config.js`).\n- If the project uses Tailwind v3, port the tokens to a `tailwind.config.js` `theme.extend` block instead, and put CSS variables on"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

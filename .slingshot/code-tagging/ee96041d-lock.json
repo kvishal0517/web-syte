@@ -1,0 +1,575 @@
+{
+  "theme-switcher.js": {
+    "filename": "theme-switcher.js",
+    "path": "theme-switcher.js",
+    "version": "1.2",
+    "contextFile": "ee96041d-context.json",
+    "chunks": {
+      "385db4": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777728154,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "6ace0939"
+        },
+        "hash": "929bc496",
+        "messageId": "system_6a5a6160-461d-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "385db4",
+        "hash": "48c76aad",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "385db4",
+        "hash": "c1728c46",
+        "encoded": "*%20Theme%20Switcher%20JavaScript",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "385db4",
+        "hash": "7bc63e1a",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "385db4",
+        "hash": "e157bc45",
+        "encoded": "*%20Simple%20utility%20for%20switching%20between%20British-themed%20CSS%20themes",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "385db4",
+        "hash": "4592059f",
+        "encoded": "*%20with%20localStorage%20persistence",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "385db4",
+        "hash": "ed5940e5",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "385db4",
+        "hash": "931c34dc",
+        "encoded": "//%20Theme%20configuration",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "385db4",
+        "hash": "8922a47a",
+        "encoded": "const%20themes%20=%20%5B",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "385db4",
+        "hash": "93f8e78f",
+        "encoded": "%7B%20name:%20'default',%20label:%20'Default',%20description:%20'Clean%20and%20modern'%20%7D,",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "385db4",
+        "hash": "38669eb5",
+        "encoded": "%7B%20name:%20'royal',%20label:%20'Royal%20Windsor',%20description:%20'Classic%20navy%20and%20gold'%20%7D,",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "385db4",
+        "hash": "536318c6",
+        "encoded": "%7B%20name:%20'london-fog',%20label:%20'London%20Fog',%20description:%20'Sophisticated%20grays'%20%7D,",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "385db4",
+        "hash": "5e8358fe",
+        "encoded": "%7B%20name:%20'highlands',%20label:%20'Scottish%20Highlands',%20description:%20'Deep%20greens%20and%20heather'%20%7D,",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "385db4",
+        "hash": "dc805502",
+        "encoded": "%7B%20name:%20'garden',%20label:%20'English%20Garden',%20description:%20'Soft%20roses%20and%20sage'%20%7D,",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "385db4",
+        "hash": "ea7c0427",
+        "encoded": "%7B%20name:%20'countryside',%20label:%20'Welsh%20Countryside',%20description:%20'Earthy%20browns%20and%20sky%20blues'%20%7D",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "385db4",
+        "hash": "07390665",
+        "encoded": "%5D;",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "385db4",
+        "hash": "3fe6cb5d",
+        "encoded": "//%20Theme%20Switcher%20Class",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "385db4",
+        "hash": "6ddcd55b",
+        "encoded": "class%20ThemeSwitcher%20%7B",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "385db4",
+        "hash": "d78a86bf",
+        "encoded": "constructor()%20%7B",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "385db4",
+        "hash": "49a6a491",
+        "encoded": "this.currentTheme%20=%20this.getStoredTheme()%20%7C%7C%20'default';",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "385db4",
+        "hash": "05d60b8d",
+        "encoded": "this.applyTheme(this.currentTheme);",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "385db4",
+        "hash": "4c3814eb",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "385db4",
+        "hash": "12d4b1b9",
+        "encoded": "//%20Get%20theme%20from%20localStorage",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "385db4",
+        "hash": "f46178a1",
+        "encoded": "getStoredTheme()%20%7B",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "385db4",
+        "hash": "2cdfd431",
+        "encoded": "return%20localStorage.getItem('british-theme');",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "385db4",
+        "hash": "a7947416",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "385db4",
+        "hash": "ef476f4f",
+        "encoded": "//%20Save%20theme%20to%20localStorage",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "385db4",
+        "hash": "d4580da3",
+        "encoded": "saveTheme(themeName)%20%7B",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "385db4",
+        "hash": "f9fb1bcd",
+        "encoded": "localStorage.setItem('british-theme',%20themeName);",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "385db4",
+        "hash": "699fd80f",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "385db4",
+        "hash": "718eab69",
+        "encoded": "//%20Apply%20theme%20to%20body%20element",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "385db4",
+        "hash": "21935bc1",
+        "encoded": "applyTheme(themeName)%20%7B",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "385db4",
+        "hash": "6b09dc52",
+        "encoded": "//%20Remove%20all%20theme%20classes",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "385db4",
+        "hash": "64f73c09",
+        "encoded": "document.body.className%20=%20document.body.className",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "385db4",
+        "hash": "dca331b4",
+        "encoded": ".split('%20')",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "385db4",
+        "hash": "9b5b30df",
+        "encoded": ".filter(c%20=%3E%20!c.startsWith('theme-'))",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "385db4",
+        "hash": "fb382a3c",
+        "encoded": ".join('%20');",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "385db4",
+        "hash": "517190b4",
+        "encoded": "//%20Apply%20new%20theme%20class%20(except%20for%20default)",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "385db4",
+        "hash": "411ff9ff",
+        "encoded": "if%20(themeName%20!==%20'default')%20%7B",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "385db4",
+        "hash": "9a69f8f1",
+        "encoded": "document.body.classList.add(%60theme-$%7BthemeName%7D%60);",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "385db4",
+        "hash": "8b687a61",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "385db4",
+        "hash": "fc2c370d",
+        "encoded": "//%20Save%20to%20localStorage",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "385db4",
+        "hash": "4a0ae62b",
+        "encoded": "this.saveTheme(themeName);",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "385db4",
+        "hash": "7af93d32",
+        "encoded": "this.currentTheme%20=%20themeName;",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "385db4",
+        "hash": "d32b8dcd",
+        "encoded": "//%20Dispatch%20custom%20event",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "385db4",
+        "hash": "fd4eed2a",
+        "encoded": "window.dispatchEvent(new%20CustomEvent('themeChanged',%20%7B",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "385db4",
+        "hash": "a80bdafb",
+        "encoded": "detail:%20%7B%20theme:%20themeName%20%7D",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "385db4",
+        "hash": "bdd3562c",
+        "encoded": "%7D));",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "385db4",
+        "hash": "2ef1d392",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "385db4",
+        "hash": "4962c7f7",
+        "encoded": "//%20Switch%20to%20a%20specific%20theme",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "385db4",
+        "hash": "d97b6585",
+        "encoded": "switchTheme(themeName)%20%7B",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "385db4",
+        "hash": "8e7ec6a7",
+        "encoded": "const%20theme%20=%20themes.find(t%20=%3E%20t.name%20===%20themeName);",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "385db4",
+        "hash": "0d4e98e4",
+        "encoded": "if%20(theme)%20%7B",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "385db4",
+        "hash": "a09b9e1b",
+        "encoded": "this.applyTheme(themeName);",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "385db4",
+        "hash": "60f6f9f7",
+        "encoded": "return%20true;",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "385db4",
+        "hash": "78db855a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "385db4",
+        "hash": "22c8a3ae",
+        "encoded": "return%20false;",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "385db4",
+        "hash": "912d88e4",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "385db4",
+        "hash": "ab749b55",
+        "encoded": "//%20Get%20current%20theme%20info",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "385db4",
+        "hash": "acedc9e3",
+        "encoded": "getCurrentTheme()%20%7B",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "385db4",
+        "hash": "1c37a020",
+        "encoded": "return%20themes.find(t%20=%3E%20t.name%20===%20this.currentTheme);",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "385db4",
+        "hash": "352e9b23",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "385db4",
+        "hash": "4447591c",
+        "encoded": "//%20Get%20all%20available%20themes",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "385db4",
+        "hash": "541c5c86",
+        "encoded": "getThemes()%20%7B",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "385db4",
+        "hash": "40477c07",
+        "encoded": "return%20themes;",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "385db4",
+        "hash": "5250e31e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "385db4",
+        "hash": "736c557b",
+        "encoded": "//%20Cycle%20to%20next%20theme",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "385db4",
+        "hash": "b4d52816",
+        "encoded": "nextTheme()%20%7B",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "385db4",
+        "hash": "57584a7c",
+        "encoded": "const%20currentIndex%20=%20themes.findIndex(t%20=%3E%20t.name%20===%20this.currentTheme);",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "385db4",
+        "hash": "d015feae",
+        "encoded": "const%20nextIndex%20=%20(currentIndex%20+%201)%20%25%20themes.length;",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "385db4",
+        "hash": "d117c694",
+        "encoded": "this.switchTheme(themes%5BnextIndex%5D.name);",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "385db4",
+        "hash": "74977a35",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "385db4",
+        "hash": "c01b4b6f",
+        "encoded": "//%20Cycle%20to%20previous%20theme",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "385db4",
+        "hash": "2a5eb7b6",
+        "encoded": "previousTheme()%20%7B",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "385db4",
+        "hash": "4fc1e13e",
+        "encoded": "const%20currentIndex%20=%20themes.findIndex(t%20=%3E%20t.name%20===%20this.currentTheme);",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "385db4",
+        "hash": "7e02bd69",
+        "encoded": "const%20prevIndex%20=%20(currentIndex%20-%201%20+%20themes.length)%20%25%20themes.length;",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "385db4",
+        "hash": "7300a515",
+        "encoded": "this.switchTheme(themes%5BprevIndex%5D.name);",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "385db4",
+        "hash": "9b477039",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "385db4",
+        "hash": "1a9d363f",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "385db4",
+        "hash": "1e464f47",
+        "encoded": "//%20Initialize%20theme%20switcher%20when%20DOM%20is%20ready",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "385db4",
+        "hash": "3dca24b1",
+        "encoded": "let%20themeSwitcher;",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "385db4",
+        "hash": "653243e7",
+        "encoded": "if%20(document.readyState%20===%20'loading')%20%7B",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "385db4",
+        "hash": "20d5c20f",
+        "encoded": "document.addEventListener('DOMContentLoaded',%20()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "385db4",
+        "hash": "6f66ec65",
+        "encoded": "themeSwitcher%20=%20new%20ThemeSwitcher();",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "385db4",
+        "hash": "8a83ede4",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "385db4",
+        "hash": "8326b7bd",
+        "encoded": "%7D%20else%20%7B",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "385db4",
+        "hash": "6d08793a",
+        "encoded": "themeSwitcher%20=%20new%20ThemeSwitcher();",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "385db4",
+        "hash": "6bf91891",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "385db4",
+        "hash": "a8feb03e",
+        "encoded": "//%20Export%20for%20use%20in%20other%20scripts",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "385db4",
+        "hash": "cb3dfa8b",
+        "encoded": "if%20(typeof%20module%20!==%20'undefined'%20&&%20module.exports)%20%7B",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "385db4",
+        "hash": "12e1226b",
+        "encoded": "module.exports%20=%20ThemeSwitcher;",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "385db4",
+        "hash": "5a59cee7",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

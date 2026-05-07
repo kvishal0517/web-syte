@@ -1,0 +1,21 @@
+{
+  "filename": "ThemePicker.tsx",
+  "path": "nhance\\src\\components\\ThemePicker.tsx",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "a1f6b684": {
+      "value": "Implement that theme logic via button component on the landing home page next to the language picker button. (A half moon icon to show it's a theme picker button).\n\nRequired: provide a list of themes the user can pick from the implemented logic."
+    },
+    "58c6105a": {
+      "value": "improve color readability and contrast in the nHänce theme system, ensuring all themes meet WCAG AA standards while maintaining the British-inspired aesthetic, ensuring all themes meet WCAG AA standards while maintaining the British-inspired aesthetic"
+    },
+    "cf29c4c8": {
+      "value": "# Apply the nHänce Theme & Typography System\n\nRefresh the visual design of this app to match a Google-inspired warm palette with elegant editorial typography. Implement everything below exactly. Do not ask clarifying questions — make decisions and ship.\n\n## 1. Stack assumptions\n\n- **Tailwind CSS v4** (using `@theme inline` blocks in CSS, NOT a `tailwind.config.js`).\n- If the project uses Tailwind v3, port the tokens to a `tailwind.config.js` `theme.extend` block instead, and put CSS variables on"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

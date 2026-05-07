@@ -1,0 +1,310 @@
+{
+  "nhance\\src\\App.tsx": {
+    "filename": "App.tsx",
+    "path": "nhance\\src\\App.tsx",
+    "version": "1.2",
+    "contextFile": "bd791e27-context.json",
+    "chunks": {
+      "69d6cc": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720745,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "00000000",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "57c24b": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720745,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "134599d7",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "57c24b",
+        "hash": "98ac06df",
+        "encoded": "import%20React%20from%20'react';",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "57c24b",
+        "hash": "b68efdaf",
+        "encoded": "import%20%7B%20BrowserRouter,%20Routes,%20Route%20%7D%20from%20'react-router-dom';",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "57c24b",
+        "hash": "5bb5c25a",
+        "encoded": "import%20%7B%20QueryClient,%20QueryClientProvider%20%7D%20from%20'@tanstack/react-query';",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "57c24b",
+        "hash": "1b4e5be6",
+        "encoded": "import%20%7B%20LocaleProvider%20%7D%20from%20'@/lib/locale-context';",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "57c24b",
+        "hash": "8fdd26c3",
+        "encoded": "import%20%7B%20LocalePicker%20%7D%20from%20'@/components/LocalePicker';",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "57c24b",
+        "hash": "7d540839",
+        "encoded": "import%20%7B%20Layout%20%7D%20from%20'@/pages/_layout';",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "57c24b",
+        "hash": "ff62995f",
+        "encoded": "import%20%7B%20Home%20%7D%20from%20'@/pages/Home';",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "57c24b",
+        "hash": "a13d1ad0",
+        "encoded": "import%20%7B%20Explore%20%7D%20from%20'@/pages/Explore';",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "57c24b",
+        "hash": "825e4c69",
+        "encoded": "import%20%7B%20Categories%20%7D%20from%20'@/pages/Categories';",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "57c24b",
+        "hash": "3bc4df60",
+        "encoded": "import%20%7B%20Pricing%20%7D%20from%20'@/pages/Pricing';",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "57c24b",
+        "hash": "bdba6e7d",
+        "encoded": "import%20%7B%20Security%20%7D%20from%20'@/pages/Security';",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "57c24b",
+        "hash": "06ddb79c",
+        "encoded": "import%20%7B%20Dashboard%20%7D%20from%20'@/pages/Dashboard';",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "57c24b",
+        "hash": "46cd5971",
+        "encoded": "import%20%7B%20PortfolioDetail%20%7D%20from%20'@/pages/PortfolioDetail';",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "57c24b",
+        "hash": "5cb0429b",
+        "encoded": "const%20queryClient%20=%20new%20QueryClient(%7B",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "57c24b",
+        "hash": "a2ae681a",
+        "encoded": "defaultOptions:%20%7B",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "57c24b",
+        "hash": "8e180769",
+        "encoded": "queries:%20%7B",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "57c24b",
+        "hash": "ce5ef571",
+        "encoded": "staleTime:%201000%20*%2060%20*%205,%20//%205%20minutes",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "57c24b",
+        "hash": "eac9d598",
+        "encoded": "refetchOnWindowFocus:%20false,",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "57c24b",
+        "hash": "0b42153b",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "57c24b",
+        "hash": "7ce81970",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "57c24b",
+        "hash": "76a9f041",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "57c24b",
+        "hash": "651324b1",
+        "encoded": "function%20App()%20%7B",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "57c24b",
+        "hash": "5047e5a5",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "57c24b",
+        "hash": "62ce6dae",
+        "encoded": "%3CQueryClientProvider%20client=%7BqueryClient%7D%3E",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "57c24b",
+        "hash": "e70c7210",
+        "encoded": "%3CLocaleProvider%3E",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "57c24b",
+        "hash": "eed68e0f",
+        "encoded": "%3CLocalePicker%20/%3E",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "57c24b",
+        "hash": "f5a7c66f",
+        "encoded": "%3CBrowserRouter%3E",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "57c24b",
+        "hash": "3354cece",
+        "encoded": "%3CRoutes%3E",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "57c24b",
+        "hash": "98755c02",
+        "encoded": "%3CRoute%20path=%22/%22%20element=%7B%3CLayout%20/%3E%7D%3E",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "57c24b",
+        "hash": "cf656b00",
+        "encoded": "%3CRoute%20index%20element=%7B%3CHome%20/%3E%7D%20/%3E",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "57c24b",
+        "hash": "e6d94650",
+        "encoded": "%3CRoute%20path=%22explore%22%20element=%7B%3CExplore%20/%3E%7D%20/%3E",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "57c24b",
+        "hash": "6b085448",
+        "encoded": "%3CRoute%20path=%22portfolio/:id%22%20element=%7B%3CPortfolioDetail%20/%3E%7D%20/%3E",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "57c24b",
+        "hash": "991e84d0",
+        "encoded": "%3CRoute%20path=%22categories%22%20element=%7B%3CCategories%20/%3E%7D%20/%3E",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "57c24b",
+        "hash": "325aae46",
+        "encoded": "%3CRoute%20path=%22pricing%22%20element=%7B%3CPricing%20/%3E%7D%20/%3E",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "57c24b",
+        "hash": "f74d9b94",
+        "encoded": "%3CRoute%20path=%22security%22%20element=%7B%3CSecurity%20/%3E%7D%20/%3E",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "57c24b",
+        "hash": "4632ad4e",
+        "encoded": "%3CRoute%20path=%22dashboard%22%20element=%7B%3CDashboard%20/%3E%7D%20/%3E",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "57c24b",
+        "hash": "aebebd0b",
+        "encoded": "%3C/Route%3E",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "57c24b",
+        "hash": "91373a2d",
+        "encoded": "%3C/Routes%3E",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "57c24b",
+        "hash": "c20e327c",
+        "encoded": "%3C/BrowserRouter%3E",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "57c24b",
+        "hash": "6eeb85af",
+        "encoded": "%3C/LocaleProvider%3E",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "57c24b",
+        "hash": "808219f5",
+        "encoded": "%3C/QueryClientProvider%3E",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "57c24b",
+        "hash": "975971db",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "57c24b",
+        "hash": "5046e502",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "57c24b",
+        "hash": "d3d34a48",
+        "encoded": "export%20default%20App;",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

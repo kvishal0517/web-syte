@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>British Themes - Usage Example</title>
+  <link rel="stylesheet" href="themes.css">
+</head>
+<body>
+  <div style="max-width: 800px; margin: 2rem auto; padding: 0 1rem;">
+    <h1>British CSS Theming System - Usage Example</h1>
+    <p>A collection of elegant themes inspired by classic British color palettes.</p>
+    
+    <div class="card" style="margin: 2rem 0;">
+      <h2>How to Use</h2>
+      
+      <h3>Method 1: Apply Theme via HTML Class</h3>
+      <pre style="background: var(--background); padding: 1rem; border-radius: 4px; overflow-x: auto;">
+<!-- Default theme (no class needed) -->
+<body>
+  <!-- Your content -->
+</body>
+
+<!-- Apply a specific theme -->
+<body class="theme-royal">
+  <!-- Your content -->
+</body>
+
+<!-- Or apply to a specific container -->
+<div id="root" class="theme-london-fog">
+  <!-- Your themed content -->
+</div></pre>
+
+      <h3>Method 2: Dynamic Theme Switching with JavaScript</h3>
+      <pre style="background: var(--background); padding: 1rem; border-radius: 4px; overflow-x: auto;">
+// Simple theme switching function
+function setTheme(themeName) {
+  // Remove existing theme classes
+  document.body.className = document.body.className
+    .replace(/theme-\S+/g, '');
+  
+  // Apply new theme
+  if (themeName !== 'default') {
+    document.body.classList.add(`theme-${themeName}`);
+  }
+  
+  // Save preference to localStorage
+  localStorage.setItem('preferred-theme', themeName);
+}
+
+// Load saved theme on page load
+window.addEventListener('DOMContentLoaded', () => {
+  const savedTheme = localStorage.getItem('preferred-theme');
+  if (savedTheme) {
+    setTheme(savedTheme);
+  }
+});
+
+// Usage examples:
+setTheme('royal');       // Royal Windsor theme
+setTheme('london-fog');  // London Fog theme
+setTheme('highlands');   // Scottish Highlands theme
+setTheme('garden');      // English Garden theme
+setTheme('countryside'); // Welsh Countryside theme
+setTheme('default');     // Back to default</pre>
+    </div>
+
+    <div class="card" style="margin: 2rem 0;">
+      <h2>Available Themes</h2>
+      <ul>
+        <li><strong>Default</strong> - Clean and modern with charcoal blue</li>
+        <li><strong>theme-royal</strong> - Classic royal navy and gold</li>
+        <li><strong>theme-london-fog</strong> - Sophisticated grays and dusty blues</li>
+        <li><strong>theme-highlands</strong> - Deep greens and heather purples</li>
+        <li><strong>theme-garden</strong> - Soft roses and sage greens</li>
+        <li><strong>theme-countryside</strong> - Earthy browns and sky blues</li>
+      </ul>
+    </div>
+
+    <div class="card" style="margin: 2rem 0;">
+      <h2>Try It Out!</h2>
+      <p>Click the buttons below to switch themes:</p>
+      <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem;">
+        <button class="btn" onclick="setTheme('default')">Default</button>
+        <button class="btn" onclick="setTheme('royal')">Royal Windsor</button>
+        <button class="btn" onclick="setTheme('london-fog')">London Fog</button>
+        <button class="btn" onclick="setTheme('highlands')">Scottish Highlands</button>
+        <button class="btn" onclick="setTheme('garden')">English Garden</button>
+        <button class="btn" onclick="setTheme('countryside')">Welsh Countryside</button>
+      </div>
+    </div>
+
+    <div class="card" style="margin: 2rem 0;">
+      <h2>CSS Variables Reference</h2>
+      <p>Each theme provides these CSS variables:</p>
+      <ul>
+        <li><code>--primary</code> - Primary brand color</li>
+        <li><code>--secondary</code> - Secondary/accent color</li>
+        <li><code>--background</code> - Page background color</li>
+        <li><code>--surface</code> - Card/panel background color</li>
+        <li><code>--text-primary</code> - Main text color</li>
+        <li><code>--text-secondary</code> - Muted/secondary text color</li>
+        <li><code>--accent</code> - Accent/highlight color</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    // Simple theme switching function
+    function setTheme(themeName) {
+      document.body.className = document.body.className.replace(/theme-\S+/g, '');
+      if (themeName !== 'default') {
+        document.body.classList.add(`theme-${themeName}`);
+      }
+      localStorage.setItem('preferred-theme', themeName);
+    }
+
+    // Load saved theme on page load
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedTheme = localStorage.getItem('preferred-theme');
+      if (savedTheme) {
+        setTheme(savedTheme);
+      }
+    });
+  </script>
+</body>
+</html>

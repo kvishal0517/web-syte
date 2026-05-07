@@ -1,0 +1,159 @@
+{
+  "nhance\\postcss.config.js": {
+    "filename": "postcss.config.js",
+    "path": "nhance\\postcss.config.js",
+    "version": "1.2",
+    "contextFile": "5908060f-context.json",
+    "chunks": {
+      "b51e59": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720730,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "2dc002f3",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "a3acef": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720730,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "9d8efa54",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "ad05fb": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720730,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "2dc002f3",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "ad05fb",
+        "hash": "4a6e41cc",
+        "encoded": "export%20default%20%7B",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "ad05fb",
+        "hash": "5c9d1ae3",
+        "encoded": "plugins:%20%7B",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "ad05fb",
+        "hash": "660aa9cd",
+        "encoded": "tailwindcss:%20%7B%7D,",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "ad05fb",
+        "hash": "e5ad3b8a",
+        "encoded": "autoprefixer:%20%7B%7D,",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "ad05fb",
+        "hash": "de3b39de",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "ad05fb",
+        "hash": "c189436e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "a3acef",
+        "hash": "4d5b853a",
+        "encoded": "plugins:%20%7B",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "a3acef",
+        "hash": "fbdb82e9",
+        "encoded": "'@tailwindcss/postcss':%20%7B%7D,",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "a3acef",
+        "hash": "0801a736",
+        "encoded": "autoprefixer:%20%7B%7D,",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "a3acef",
+        "hash": "e58a5dfb",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "a3acef",
+        "hash": "c2f1edd6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "b51e59",
+        "hash": "a8c8c2ba",
+        "encoded": "plugins:%20%7B",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "b51e59",
+        "hash": "1bb890e4",
+        "encoded": "tailwindcss:%20%7B%7D,",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "b51e59",
+        "hash": "6e247b0a",
+        "encoded": "autoprefixer:%20%7B%7D,",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "b51e59",
+        "hash": "aaa19923",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "b51e59",
+        "hash": "c8f9d1c3",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

@@ -1,0 +1,803 @@
+{
+  "nhance\\src\\api\\services\\inquiryService.ts": {
+    "filename": "inquiryService.ts",
+    "path": "nhance\\src\\api\\services\\inquiryService.ts",
+    "version": "1.2",
+    "contextFile": "795a5d62-context.json",
+    "chunks": {
+      "b81875": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777720737,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "7341cd62"
+        },
+        "hash": "3e0296b6",
+        "messageId": "system_4a7c09a0-4610-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "b81875",
+        "hash": "7054cc0a",
+        "encoded": "import%20%7B%20Inquiry,%20ServiceResponse%20%7D%20from%20'../models/types';",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "b81875",
+        "hash": "082c13b0",
+        "encoded": "//%20Mock%20data%20storage",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "b81875",
+        "hash": "30ea9ab3",
+        "encoded": "let%20inquiries:%20Inquiry%5B%5D%20=%20%5B",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "b81875",
+        "hash": "19c0acd5",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "b81875",
+        "hash": "4ed3c902",
+        "encoded": "id:%20'inq-1',",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "b81875",
+        "hash": "2166738c",
+        "encoded": "subject:%20'Partnership%20Opportunity',",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "b81875",
+        "hash": "2e5487d2",
+        "encoded": "customerName:%20'John%20Smith',",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "b81875",
+        "hash": "c8516320",
+        "encoded": "customerEmail:%20'john.smith@example.com',",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "b81875",
+        "hash": "fc4b9c94",
+        "encoded": "message:%20'I%5C'm%20interested%20in%20partnering%20with%20your%20culinary%20services%20for%20my%20upcoming%20restaurant%20launch.',",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "b81875",
+        "hash": "0d9906aa",
+        "encoded": "portfolioId:%20'port-1',",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "b81875",
+        "hash": "7351f102",
+        "encoded": "receivedDate:%20new%20Date(Date.now()%20-%202%20*%2024%20*%2060%20*%2060%20*%201000),%20//%202%20days%20ago",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "b81875",
+        "hash": "00479321",
+        "encoded": "status:%20'New',",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "b81875",
+        "hash": "c162cffc",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "b81875",
+        "hash": "5a792470",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "b81875",
+        "hash": "8ad870cc",
+        "encoded": "id:%20'inq-2',",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "b81875",
+        "hash": "20fb3c99",
+        "encoded": "subject:%20'Math%20Tutoring%20for%20Grade%2010',",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "b81875",
+        "hash": "bc4ccb40",
+        "encoded": "customerName:%20'Emily%20Chen',",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "b81875",
+        "hash": "e9189997",
+        "encoded": "customerEmail:%20'emily.chen@example.com',",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "b81875",
+        "hash": "ebdebc33",
+        "encoded": "message:%20'My%20daughter%20needs%20help%20with%20advanced%20mathematics.%20Can%20we%20schedule%20a%20consultation?',",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "b81875",
+        "hash": "db1ca5f7",
+        "encoded": "portfolioId:%20'port-2',",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "b81875",
+        "hash": "21d362df",
+        "encoded": "receivedDate:%20new%20Date(Date.now()%20-%201%20*%2024%20*%2060%20*%2060%20*%201000),%20//%201%20day%20ago",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "b81875",
+        "hash": "3767bf31",
+        "encoded": "status:%20'Replied',",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "b81875",
+        "hash": "ae69351d",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "b81875",
+        "hash": "ea63eb27",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "b81875",
+        "hash": "f927c013",
+        "encoded": "id:%20'inq-3',",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "b81875",
+        "hash": "f8bd15da",
+        "encoded": "subject:%20'Legal%20Consultation%20Request',",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "b81875",
+        "hash": "47785873",
+        "encoded": "customerName:%20'Michael%20Brown',",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "b81875",
+        "hash": "06513157",
+        "encoded": "customerEmail:%20'mbrown@company.com',",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "b81875",
+        "hash": "f93b1bd8",
+        "encoded": "message:%20'We%20need%20legal%20advice%20regarding%20intellectual%20property%20rights%20for%20our%20new%20product.',",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "b81875",
+        "hash": "34266e1e",
+        "encoded": "portfolioId:%20'port-3',",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "b81875",
+        "hash": "58a6925e",
+        "encoded": "receivedDate:%20new%20Date(Date.now()%20-%203%20*%2024%20*%2060%20*%2060%20*%201000),%20//%203%20days%20ago",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "b81875",
+        "hash": "5e4cf079",
+        "encoded": "status:%20'Closed',",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "b81875",
+        "hash": "7b74a9c4",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "b81875",
+        "hash": "da274ab8",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "b81875",
+        "hash": "b810bdab",
+        "encoded": "id:%20'inq-4',",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "b81875",
+        "hash": "0a66b1af",
+        "encoded": "subject:%20'Annual%20Health%20Checkup',",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "b81875",
+        "hash": "a0957821",
+        "encoded": "customerName:%20'Sarah%20Johnson',",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "b81875",
+        "hash": "e7ae9c37",
+        "encoded": "customerEmail:%20'sarah.j@example.com',",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "b81875",
+        "hash": "1d5db880",
+        "encoded": "message:%20'I%20would%20like%20to%20book%20an%20appointment%20for%20my%20family%5C's%20annual%20health%20checkup.',",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "b81875",
+        "hash": "b744c2c9",
+        "encoded": "portfolioId:%20'port-4',",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "b81875",
+        "hash": "47dba764",
+        "encoded": "receivedDate:%20new%20Date(Date.now()%20-%204%20*%2060%20*%2060%20*%201000),%20//%204%20hours%20ago",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "b81875",
+        "hash": "75a8fcd9",
+        "encoded": "status:%20'New',",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "b81875",
+        "hash": "ea89afce",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "b81875",
+        "hash": "6a4cf6ce",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "b81875",
+        "hash": "0ae0c2eb",
+        "encoded": "id:%20'inq-5',",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "b81875",
+        "hash": "ff02a8f6",
+        "encoded": "subject:%20'Building%20Design%20Consultation',",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "b81875",
+        "hash": "46b80608",
+        "encoded": "customerName:%20'Ahmed%20Ali',",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "b81875",
+        "hash": "c75fe268",
+        "encoded": "customerEmail:%20'ahmed.ali@construction.ae',",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "b81875",
+        "hash": "72d4e7d2",
+        "encoded": "message:%20'We%20have%20a%20new%20sustainable%20building%20project%20and%20need%20your%20expertise.',",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "b81875",
+        "hash": "0a2b9aed",
+        "encoded": "portfolioId:%20'port-5',",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "b81875",
+        "hash": "c832eebd",
+        "encoded": "receivedDate:%20new%20Date(Date.now()%20-%205%20*%2024%20*%2060%20*%2060%20*%201000),%20//%205%20days%20ago",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "b81875",
+        "hash": "a4955288",
+        "encoded": "status:%20'Replied',",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "b81875",
+        "hash": "0cbb9f72",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "b81875",
+        "hash": "6b13c1a7",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "b81875",
+        "hash": "a4328e3a",
+        "encoded": "id:%20'inq-6',",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "b81875",
+        "hash": "7787330e",
+        "encoded": "subject:%20'Team%20Leadership%20Workshop',",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "b81875",
+        "hash": "a911d1ca",
+        "encoded": "customerName:%20'Lisa%20Anderson',",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "b81875",
+        "hash": "bc7d3808",
+        "encoded": "customerEmail:%20'landerson@techcorp.com',",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "b81875",
+        "hash": "c3233570",
+        "encoded": "message:%20'We%5C're%20interested%20in%20a%20leadership%20workshop%20for%20our%20management%20team.',",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "b81875",
+        "hash": "39c1d6bb",
+        "encoded": "portfolioId:%20'port-6',",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "b81875",
+        "hash": "dda4f5ff",
+        "encoded": "receivedDate:%20new%20Date(Date.now()%20-%202%20*%2060%20*%2060%20*%201000),%20//%202%20hours%20ago",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "b81875",
+        "hash": "991d9b25",
+        "encoded": "status:%20'New',",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "b81875",
+        "hash": "a7917065",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "b81875",
+        "hash": "667f8f94",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "b81875",
+        "hash": "46a900b5",
+        "encoded": "id:%20'inq-7',",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "b81875",
+        "hash": "7f53551c",
+        "encoded": "subject:%20'Custom%20Art%20Installation',",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "b81875",
+        "hash": "b2e2bbee",
+        "encoded": "customerName:%20'David%20Lee',",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "b81875",
+        "hash": "925772b0",
+        "encoded": "customerEmail:%20'dlee@gallery.com',",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "b81875",
+        "hash": "390e347d",
+        "encoded": "message:%20'We%5C're%20looking%20for%20a%20unique%20art%20installation%20for%20our%20new%20gallery%20opening.',",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "b81875",
+        "hash": "45bb79ba",
+        "encoded": "portfolioId:%20'port-7',",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "b81875",
+        "hash": "f932ffd5",
+        "encoded": "receivedDate:%20new%20Date(Date.now()%20-%206%20*%2024%20*%2060%20*%2060%20*%201000),%20//%206%20days%20ago",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "b81875",
+        "hash": "eac8f113",
+        "encoded": "status:%20'Closed',",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "b81875",
+        "hash": "d1ed9091",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "b81875",
+        "hash": "8b2e335a",
+        "encoded": "%5D;",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "b81875",
+        "hash": "d5b5033e",
+        "encoded": "//%20ID%20counter%20for%20new%20inquiries",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "b81875",
+        "hash": "504a464f",
+        "encoded": "let%20nextId%20=%208;",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "b81875",
+        "hash": "bb8904cf",
+        "encoded": "export%20const%20inquiryService%20=%20%7B",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "b81875",
+        "hash": "f0d19bcf",
+        "encoded": "async%20getAll():%20Promise%3CServiceResponse%3CInquiry%5B%5D%3E%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "b81875",
+        "hash": "53b5c03e",
+        "encoded": "//%20Simulate%20API%20delay",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "b81875",
+        "hash": "dad36d7b",
+        "encoded": "await%20new%20Promise(resolve%20=%3E%20setTimeout(resolve,%20400));",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "b81875",
+        "hash": "74295807",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "b81875",
+        "hash": "6a8c54f5",
+        "encoded": "success:%20true,",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "b81875",
+        "hash": "a07122d7",
+        "encoded": "data:%20inquiries.sort((a,%20b)%20=%3E%20b.receivedDate.getTime()%20-%20a.receivedDate.getTime()),",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "b81875",
+        "hash": "c1d5d6ed",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "b81875",
+        "hash": "8826589f",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "b81875",
+        "hash": "405bd4c9",
+        "encoded": "async%20getById(id:%20string):%20Promise%3CServiceResponse%3CInquiry%3E%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "b81875",
+        "hash": "3c90b64e",
+        "encoded": "await%20new%20Promise(resolve%20=%3E%20setTimeout(resolve,%20200));",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "b81875",
+        "hash": "3b7368a6",
+        "encoded": "const%20inquiry%20=%20inquiries.find(i%20=%3E%20i.id%20===%20id);",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "b81875",
+        "hash": "d035f2f5",
+        "encoded": "if%20(!inquiry)%20%7B",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "b81875",
+        "hash": "e1975bcb",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "b81875",
+        "hash": "df2c7d2c",
+        "encoded": "success:%20false,",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "b81875",
+        "hash": "03c1e185",
+        "encoded": "error:%20'Inquiry%20not%20found',",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "b81875",
+        "hash": "b25cd696",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "b81875",
+        "hash": "998d938c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "b81875",
+        "hash": "51f1e296",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "b81875",
+        "hash": "3caf403b",
+        "encoded": "success:%20true,",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "b81875",
+        "hash": "9812cb39",
+        "encoded": "data:%20inquiry,",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "b81875",
+        "hash": "98443038",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "b81875",
+        "hash": "cc6e78e5",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "b81875",
+        "hash": "99b3e7ac",
+        "encoded": "async%20create(data:%20Omit%3CInquiry,%20'id'%20%7C%20'receivedDate'%20%7C%20'status'%3E):%20Promise%3CServiceResponse%3CInquiry%3E%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "b81875",
+        "hash": "c7a39a81",
+        "encoded": "await%20new%20Promise(resolve%20=%3E%20setTimeout(resolve,%20500));",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "b81875",
+        "hash": "d5637e17",
+        "encoded": "const%20newInquiry:%20Inquiry%20=%20%7B",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "b81875",
+        "hash": "a601c8f4",
+        "encoded": "...data,",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "b81875",
+        "hash": "34fe2c84",
+        "encoded": "id:%20%60inq-$%7BnextId++%7D%60,",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "b81875",
+        "hash": "f2caf21d",
+        "encoded": "receivedDate:%20new%20Date(),",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "b81875",
+        "hash": "24265338",
+        "encoded": "status:%20'New',",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "b81875",
+        "hash": "762f00b3",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "b81875",
+        "hash": "85bc5fe1",
+        "encoded": "inquiries.push(newInquiry);",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "b81875",
+        "hash": "2f4c13c7",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "b81875",
+        "hash": "a4f3dc70",
+        "encoded": "success:%20true,",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "b81875",
+        "hash": "b60bf026",
+        "encoded": "data:%20newInquiry,",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "b81875",
+        "hash": "9cda0aff",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "b81875",
+        "hash": "243de320",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "b81875",
+        "hash": "01642e6b",
+        "encoded": "async%20updateStatus(id:%20string,%20status:%20Inquiry%5B'status'%5D):%20Promise%3CServiceResponse%3CInquiry%3E%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "b81875",
+        "hash": "8253933d",
+        "encoded": "await%20new%20Promise(resolve%20=%3E%20setTimeout(resolve,%20300));",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "b81875",
+        "hash": "4d8602f3",
+        "encoded": "const%20inquiry%20=%20inquiries.find(i%20=%3E%20i.id%20===%20id);",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "b81875",
+        "hash": "676d8c44",
+        "encoded": "if%20(!inquiry)%20%7B",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "b81875",
+        "hash": "0c29829c",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "b81875",
+        "hash": "ddf0f483",
+        "encoded": "success:%20false,",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "b81875",
+        "hash": "dcb399b1",
+        "encoded": "error:%20'Inquiry%20not%20found',",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "b81875",
+        "hash": "f1d81ea5",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "b81875",
+        "hash": "7ebeb133",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "b81875",
+        "hash": "f17ac853",
+        "encoded": "inquiry.status%20=%20status;",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "b81875",
+        "hash": "c68dd7f3",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "b81875",
+        "hash": "f821b746",
+        "encoded": "success:%20true,",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "b81875",
+        "hash": "24c1f870",
+        "encoded": "data:%20inquiry,",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "b81875",
+        "hash": "b7fd9db4",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "b81875",
+        "hash": "a6ef5996",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "b81875",
+        "hash": "8ca94f89",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

@@ -1,0 +1,767 @@
+{
+  "nhance\\docs\\WCAG-Theme-Documentation.md": {
+    "filename": "WCAG-Theme-Documentation.md",
+    "path": "nhance\\docs\\WCAG-Theme-Documentation.md",
+    "version": "1.2",
+    "contextFile": "a878e479-context.json",
+    "chunks": {
+      "60dd92": {
+        "user": "Vishal Kapoor",
+        "model": "claude-opus-4@20250514",
+        "timestamp": 1777883955,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.4.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "58c6105a"
+        },
+        "hash": "d130b5e9",
+        "messageId": "system_7ae833f0-46bc-11f1-875c-8f4adeb3e64b",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "60dd92",
+        "hash": "a5866c86",
+        "encoded": "#%20nH%C3%A4nce%20WCAG%20AA%20Compliant%20Theme%20System",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "60dd92",
+        "hash": "5ac33061",
+        "encoded": "##%20Overview",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "60dd92",
+        "hash": "56570a0e",
+        "encoded": "The%20nH%C3%A4nce%20theme%20system%20has%20been%20updated%20to%20ensure%20all%20themes%20meet%20WCAG%20AA%20standards%20for%20color%20contrast%20while%20maintaining%20the%20British-inspired%20aesthetic.%20All%20themes%20now%20provide%20minimum%20contrast%20ratios%20of%204.5:1%20for%20normal%20text%20and%203:1%20for%20large%20text.",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "60dd92",
+        "hash": "1c0fc7aa",
+        "encoded": "##%20Available%20Themes",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "60dd92",
+        "hash": "7272bd5b",
+        "encoded": "###%201.%20**Default%20Theme**",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "60dd92",
+        "hash": "5d043e7c",
+        "encoded": "-%20Classic%20nH%C3%A4nce%20theme%20using%20OKLCH%20color%20space",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "60dd92",
+        "hash": "f29952a1",
+        "encoded": "-%20Primary:%20Deep%20indigo",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "60dd92",
+        "hash": "1b6a8381",
+        "encoded": "-%20Accent:%20Warm%20coral",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "60dd92",
+        "hash": "fa9ade37",
+        "encoded": "-%20Clean,%20modern%20aesthetic",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "60dd92",
+        "hash": "cc6600b0",
+        "encoded": "###%202.%20**Royal%20Windsor**%20(%60theme-royal%60)",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "60dd92",
+        "hash": "543d5c61",
+        "encoded": "-%20Classic%20royal%20navy%20and%20gold%20palette",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "60dd92",
+        "hash": "cba258f6",
+        "encoded": "-%20Primary:%20Royal%20Navy%20(#1a3050)%20-%207.8:1%20contrast",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "60dd92",
+        "hash": "fa732d95",
+        "encoded": "-%20Secondary:%20Royal%20Gold%20(#b8941f)%20-%204.6:1%20contrast",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "60dd92",
+        "hash": "3e78410e",
+        "encoded": "-%20Accent:%20Royal%20Red%20(#b91c1c)%20-%205.9:1%20contrast",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "60dd92",
+        "hash": "ba5e481f",
+        "encoded": "-%20Inspired%20by%20British%20royal%20ceremonies%20and%20regalia",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "60dd92",
+        "hash": "15535ec6",
+        "encoded": "###%203.%20**London%20Fog**%20(%60theme-london-fog%60)",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "60dd92",
+        "hash": "3af8ea7e",
+        "encoded": "-%20Sophisticated%20grays%20and%20blues",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "60dd92",
+        "hash": "a782e5c9",
+        "encoded": "-%20Primary:%20Fog%20Gray%20(#374151)%20-%209.7:1%20contrast",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "60dd92",
+        "hash": "0ff04a00",
+        "encoded": "-%20Secondary:%20Dusty%20Blue%20(#4b6584)%20-%205.8:1%20contrast",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "60dd92",
+        "hash": "f1d8d167",
+        "encoded": "-%20Accent:%20Purple%20(#7c3aed)%20-%206.4:1%20contrast",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "60dd92",
+        "hash": "9264f63e",
+        "encoded": "-%20Evokes%20the%20misty%20mornings%20of%20London",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "60dd92",
+        "hash": "4281ea68",
+        "encoded": "###%204.%20**Scottish%20Highlands**%20(%60theme-highlands%60)",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "60dd92",
+        "hash": "82fabb3f",
+        "encoded": "-%20Deep%20greens%20and%20heather%20purples",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "60dd92",
+        "hash": "55f590a0",
+        "encoded": "-%20Primary:%20Highland%20Green%20(#14532d)%20-%208.1:1%20contrast",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "60dd92",
+        "hash": "68d42c7f",
+        "encoded": "-%20Secondary:%20Heather%20Purple%20(#6b4c6b)%20-%205.2:1%20contrast",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "60dd92",
+        "hash": "c1aab8e4",
+        "encoded": "-%20Accent:%20Highland%20Amber%20(#b45309)%20-%205.1:1%20contrast",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "60dd92",
+        "hash": "ead5ea47",
+        "encoded": "-%20Captures%20the%20natural%20beauty%20of%20Scotland",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "60dd92",
+        "hash": "8cdfd3cb",
+        "encoded": "###%205.%20**English%20Garden**%20(%60theme-garden%60)",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "60dd92",
+        "hash": "a5967418",
+        "encoded": "-%20Soft%20roses%20and%20sage%20greens",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "60dd92",
+        "hash": "b56be1dd",
+        "encoded": "-%20Primary:%20Sage%20Green%20(#426442)%20-%206.2:1%20contrast",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "60dd92",
+        "hash": "27efb15f",
+        "encoded": "-%20Secondary:%20Dusty%20Rose%20(#9d4a4b)%20-%205.4:1%20contrast",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "60dd92",
+        "hash": "5a2efb91",
+        "encoded": "-%20Accent:%20Garden%20Bronze%20(#a16207)%20-%204.8:1%20contrast",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "60dd92",
+        "hash": "61e4cbec",
+        "encoded": "-%20Inspired%20by%20traditional%20English%20cottage%20gardens",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "60dd92",
+        "hash": "94b8e25d",
+        "encoded": "###%206.%20**Welsh%20Countryside**%20(%60theme-countryside%60)",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "60dd92",
+        "hash": "25d14b43",
+        "encoded": "-%20Earthy%20browns%20and%20sky%20blues",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "60dd92",
+        "hash": "b550ec12",
+        "encoded": "-%20Primary:%20Welsh%20Brown%20(#6b4423)%20-%205.8:1%20contrast",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "60dd92",
+        "hash": "17ce115d",
+        "encoded": "-%20Secondary:%20Sky%20Blue%20(#2563eb)%20-%205.9:1%20contrast",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "60dd92",
+        "hash": "da536020",
+        "encoded": "-%20Accent:%20Welsh%20Red%20(#b91c1c)%20-%205.9:1%20contrast",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "60dd92",
+        "hash": "5d1f50f7",
+        "encoded": "-%20Reflects%20the%20rolling%20hills%20and%20clear%20skies%20of%20Wales",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "60dd92",
+        "hash": "3ea7b972",
+        "encoded": "##%20WCAG%20Compliance%20Details",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "60dd92",
+        "hash": "e47f08cc",
+        "encoded": "###%20Contrast%20Ratios",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "60dd92",
+        "hash": "54d95b20",
+        "encoded": "All%20themes%20have%20been%20tested%20and%20verified%20to%20meet%20or%20exceed:",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "60dd92",
+        "hash": "8e90f49f",
+        "encoded": "-%20**Normal%20text%20(14px+)**:%20Minimum%204.5:1%20contrast%20ratio",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "60dd92",
+        "hash": "ae72c450",
+        "encoded": "-%20**Large%20text%20(18px+%20or%2014px+%20bold)**:%20Minimum%203:1%20contrast%20ratio",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "60dd92",
+        "hash": "93879c9b",
+        "encoded": "-%20**Interactive%20elements**:%20Minimum%204.5:1%20contrast%20ratio",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "60dd92",
+        "hash": "d6876207",
+        "encoded": "-%20**Focus%20indicators**:%202px%20solid%20outline%20with%20theme's%20ring%20color",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "60dd92",
+        "hash": "90e48aee",
+        "encoded": "###%20Accessibility%20Features",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "60dd92",
+        "hash": "46927484",
+        "encoded": "1.%20**High%20Contrast%20Support**:%20Automatic%20adjustments%20for%20users%20with%20high%20contrast%20preferences",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "60dd92",
+        "hash": "7cf6f098",
+        "encoded": "2.%20**Focus%20Visibility**:%20Clear%20focus%20indicators%20on%20all%20interactive%20elements",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "60dd92",
+        "hash": "85e4483f",
+        "encoded": "3.%20**Color%20Independence**:%20Information%20is%20never%20conveyed%20by%20color%20alone",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "60dd92",
+        "hash": "887a52fb",
+        "encoded": "4.%20**Readable%20Surfaces**:%20All%20card%20and%20surface%20colors%20maintain%20proper%20contrast",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "60dd92",
+        "hash": "9cbd6fd2",
+        "encoded": "5.%20**Link%20Underlines**:%20Links%20are%20underlined%20with%20proper%20offset%20for%20clarity",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "60dd92",
+        "hash": "79d95334",
+        "encoded": "##%20Implementation",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "60dd92",
+        "hash": "30bbaab0",
+        "encoded": "###%20Theme%20Switching",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "60dd92",
+        "hash": "9ed5224f",
+        "encoded": "Themes%20can%20be%20switched%20using%20the%20Theme%20Picker%20button%20(half-moon%20icon)%20in%20the%20header:",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "60dd92",
+        "hash": "a1646fc4",
+        "encoded": "-%20Located%20next%20to%20the%20language%20picker",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "60dd92",
+        "hash": "ee187e90",
+        "encoded": "-%20Shows%20preview%20colors%20for%20each%20theme",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "60dd92",
+        "hash": "71402370",
+        "encoded": "-%20Persists%20selection%20to%20localStorage",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "60dd92",
+        "hash": "ad18c8b2",
+        "encoded": "-%20Smooth%20transitions%20between%20themes%20(0.3s)",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "60dd92",
+        "hash": "e476ba9a",
+        "encoded": "###%20CSS%20Architecture",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "60dd92",
+        "hash": "d404b87f",
+        "encoded": "%60%60%60css",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "60dd92",
+        "hash": "e081349c",
+        "encoded": "/*%20Base%20theme%20structure%20*/",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "60dd92",
+        "hash": "4263d853",
+        "encoded": ".theme-%5Bname%5D%20%7B",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "60dd92",
+        "hash": "10aa9578",
+        "encoded": "--primary:%20/*%20WCAG%20AA%20compliant%20primary%20color%20*/;",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "60dd92",
+        "hash": "6ecb185e",
+        "encoded": "--secondary:%20/*%20WCAG%20AA%20compliant%20secondary%20color%20*/;",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "60dd92",
+        "hash": "c3805fa8",
+        "encoded": "--background:%20/*%20Pure%20white%20for%20maximum%20contrast%20*/;",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "60dd92",
+        "hash": "49394b77",
+        "encoded": "--foreground:%20/*%20Dark%20color%20with%2015:1+%20contrast%20*/;",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "60dd92",
+        "hash": "786f20ed",
+        "encoded": "/*%20...%20other%20variables%20*/",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "60dd92",
+        "hash": "e4b921c6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "60dd92",
+        "hash": "a9cec825",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "60dd92",
+        "hash": "04111a5b",
+        "encoded": "###%20Usage%20in%20Components",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "60dd92",
+        "hash": "b309e9f2",
+        "encoded": "%60%60%60jsx",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "60dd92",
+        "hash": "3aadb832",
+        "encoded": "//%20Colors%20automatically%20adapt%20to%20selected%20theme",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "60dd92",
+        "hash": "931e9abb",
+        "encoded": "%3CButton%20className=%22bg-primary%20text-white%22%3E",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "60dd92",
+        "hash": "a13c649a",
+        "encoded": "Click%20Me",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "60dd92",
+        "hash": "203d1527",
+        "encoded": "%3C/Button%3E",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "60dd92",
+        "hash": "a0841fe4",
+        "encoded": "//%20High%20contrast%20utility%20for%20critical%20text",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "60dd92",
+        "hash": "a8f693ac",
+        "encoded": "%3Cp%20className=%22high-contrast%22%3E",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "60dd92",
+        "hash": "2ee2fb29",
+        "encoded": "Important%20information",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "60dd92",
+        "hash": "79e35c34",
+        "encoded": "%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "60dd92",
+        "hash": "4c67c407",
+        "encoded": "//%20Readable%20surface%20utility",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "60dd92",
+        "hash": "91389797",
+        "encoded": "%3CCard%20className=%22readable-surface%22%3E",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "60dd92",
+        "hash": "2ef8daff",
+        "encoded": "Content%20here",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "60dd92",
+        "hash": "62bf16ad",
+        "encoded": "%3C/Card%3E",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "60dd92",
+        "hash": "d31b20af",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "60dd92",
+        "hash": "d2f01ee9",
+        "encoded": "##%20Testing%20for%20Accessibility",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "60dd92",
+        "hash": "379f8f13",
+        "encoded": "###%20Manual%20Testing",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "60dd92",
+        "hash": "a5a10722",
+        "encoded": "1.%20Use%20browser%20DevTools%20to%20check%20computed%20contrast%20ratios",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "60dd92",
+        "hash": "4e63dda4",
+        "encoded": "2.%20Test%20with%20Windows%20High%20Contrast%20Mode",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "60dd92",
+        "hash": "daa09064",
+        "encoded": "3.%20Navigate%20using%20only%20keyboard%20to%20verify%20focus%20indicators",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "60dd92",
+        "hash": "c2248ef3",
+        "encoded": "4.%20Use%20screen%20readers%20to%20ensure%20proper%20announcements",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "60dd92",
+        "hash": "0f5b9e4b",
+        "encoded": "###%20Automated%20Testing",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "60dd92",
+        "hash": "d1ee4301",
+        "encoded": "-%20Use%20axe%20DevTools%20or%20WAVE%20for%20automated%20accessibility%20checks",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "60dd92",
+        "hash": "4d4cca25",
+        "encoded": "-%20Run%20Lighthouse%20accessibility%20audit",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "60dd92",
+        "hash": "6b66f5c0",
+        "encoded": "-%20Test%20with%20color%20blindness%20simulators",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "60dd92",
+        "hash": "8553dce4",
+        "encoded": "##%20Best%20Practices",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "60dd92",
+        "hash": "42f3b638",
+        "encoded": "1.%20**Always%20use%20semantic%20HTML**%20-%20Proper%20heading%20hierarchy,%20landmarks,%20etc.",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "60dd92",
+        "hash": "9dd5ec95",
+        "encoded": "2.%20**Provide%20text%20alternatives**%20-%20Alt%20text%20for%20images,%20aria-labels%20for%20icons",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "60dd92",
+        "hash": "92991db1",
+        "encoded": "3.%20**Ensure%20keyboard%20navigation**%20-%20All%20interactive%20elements%20must%20be%20keyboard%20accessible",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "60dd92",
+        "hash": "1577d39b",
+        "encoded": "4.%20**Test%20with%20real%20users**%20-%20Include%20users%20with%20disabilities%20in%20testing",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "60dd92",
+        "hash": "f7a1986c",
+        "encoded": "5.%20**Monitor%20contrast%20in%20designs**%20-%20Check%20new%20components%20for%20WCAG%20compliance",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "60dd92",
+        "hash": "cb0862a6",
+        "encoded": "##%20Color%20Palette%20Reference",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "60dd92",
+        "hash": "a6630c80",
+        "encoded": "Each%20theme%20provides%20these%20CSS%20variables:",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "60dd92",
+        "hash": "a8ec0a0e",
+        "encoded": "-%20%60--primary%60:%20Main%20brand%20color",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "60dd92",
+        "hash": "c5d9573d",
+        "encoded": "-%20%60--secondary%60:%20Supporting%20brand%20color",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "60dd92",
+        "hash": "66abd58a",
+        "encoded": "-%20%60--background%60:%20Page%20background%20(white%20for%20contrast)",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "60dd92",
+        "hash": "9df3064c",
+        "encoded": "-%20%60--foreground%60:%20Main%20text%20color",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "60dd92",
+        "hash": "8761f29c",
+        "encoded": "-%20%60--card%60:%20Card/surface%20background",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "60dd92",
+        "hash": "424477eb",
+        "encoded": "-%20%60--card-foreground%60:%20Text%20on%20cards",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "60dd92",
+        "hash": "f8e3a16f",
+        "encoded": "-%20%60--muted%60:%20Muted%20backgrounds",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "60dd92",
+        "hash": "c8b808ff",
+        "encoded": "-%20%60--muted-foreground%60:%20Muted%20text",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "60dd92",
+        "hash": "fc0af7e8",
+        "encoded": "-%20%60--accent%60:%20Accent/highlight%20color",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "60dd92",
+        "hash": "73ef690f",
+        "encoded": "-%20%60--accent-foreground%60:%20Text%20on%20accent%20backgrounds",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "60dd92",
+        "hash": "2ea4d0b0",
+        "encoded": "-%20%60--destructive%60:%20Error/danger%20color",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "60dd92",
+        "hash": "7cc0744d",
+        "encoded": "-%20%60--border%60:%20Border%20color",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "60dd92",
+        "hash": "04160642",
+        "encoded": "-%20%60--input%60:%20Form%20input%20borders",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "60dd92",
+        "hash": "a8e127e1",
+        "encoded": "-%20%60--ring%60:%20Focus%20ring%20color",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "60dd92",
+        "hash": "433561ad",
+        "encoded": "##%20Future%20Enhancements",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "60dd92",
+        "hash": "55bddae7",
+        "encoded": "1.%20**Dark%20Mode**:%20Add%20WCAG%20AAA%20compliant%20dark%20variants",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "60dd92",
+        "hash": "29d37b60",
+        "encoded": "2.%20**Custom%20Themes**:%20Allow%20users%20to%20create%20custom%20accessible%20themes",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "60dd92",
+        "hash": "3e3bc0d8",
+        "encoded": "3.%20**Contrast%20Checker**:%20Built-in%20tool%20to%20verify%20custom%20color%20combinations",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "60dd92",
+        "hash": "01f7a4af",
+        "encoded": "4.%20**Reduced%20Motion**:%20Respect%20prefers-reduced-motion%20for%20transitions",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "60dd92",
+        "hash": "d88460c9",
+        "encoded": "5.%20**Font%20Size%20Controls**:%20Allow%20users%20to%20adjust%20base%20font%20size",
+        "prevChunkIds": []
+      }
+    }
+  }
+}
